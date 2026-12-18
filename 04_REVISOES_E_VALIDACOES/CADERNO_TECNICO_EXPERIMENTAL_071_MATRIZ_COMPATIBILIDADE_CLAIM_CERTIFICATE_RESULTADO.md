@@ -231,3 +231,8 @@ Essas decisões permanecem explicitamente abertas; não são preenchidas por sup
 **Não realizado:** implementação, parser, digest, execução de testes, fuzzing, benchmark, comparação independente ou validação computacional.
 
 **Conclusão:** a matriz fornece uma proposta normativa mais precisa para impedir que um resultado limitado seja apresentado como conclusão mais forte. O contrato 068 ainda requer errata controlada para incorporar os pontos pendentes; não está congelado e não deve ser usado como especificação final de implementação até essa revisão. Fórmulas 001–122 permanecem intactas; nenhum novo número de fórmula principal foi criado ou renumerado.
+
+
+## Consolidação posterior — Caderno 072
+
+A matriz deste caderno foi incorporada à errata controlada proposta no [Caderno 072](CADERNO_TECNICO_EXPERIMENTAL_072_ERRATA_CONTROLADA_CONTRATO_LP_FARKAS.md). A incorporação preserva: quatro claims; LP_PRIMAL_DUAL para PRIMAL_FEASIBILITY com dual_y estruturalmente validado, mas matematicamente não avaliado para esse claim; ausência de downgrade automático de OPTIMALITY com gap positivo; rejeição de combinações não listadas. A errata ainda depende de aprovação e não congela o contrato.
