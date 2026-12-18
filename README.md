@@ -59,4 +59,8 @@ Material exploratório e educacional. A publicação aberta permite leitura e re
 - [Caderno 010 — Consenso de múltiplos avaliadores e erros sistemáticos compartilhados](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_010_CONSENSO_E_ERRO_SISTEMATICO.md): simulação com 1, 3, 5 e 7 avaliadores; compara consenso, acurácia e Fleiss' kappa sob erro comum.
 - [Caderno 011 — Persistência temporal e autocorrelação induzida pela suavização em dados oceanográficos](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_011_OCEANOGRAFIA_AUTOCORRELACAO_E_SUAVIZACAO.md): série histórica NOAA de temperatura superficial do Pacífico (1950–2010), com controle de ruído branco e AR(1) submetidos ao mesmo filtro.
 
+- [Caderno 012 — Controles temporais por deslocamento circular](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_012_CONTROLES_TEMPORAIS_SURROGATES.md): deslocamento circular em séries AR(1) independentes; comparação entre correlação observada e controle temporal.
+
+- [Caderno 013 — Comparação de controles surrogate](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_013_COMPARACAO_SURROGATES.md): calibração sintética de Pearson ingênuo, deslocamento circular, phase randomization e IAAFT em séries AR(1) independentes.
+
 Os cadernos são registros progressivos de estudo. Os experimentos sintéticos não são validação empírica; as análises macroeconômicas são descritivas e não demonstram causalidade nem validam as fórmulas de modo geral.
