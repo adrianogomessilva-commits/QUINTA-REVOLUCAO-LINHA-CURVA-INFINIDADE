@@ -637,3 +637,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 098 — Errata controlada para os achados do Caderno 097](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_098_ERRATA_CONTROLADA_ACHADOS_097.md): distingue comprimento declarado, framing e octetos entregues; separa fim de mensagem/frame/stream de timeout e cancelamento; propõe bootstrap fixo incorporado; distingue dependências declaradas, materializadas, carregadas e consultadas; compara explicitamente políticas A/B de duplicatas; decompõe limites de retenção; especifica camadas Unicode; e propõe vetor multidimensional de maturidade.
 
 **Estado:** proposta documental não aprovada, não congelada e não implementada. Transporte/framing, bootstrap concreto, valores/unidades de recursos, escolha A/B, precedência completa, identidade do runtime, gramática versionada e governança permanecem pendentes. Doze fixtures propostos, não executados. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 099 — revisão adversarial.
+
+
+## Caderno Técnico Experimental 099 — Revisão adversarial do Caderno 098
+
+- [Caderno 099 — Revisão adversarial do Caderno 098](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_099_REVISAO_ADVERSARIAL_CADERNO_098.md): registra dez achados (sete P0 e três P1) sobre prova de término da mensagem, precedência entre limite e erro parcial, ordenação de eventos/chunks, identidade do bootstrap, igualdade de chaves e colisões de hash, contadores de recursos, limites locais, Unicode incremental e evidência de maturidade.
+
+**Estado:** revisão documental adversarial; fixtures propostos, não executados. Sem implementação, testes, fuzzing, comparação diferencial, validação computacional ou auditoria independente. O Caderno 098 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 100 — errata controlada.
