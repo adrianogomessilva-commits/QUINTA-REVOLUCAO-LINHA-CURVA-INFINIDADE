@@ -1,6 +1,6 @@
 # Caderno Técnico Experimental 067 — Grafo de dependências e portões de conformidade do verificador
 
-**Projeto:** GENIALIDADE — QUINTA REVOLUÇÃO | LINHA/CURVA DA INFINITIDADE  
+**Projeto:** GENIALIDADE — QUINTA REVOLUÇÃO | LINHA/CURVA DA INFINITUDE  
 **Criador, autor e proponente:** Adriano Gomes da Silva  
 **Apoio:** ChatGPT (GPT-6), em pesquisa, organização, formalização e revisão  
 **Continuidade:** Cadernos 061–066  
@@ -175,6 +175,6 @@ Toda alteração deve indicar o nó afetado, os nós descendentes, os testes imp
 
 **Não realizado:** implementação, execução de testes, medição de cobertura, fuzzing, benchmark, comparação independente e validação computacional.
 
-**Próxima etapa recomendada:** Caderno 068 — congelamento da especificação mínima da instância LP/Farkas e do envelope de entrada, com catálogo de campos obrigatórios, tipos, dimensões, convenções, estados de rejeição e exemplos canônicos/ inválidos. O congelamento deve anteceder a escolha de parser e digest de produção.
+**Próxima etapa recomendada:** Caderno 068 — congelamento da especificação mínima da instância LP/Farkas e do envelope de entrada, com catálogo de campos obrigatórios, tipos, dimensões, convenções, estados de rejeição e exemplos canônicos/inválidos. O congelamento deve anteceder a escolha de parser e digest de produção.
 
 Este caderno não cria fórmula principal, não modifica as Fórmulas 001–122 e não declara o verificador validado.
