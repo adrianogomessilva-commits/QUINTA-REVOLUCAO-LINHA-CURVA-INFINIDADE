@@ -509,3 +509,9 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 077 — Revisão adversarial da consolidação 076](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_077_REVISAO_ADVERSARIAL_CONSOLIDACAO_076.md): registra oito achados documentais sobre seleção de schema, catálogo de compatibilidade, separação lexical/canonicalidade, validação dimensional segura, schema de integrity, fixture D076-13, camada REPORT_* e dependência estrutural de dual_y.
 
 **Estado:** revisão documental adversarial; não é auditoria independente nem execução de software. As condições matemáticas primal/dual/Farkas não foram alteradas. O contrato permanece não aprovado e não congelado; implementação e testes continuam pendentes. Fórmulas 001–122 e Cadernos 001–076 preservados.
+
+
+## Caderno Técnico Experimental 078
+- [Caderno 078 — Errata controlada para resolução dos achados 077](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_078_ERRATA_CONTROLADA_RESOLUCAO_ACHADOS_077.md): proposta de bootstrap/schema, matriz fechada de claims/certificados, gramática racional em duas etapas, parsing limitado, integrity estrito, exclusão de REPORT_* do núcleo 0.1.x e dívida de compatibilidade de dual_y.
+
+**Estado:** proposta documental não aprovada, não congelada e não implementada. Nenhum fixture foi executado.
