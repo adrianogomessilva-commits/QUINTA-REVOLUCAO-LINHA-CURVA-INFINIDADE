@@ -653,3 +653,12 @@ Foi acrescentado o [Caderno 066](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERI
 ## Caderno Técnico 067 — grafo de dependências e portões do verificador
 
 Foi publicado o [Caderno 067](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_067_GRAFO_DEPENDENCIAS_E_PORTOES_VERIFICADOR.md), que organiza os contratos dos Cadernos 057–066 em nós de dependência N0–N12 e portões de conformidade G0–G8. O documento diferencia escopo matemático, entrada, parser, canonicalidade racional, integridade, dimensões, aritmética, verificação matemática, classificação, auditoria, testes e comparação independente. Também associa os testes propostos T066-01 a T066-10 aos seus portões primários. Trata-se de especificação documental: nenhum módulo foi implementado ou testado por causa deste caderno. A próxima etapa indicada é congelar a especificação mínima da instância LP/Farkas e do envelope de entrada no Caderno 068.
+
+
+## Caderno Técnico 068 — contrato mínimo de entrada do verificador LP/Farkas
+
+Foi criado e publicado o [Caderno 068](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_068_CONTRATO_ENTRADA_VERIFICADOR_LP_FARKAS.md), versão documental LPF-INPUT-1.0-draft. O documento especifica o modelo lógico das seções `format`, `instance`, `claim`, `certificate`, `integrity` e `producer`; fixa a forma primal LP de minimização com igualdades e variáveis não negativas, seu dual e a convenção de Farkas; define tipos, dimensões, racionais canônicos, política de campos desconhecidos/duplicados, estados de rejeição/indeterminação e fixtures válidos e inválidos.
+
+**Decisões mantidas em aberto deliberadamente:** codificação física e serialização byte a byte, canonicalização física, algoritmo e escopo do digest, limites concretos de recursos, linguagem/runtime e precedência exaustiva de erros. O campo `integrity` permanece opcional; nenhum hash é apresentado como válido.
+
+**Estado real:** especificação documental criada. Parser, serializador, digest de produção, núcleo racional e verificador não implementados; testes, fuzzing, benchmark e comparação independente não executados. A próxima etapa é revisão crítica e resolução explícita das decisões abertas antes de congelar uma versão implementável. Fórmulas 001–122 permanecem intactas; nenhuma fórmula principal foi criada ou renumerada.
