@@ -129,3 +129,6 @@ O caderno distingue diferença observada de diferença estrutural; explicita o p
 Especifica uma regra de três zonas para contrastes previamente definidos: diferença relevante além da margem, equivalência prática dentro da margem e indeterminação quando o intervalo não permite nenhuma das duas conclusões. Distingue esses rótulos locais da classificação geral P/A/U/NA e inclui requisitos de potência, dependência, multiplicidade e análise sequencial.
 
 **Estado:** especificação estatística; DIF1–DIF10 não executados; sem simulação ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+| [Caderno 032](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_032_CASOS_ANALITICOS_REGRA_TRES_ZONAS.md) | Casos analíticos de referência para a regra de três zonas; direção P+/P−, fronteiras, invariantes e plano REF1–REF7 | Especificação determinística; testes não executados |
