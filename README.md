@@ -382,3 +382,12 @@ Foi acrescentado o [Caderno 057 — Certificados matemáticos verificáveis inde
 Especifica um contrato conceitual de dados para certificados racionais, incluindo representação canônica de frações, estrutura de instância LP, verificação primal-dual exata, convenção explícita para Farkas, estados de saída e ameaças de entrada. O exemplo JSON é ilustrativo e contém marcador de digest, não hash válido.
 
 **Estado:** FMT1–FMT12 especificados, não executados; parser/verificador não implementado; sem testes automatizados, benchmark ou validação computacional. Fórmulas 001–122 e Cadernos 001–057 preservados.
+
+
+## Caderno 059 — Protocolo de conformidade do verificador racional
+
+- [Caderno 059 — Protocolo de conformidade para o verificador racional independente](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_059_PROTOCOLO_CONFORMIDADE_VERIFICADOR_RACIONAL.md)
+
+Converte a especificação do Caderno 058 em protocolo por camadas e fixa fixtures algébricas para ótimo LP exato, gap positivo, inviabilidade por Farkas e certificados inválidos. Define gramática racional canônica, matriz de conformidade, testes adversariais e ordem recomendada de verificação.
+
+**Estado:** especificação; PROT1–PROT16 propostos, não executados. Sem parser, verificador, hash implementado, benchmark ou validação computacional. Fórmulas 001–122 preservadas.
