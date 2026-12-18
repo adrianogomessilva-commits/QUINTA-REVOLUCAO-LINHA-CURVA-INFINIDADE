@@ -622,3 +622,10 @@ Foi acrescentado o [Caderno 061 — Especificação integrada dos certificados r
 Foi acrescentado o [Caderno 062 — Arquitetura lógica do verificador independente](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_062_ARQUITETURA_LOGICA_VERIFICADOR_INDEPENDENTE.md). O documento define a separação entre produtor e verificador, módulos de recepção, parsing, versão, canonicalidade, integridade, dimensões, núcleo racional, verificação matemática, classificação e auditoria. Registra fronteiras de confiança, classes de falha, requisitos de segurança, estratégia de testes e decisões ainda abertas.
 
 **Estado:** arquitetura documental; não houve implementação, execução de testes, fuzzing, benchmark, build reproduzível ou revisão independente. Fórmulas 001–122 e Cadernos 001–061 preservados; nenhuma fórmula principal criada, alterada ou renumerada.
+
+
+## Atualização — Caderno Técnico Experimental 063
+
+Foi acrescentado o [Caderno 063 — Comparação entre implementações independentes](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_063_COMPARACAO_IMPLEMENTACOES_INDEPENDENTES.md). O documento estabelece um protocolo para comparar verificadores sobre os mesmos pacotes e versões, distinguindo concordância integral, concordância apenas de estado, divergência matemática, diferenças de escopo e limites de recursos. Inclui vetores positivos, negativos e de limite, testes diferenciais e metamórficos, oráculos independentes, métricas descritivas, risco de erros compartilhados e procedimento de investigação.
+
+**Estado:** protocolo documental; nenhuma implementação foi comparada e nenhuma execução, métrica, benchmark, auditoria externa ou validação computacional foi realizada. Fórmulas 001–122 e Cadernos 001–062 preservados; a expressão de concordância do caderno é métrica operacional auxiliar, não nova fórmula principal.
