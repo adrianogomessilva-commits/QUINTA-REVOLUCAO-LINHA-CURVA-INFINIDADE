@@ -122,7 +122,7 @@ Sob \(L\leq U\) e margens estritamente positivas, \(P_+^{rob}\), \(P_-^{rob}\), 
 
 - P+ e P− simultâneos exigiriam \(L>\Delta_{+,\max}>0\) e \(U<-\Delta_{-,\max}<0\), o que contradiz \(L\leq U\).
 - P+ e A simultâneos exigiriam \(L>\Delta_{+,\max}\geq\Delta_{+,\min}\) e \(U<\Delta_{+,\min}\), logo \(L>U\), contradição.
-- P− e A simultâneos exigiriam \(U<-\Delta_{-,\min}\) e \(L>-\Delta_{-,\min}\), também contradizendo \(L\leq U\).
+- P− e A simultâneos exigiriam \(U<-\Delta_{-,\max}\) e \(L>-\Delta_{-,\min}\), também contradizendo \(L\leq U\).
 
 U robusto é definido como a negação das outras três saídas e não pode se sobrepor a elas.
 
