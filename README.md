@@ -298,3 +298,12 @@ Mantém a geometria afim decrescente e altera o sinal do coeficiente \(\gamma\) 
 Deduz o limite inferior local \(L(a,b)\) para o contraexemplo racional do Caderno 049. Compara seis partições uniformes e uma partição assimétrica orientada pelo minimizador exato. Nesta instância, a partição assimétrica de duas regiões fecha o gap; a partição uniforme de doze regiões também o fecha.
 
 **Estado:** deduções e cálculos analíticos racionais; SUB1–SUB10 propostos, não executados; sem implementação, solver, benchmark computacional, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–049 preservados.
+
+
+## Caderno 051 — Oráculo local e subdivisão sem ótimo prévio
+
+- [Caderno 051 — Oráculo local exato e subdivisão guiada pelo limite, sem conhecer previamente o ótimo](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_051_ORACULO_LOCAL_SUBDIVISAO_SEM_OTIMO_PREVIO.md)
+
+Deduz um limite inferior local fechado para a classe unidimensional \(\alpha<0,\gamma<0\), com termos lineares adicionais. Define incumbente, limite global, gap e critério de certificação por tolerância. Demonstra uma sequência de duas subdivisões que reduz o gap sem fornecer o minimizador ao algoritmo.
+
+**Estado:** deduções algébricas e exemplo racional; ADP1–ADP10 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–050 preservados.
