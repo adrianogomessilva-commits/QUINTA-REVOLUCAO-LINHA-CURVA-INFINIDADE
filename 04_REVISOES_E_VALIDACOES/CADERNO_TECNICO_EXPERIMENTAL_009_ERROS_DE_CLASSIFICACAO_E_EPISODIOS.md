@@ -99,6 +99,12 @@ Precisão e revocação são métricas de classificação; não são probabilida
 
 Os resultados numéricos são frequências de simulação, não estimativas de erro de laboratório ou de observação real.
 
+## Nota de precisão sobre as métricas
+
+No cenário com 5% de inversão e sem apagamento, **83,05% é a revocação média por episódio**, isto é, a fração dos episódios verdadeiros recuperados ao longo de todas as repetições. Não é a proporção de repetições que recuperou os três episódios simultaneamente.
+
+A **recuperação exata dos três episódios em uma mesma repetição** foi de **63,12%**. Com 5% de inversão e 5% de apagamento em U, a revocação foi de **71,70%**, enquanto a recuperação exata foi de **39,85%**. As métricas respondem a perguntas diferentes e devem sempre ser identificadas separadamente.
+
 ## 6. Interpretação
 
 ### 6.1 Pequenos erros já afetam a recuperação total
