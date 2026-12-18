@@ -154,3 +154,10 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 033](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_033_DEMONSTRACAO_PARTICAO_REGRA_TRES_ZONAS.md): demonstra exclusividade, exaustividade e simetria por inversão do sinal para P+, P−, A e U, sob L≤U e Δ>0.
 
 **Estado:** demonstração algébrica condicional; testes LOG1–LOG7 não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 034 — Decisão robusta quando a margem de equivalência é incerta
+
+- [Caderno 034 — Decisão robusta quando a margem de equivalência é incerta](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_034_DECISAO_ROBUSTA_MARGEM_INCERTA.md): amplia a regra de três zonas para uma faixa justificada de margens simétricas; exige que P+, P− ou A permaneça válida em toda a faixa e classifica como U quando a conclusão depende da margem escolhida.
+
+**Estado:** formalização metodológica e demonstrações algébricas condicionais; testes UNC1–UNC8 não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
