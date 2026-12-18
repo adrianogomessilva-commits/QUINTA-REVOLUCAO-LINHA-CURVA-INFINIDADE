@@ -148,3 +148,16 @@ O experimento variou φ entre 0,20 e 0,95, manteve N = 240 e B = 199 e comparou 
 **Consequência para o projeto:** antes de classificar relações como P ou A nas Fórmulas 119–120, é necessário avaliar a calibração e a potência do método para a persistência e a escala do conjunto analisado. As Fórmulas 121–122 devem incorporar a incerteza da classificação e a dependência entre episódios.
 
 O Caderno 015 é sintético e não valida universalmente o deslocamento circular nem as Fórmulas 119–122. A pesquisa permanece aberta.
+
+
+## 11. Auditoria documental — Caderno Técnico Experimental 016
+
+Foi acrescentado o [Caderno 016 — Auditoria documental e especificação reprodutível dos controles circulares](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_016_AUDITORIA_DOCUMENTAL_CONTROLES_CIRCULARES.md).
+
+A auditoria examinou os Cadernos 012–015 e identificou informações que precisam ser publicadas para reprodução independente: código integral, sementes, inicialização, detalhes da geração das séries, conjunto de deslocamentos elegíveis, amostragem com ou sem reposição, número de configurações distintas, tratamento de empates e diagnósticos dos surrogates.
+
+Ponto metodológico prioritário: excluir deslocamentos próximos da origem e da volta completa condiciona a distribuição de referência. A validade do valor-p depende de justificativa explícita para essa seleção e para a hipótese de invariância; a correção +1, por si só, não garante validade. Em intervalos mínimos elevados, o conjunto de deslocamentos distintos pode ficar pequeno e afetar a calibração.
+
+**Limite desta atualização:** nenhum valor numérico dos Cadernos 012–015 foi recalculado nesta auditoria. Os resultados permanecem documentados como resultados dos experimentos anteriores, aguardando reprodução independente com código e sementes fixas.
+
+**Próxima prioridade quantitativa:** reproduzir 014 e 015; depois comparar controles circulares, phase randomization, IAAFT e bootstrap em blocos, com processos nulos e alternativas conhecidos, incluindo distribuições não gaussianas, heterocedasticidade, tendências, sazonalidade, quebras e relações defasadas. A pesquisa permanece em desenvolvimento; não há validação empírica geral das Fórmulas 119–122.
