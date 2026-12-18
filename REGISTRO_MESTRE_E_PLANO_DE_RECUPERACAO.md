@@ -261,3 +261,14 @@ O documento estabelece cinco casos com resultados ideais deduzidos: observação
 O resultado conceitual principal é que a mesma observação agregada pode ser insuficiente para uma tarefa e suficiente para outra. Portanto, preservação de conhecimento deve ser avaliada em relação à tarefa, e não como porcentagem universal da identidade.
 
 **Limites:** resultados analíticos sob modelos binários explicitamente definidos; nenhuma simulação executada; nenhuma validação empírica; nenhuma fórmula numerada criada, alterada ou renumerada.
+
+
+## 22. Preservação, transformação, perda e indeterminação — Caderno 027
+
+Foi criado o [Caderno 027 — Preservação, transformação, perda e indeterminação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_027_PRESERVACAO_TRANSFORMACAO_PERDA_INDETERMINACAO.md), em continuidade aos Cadernos 019–026.
+
+O documento diferencia quatro situações que não devem ser confundidas: preservação relativa a uma tarefa; transformação reversível; perda de informação relativa à tarefa; e indeterminação por insuficiência de dados, método, sensibilidade ou comparabilidade. Inclui matriz de diagnóstico, ficha mínima de decisão, oito testes discriminantes propostos, diálogo com estatística suficiente, desigualdade de processamento de dados, teoria da decisão, teoria da medição e testes de equivalência, além de critérios de falha e plano de validação.
+
+Regra central: a não detecção não demonstra inexistência; uma transformação pode preservar uma tarefa e prejudicar outra; reversibilidade depende do domínio e da representação efetivamente disponível; e ausência continua sendo operacional e limitada ao protocolo.
+
+**Limites:** especificação conceitual e metodológica; os oito testes não foram executados; não houve simulação, validação empírica ou revisão bibliográfica sistemática. Nenhuma fórmula numerada foi criada, alterada ou renumerada. As Fórmulas 001–122 permanecem intactas.
