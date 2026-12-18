@@ -378,3 +378,12 @@ Separa produtor e verificador; demonstra certificados primal-dual racionais para
 Define frações canônicas como cadeias, estrutura de pacote, conferência exata de primal/dual, convenção de Farkas, estados de saída e testes adversariais propostos. O JSON de exemplo não contém digest real.
 
 **Estado:** FMT1–FMT12 especificados, não executados; sem implementação de parser/verificador ou validação computacional. Fórmulas 001–122 preservadas.
+
+
+## Caderno 059 — Protocolo de conformidade do verificador racional
+
+- [Caderno 059 — Protocolo de conformidade para o verificador racional independente](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_059_PROTOCOLO_CONFORMIDADE_VERIFICADOR_RACIONAL.md)
+
+Converte a especificação do Caderno 058 em protocolo por camadas. Congela fixtures algébricas para ótimo LP exato, gap positivo, inviabilidade por Farkas e certificados primal/dual inválidos; fixa gramática racional canônica, matriz de conformidade, testes adversariais e ordem de verificação.
+
+**Estado:** especificação e resultados esperados deduzidos algebricamente; PROT1–PROT16 propostos, não executados. Sem parser, verificador, hash implementado, benchmark ou validação computacional. Fórmulas 001–122 preservadas.
