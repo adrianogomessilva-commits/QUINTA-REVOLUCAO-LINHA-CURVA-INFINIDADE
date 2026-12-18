@@ -623,3 +623,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 096 — Errata controlada para os achados do Caderno 095](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_096_ERRATA_CONTROLADA_ACHADOS_095.md): responde documentalmente aos dez achados A095; define B como orçamento de octetos aceitos, regra conservadora de EOF sem framing confiável, tratamento de BOM/UTF-8, separação entre snapshot/materialização/identidade, limites genéricos, Unicode, duplicatas por objeto, governança, níveis de reprodução e maturidade.
 
 **Estado:** proposta documental não aprovada, não congelada e não implementada. Framing, valores de recursos, máquina de estados completa, confiança, schema de relatório e mecanismos concretos permanecem pendentes. Dez novos fixtures propostos, não executados. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 097 — revisão adversarial.
+
+
+## Caderno Técnico Experimental 097 — Revisão adversarial do Caderno 096
+
+- [Caderno 097 — Revisão adversarial do Caderno 096](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_097_REVISAO_ADVERSARIAL_CADERNO_096.md): registra dez achados (sete P0 e três P1) sobre framing e EOF, bootstrap mínimo, identidade do runtime, política global/per-objeto de duplicatas, orçamento agregado, surrogate pairs, precedência e maturidade.
+
+**Estado:** revisão documental adversarial; fixtures propostos, não executados. Sem implementação, testes, fuzzing, comparação diferencial, validação computacional ou auditoria independente. O Caderno 096 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 098 — errata controlada.
