@@ -569,3 +569,9 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 088 — Errata controlada para correção dos achados 087](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_088_ERRATA_CONTROLADA_CORRECAO_ACHADOS_087.md): corrige o exemplo lexical de schema_id; propõe registro imutável/versionado de perfis e identificação reproduzível de conteúdo; amplia o orçamento de recursos para detecção de chaves duplicadas; fixa convenções zero-based para offsets e eventos lógicos; retira regex auxiliar da referência normativa; e propõe E0 ambiental com NOT_VERIFIED_UNSUPPORTED para perfil local incompatível.
 
 **Estado:** errata documental proposta, não aprovada, não congelada e não implementada. Registro concreto, identificação de conteúdo, limites numéricos, fixtures e testes continuam pendentes. Fórmulas 001–122 e Cadernos 001–087 preservados.
+
+## Caderno 089 — Revisão adversarial do Caderno 088
+
+- [Caderno 089 — Revisão adversarial do Caderno 088](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_089_REVISAO_ADVERSARIAL_CADERNO_088.md): registra seis achados sobre circularidade da compatibilidade de schema em E0; dependência de mecanismo de integridade do perfil ainda não definido; confusão potencial entre estado ambiental e veredito do pacote; reprodução de perfis retirados; unidade não portável de operações de comparação; e precedência entre falhas demonstráveis no mesmo evento.
+
+**Estado:** revisão documental adversarial; nenhum teste computacional executado. O Caderno 088 requer errata controlada. Fórmulas 001–122 e Cadernos 001–088 preservados.
