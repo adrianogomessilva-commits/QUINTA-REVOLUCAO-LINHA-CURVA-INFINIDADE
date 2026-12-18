@@ -31,7 +31,7 @@ A proposta investiga uma estrutura conceitual que relaciona referências, pontos
 - **Próximas investigações:** questões abertas e etapas futuras.
 
 ## Estado do histórico
-A sequência original 001–118 está em processo de recuperação e consolidação documental. Os desenvolvimentos posteriores incluem as Fórmulas 119–122, que vêm sendo formalizadas e comparadas com métodos científicos existentes. O material recuperável das fórmulas antigas nem sempre equivale à transcrição literal dos turnos originais; reconstruções a partir de resumos devem permanecer identificadas como tais.
+A sequência cumulativa documentada abrange as Fórmulas 001–122, embora a recuperação literal e os glossários integrais das fórmulas antigas ainda exijam conferência. Os desenvolvimentos posteriores incluem as Fórmulas 119–122, que vêm sendo formalizadas e comparadas com métodos científicos existentes. O material recuperável das fórmulas antigas nem sempre equivale à transcrição literal dos turnos originais; reconstruções a partir de resumos devem permanecer identificadas como tais.
 
 ## Autoria e responsabilidade
 As ideias, propostas e direção da pesquisa são atribuídas a **Adriano Gomes da Silva**. GPT-6 é apoio para pesquisa, organização, análise e formalização; não é apresentado como criador da ideia.
@@ -126,3 +126,10 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 026 — Oráculos analíticos para preservação do conhecimento](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_026_ORACULOS_ANALITICOS_PRESERVACAO.md): cinco casos analíticos com riscos ideais conhecidos para testar a preservação de conhecimento por tarefa.
 
 **Estado:** resultados matemáticos deduzidos; sem simulação computacional ou validação empírica.
+
+
+## Caderno 030 — Diferença estrutural, ruído de medição e equivalência prática
+
+- [Caderno 030](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_030_DIFERENCA_ESTRUTURAL_RUIDO_EQUIVALENCIA.md): separa diferença observada de diferença estrutural, explicita perturbações de medição, equivalência prática e critérios P/A/U/NA.
+
+**Estado:** formalização metodológica; testes E1–E10 ainda não executados; sem validação empírica. Fórmulas 001–122 preservadas.
