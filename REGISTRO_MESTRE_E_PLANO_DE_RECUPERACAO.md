@@ -859,3 +859,10 @@ Foi acrescentado o [Caderno 090 — Errata controlada para correção dos achado
 **Estado real:** errata documental proposta, não aprovada, não congelada e não implementada. Permanecem pendentes decisão formal de política, registro de perfis, mecanismo de identidade, limites numéricos, máquina de estados completa, fixtures, parser, testes e validação computacional.
 
 **Próxima etapa:** Caderno 091 — revisão adversarial do Caderno 090.
+
+
+## Continuidade técnica — Caderno 091
+
+O [Caderno Técnico Experimental 091](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_091_REVISAO_ADVERSARIAL_CADERNO_090.md) revisa adversarialmente o Caderno 090 e registra oito achados: ordem E0a/P0–P3/E0b; namespace e contrato dos estados de relatório; contenção da política permissiva de pesquisa; distinção entre inspeção histórica, reprodução matemática e reprodução de execução; valores e fronteiras dos limites normativos; máquina de estados unificada para JSON, escapes, Unicode e duplicatas; matriz única de estados; e preservação da vinculação entre claims e resultados matemáticos.
+
+**Estado:** revisão documental, com seis achados P0 e dois P1. As condições primal, dual, bound, optimalidade e Farkas foram conferidas textualmente com o Caderno 072 e não foram alteradas. Não houve implementação, execução de fixtures, testes automatizados, fuzzing, benchmark ou validação computacional. O Caderno 090 requer errata controlada. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 092 — errata controlada.
