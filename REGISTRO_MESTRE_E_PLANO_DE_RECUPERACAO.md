@@ -594,3 +594,10 @@ Foi acrescentado o [Caderno 057 — Certificados matemáticos verificáveis inde
 Foi acrescentado o [Caderno 058 — Formato canônico de certificados racionais e especificação de um verificador de referência](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_058_FORMATO_CERTIFICADOS_VERIFICADOR_REFERENCIA.md). O documento especifica representação racional canônica, estrutura lógica de pacote, exemplo de instância LP, algoritmo de conferência primal-dual exata, convenção de Farkas, estados de saída, modelo de ameaça e testes positivos/negativos propostos. O digest do exemplo é explicitamente um marcador ilustrativo, não um hash válido.
 
 **Estado:** FMT1–FMT12 especificados, não executados. Parser e verificador ainda não implementados; sem testes automatizados, comparação entre implementações, benchmark ou validação computacional. Nenhuma fórmula principal criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–057 preservados.
+
+
+## Atualização — Caderno Técnico Experimental 059
+
+Foi acrescentado o [Caderno 059 — Protocolo de conformidade para o verificador racional independente](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_059_PROTOCOLO_CONFORMIDADE_VERIFICADOR_RACIONAL.md). O documento transforma a especificação conceitual do Caderno 058 em um protocolo organizado por camadas: sintaxe, versão, racionais canônicos, dimensões, viabilidade primal, viabilidade dual, gap, Farkas, limites de recursos e escopo suportado. Também fixa fixtures algébricas para ótimo exato, gap positivo, inviabilidade e certificados inválidos, além de testes adversariais e ordem recomendada do verificador.
+
+**Estado:** resultados das fixtures deduzidos algebricamente no documento; PROT1–PROT16 propostos, não executados. Não houve implementação, execução de testes, geração de digest real, benchmark, comparação de implementações ou validação computacional. Nenhuma fórmula principal criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–058 preservados.
