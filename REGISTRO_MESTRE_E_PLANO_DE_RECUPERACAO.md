@@ -344,3 +344,14 @@ O caderno demonstra, sob as condições de entrada L≤U e Δ>0, que P+, P−, A
 A demonstração trata explicitamente das fronteiras, dos intervalos degenerados e da separação entre domínio matemático válido e erros de entrada. Foram propostos sete testes lógicos LOG1–LOG7.
 
 **Limites:** trata-se de demonstração algébrica da consistência interna da regra; testes de software LOG1–LOG7 não foram executados; não houve simulação, avaliação de cobertura estatística ou validação empírica. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 034
+
+Foi acrescentado o [Caderno 034 — Decisão robusta quando a margem de equivalência é incerta](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_034_DECISAO_ROBUSTA_MARGEM_INCERTA.md), como extensão dos Cadernos 030–033.
+
+O caderno trata a margem simétrica de equivalência como uma faixa previamente justificada, \([\Delta_{\min},\Delta_{\max}]\), em vez de presumir que um único valor seja conhecido sem incerteza. A classificação P+, P− ou A só é mantida quando permanece válida para toda a faixa admissível; se a conclusão depender da margem escolhida, a saída robusta é U. Foram formalizadas condições necessárias e suficientes para cada conclusão robusta, demonstradas exclusividade e exaustividade no domínio válido e registrada a redução exata à regra do Caderno 031 quando a faixa se reduz a um único valor.
+
+O caderno também diferencia indeterminação do intervalo e sensibilidade à margem, alerta para dependência entre contraste e margem e reserva para estudo futuro conjuntos conjuntos e modelos probabilísticos. Foram propostos oito testes UNC1–UNC8.
+
+**Limites:** UNC1–UNC8 não foram executados; não houve simulação, aplicação a dados reais, calibração de margens ou revisão bibliográfica sistemática. As demonstrações são condicionais às definições apresentadas e não validam empiricamente a Linha/Curva da Infinitude. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
