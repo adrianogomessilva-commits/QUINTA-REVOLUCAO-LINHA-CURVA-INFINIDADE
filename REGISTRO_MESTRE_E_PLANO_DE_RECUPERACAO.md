@@ -487,3 +487,14 @@ O documento fornece livro-razão da árvore, valores racionais exatos, glossári
 Foi acrescentado o [Caderno 046 — Família de oráculos racionais: curvatura, posição do mínimo e exatidão da relaxação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_046_FAMILIA_ORACULOS_QUADRATICOS.md). Para a família q=cxθ+dx+e com θ=x e x∈[-1,1], o documento deriva o mínimo original e o limite inferior da relaxação inicial, separando c>0 e c<0. Seis casos racionais ilustram mínimos interiores, mínimos nas fronteiras e exatidão/inexatidão da raiz. No caso B, uma subdivisão melhora o limite inferior de 0 para 1/2, enquanto o ótimo exato é 3/4: o gap permanece aberto, evitando declarar certificação prematura.
 
 **Estado:** deduções analíticas no documento; FAM1–FAM10 propostos, não executados automaticamente; sem implementação, solver, benchmark, simulação ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–045 preservados.
+
+
+## Correção matemática — Caderno 046
+
+Na expressão por partes do limite inferior da relaxação na raiz, para \(c>0\) e \(|d|\le2c\), o termo correto é \(e-c\), não \(e-1\). A correção foi aplicada ao documento do Caderno 046. Ela é necessária porque a envoltória inferior de McCormick para \(z=x\theta\) na caixa \([-1,1]^2\) tem mínimo \(-1\), e o objetivo contém \(cz+e\); portanto o limite correspondente é \(e-c\). Os exemplos com \(c=1\) permanecem numericamente iguais. A expressão da diferença \(q^*-L_{raiz}=c-d^2/(4c)\) fica coerente com o termo corrigido.
+
+## Atualização de continuidade — Caderno Técnico Experimental 047
+
+Foi acrescentado o [Caderno 047 — Domínio correlacionado afim não diagonal: oráculo racional e certificação por subdivisão](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_047_DOMINIO_AFFINE_NAO_DIAGONAL.md). O domínio estudado satisfaz \(\theta=x/2+1/4\), com \(-1\le x\le1\), e a função \(q=x\theta-x/4\) reduz-se exatamente a \(x^2/2\), cujo mínimo é zero. A relaxação inicial fornece limite inferior \(-1/2\). Após subdividir em \([-1,0]\) e \([0,1]\), os limites inferiores locais são ambos zero; o ponto admissível \((0,1/4)\) também fornece valor zero. A cobertura das duas regiões e a igualdade entre limite global, ótimo e incumbente fecham o gap nesta instância.
+
+**Estado:** demonstração algébrica racional; AFF1–AFF10 propostos, não executados automaticamente; sem implementação, solver, benchmark, simulação, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–046 preservados.
