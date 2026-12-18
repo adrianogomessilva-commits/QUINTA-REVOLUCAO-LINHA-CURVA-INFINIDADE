@@ -595,3 +595,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 092 — Errata controlada para correção dos achados 091](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_092_ERRATA_CONTROLADA_CORRECAO_ACHADOS_091.md): propõe a sequência E0a/P0–P3/E0b/P4–P12; mantém estados de execução fora do catálogo 072; delimita eventual política permissiva; separa inspeção histórica, reprodução matemática e reprodução de execução; explicita a unidade de bytes; organiza parsing incremental e duplicatas; preserva as condições matemáticas LP/Farkas.
 
 **Estado:** proposta documental não aprovada, não congelada e não implementada. Valores do perfil, schema de relatório, matriz completa de estados, máquina de estados, fixtures e testes continuam pendentes. Nenhum teste computacional foi executado. Fórmulas 001–122 e Cadernos 001–091 preservados. Próxima etapa: Caderno 093 — revisão adversarial.
+
+
+## Caderno Técnico Experimental 093 — Revisão adversarial do Caderno 092
+
+- [Caderno 093 — Revisão adversarial do Caderno 092](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_093_REVISAO_ADVERSARIAL_CADERNO_092.md): registra oito achados sobre limites de bootstrap anteriores a E0b, snapshot imutável de configuração, BOM UTF-8, precedência byte a byte, igualdade Unicode, buffers de recepção, governança de perfis e preservação do fluxo histórico.
+
+**Estado:** revisão documental adversarial; cinco achados P0 e três P1. Condições matemáticas e catálogo do Caderno 072 preservados. Sem implementação, parser, fixtures executados, testes, fuzzing, benchmark ou validação computacional. O Caderno 092 requer errata controlada. Fórmulas 001–122 e Cadernos 001–092 preservados. Próxima etapa: Caderno 094 — errata controlada.
