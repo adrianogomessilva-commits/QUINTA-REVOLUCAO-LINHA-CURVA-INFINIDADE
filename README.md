@@ -65,3 +65,9 @@ Material exploratório e educacional. A publicação aberta permite leitura e re
 - [Caderno 014 — Calibração e potência sob autocorrelação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_014_CALIBRACAO_E_POTENCIA_CONTROLE_CIRCULAR.md): 1.500 repetições por cenário; compara Pearson convencional e deslocamento circular sob independência e relações cruzadas conhecidas, com intervalos de Wilson.
 
 Os cadernos são registros progressivos de estudo. Os experimentos sintéticos não são validação empírica; as análises macroeconômicas são descritivas e não demonstram causalidade nem validam as fórmulas de modo geral.
+
+
+## Continuidade integrada — Caderno 017
+- [Caderno 017 — Protocolo integrado de reprodução, validação e continuidade por fases](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_017_PROTOCOLO_INTEGRADO_DE_REPRODUCAO_E_VALIDACAO.md): organiza as sete fases do projeto, separa reprodução histórica de aperfeiçoamento, define matriz de validação e critérios de avanço, revisão e suspensão.
+
+**Estado:** protocolo prospectivo; não representa novos resultados numéricos nem validação empírica.
