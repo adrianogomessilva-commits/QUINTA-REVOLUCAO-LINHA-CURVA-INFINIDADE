@@ -132,3 +132,6 @@ Especifica uma regra de três zonas para contrastes previamente definidos: difer
 
 
 | [Caderno 032](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_032_CASOS_ANALITICOS_REGRA_TRES_ZONAS.md) | Casos analíticos de referência para a regra de três zonas; direção P+/P−, fronteiras, invariantes e plano REF1–REF7 | Especificação determinística; testes não executados |
+
+
+| [Caderno 033](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_033_DEMONSTRACAO_PARTICAO_REGRA_TRES_ZONAS.md) | Demonstra exclusividade, exaustividade e simetria da regra P+/P−/A/U no domínio válido | Demonstração algébrica condicional; testes LOG1–LOG7 não executados |
