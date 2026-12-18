@@ -396,3 +396,12 @@ Converte a especificação do Caderno 058 em protocolo por camadas. Congela fixt
 Especifica representação interna canônica, normalização, adição, subtração, multiplicação, divisão, comparação exata, controle de crescimento de inteiros e integração com o verificador LP. Inclui doze casos algébricos de referência e propriedades que a implementação deverá testar.
 
 **Estado:** especificação e resultados esperados deduzidos algebricamente; RAT1–RAT12 e testes de propriedades não executados. Sem código, benchmark ou validação computacional. Fórmulas 001–122 preservadas.
+
+
+## Caderno 061 — Especificação integrada dos certificados racionais
+
+- [Caderno 061 — Especificação integrada dos certificados racionais](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_061_ESPECIFICACAO_INTEGRADA_CERTIFICADOS_RACIONAIS.md)
+
+Integra os contratos dos Cadernos 058–060: representação racional externa e interna, pacote de certificado, verificação LP/Farkas, ordem normativa de validação, estados de saída, precedência, limites de recursos, rastreabilidade e plano de conformidade por etapas.
+
+**Estado:** especificação documental; parser, canonicalização executável, digest real, núcleo racional e verificador ainda não implementados. RAT1–RAT12, FMT1–FMT12 e PROT1–PROT16 não executados. Fórmulas 001–122 preservadas.
