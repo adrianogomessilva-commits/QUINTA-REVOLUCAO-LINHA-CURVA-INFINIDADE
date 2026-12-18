@@ -270,3 +270,12 @@ Estuda \(\theta=x/2+1/4\), reduz a função original a \(x^2/2\), deriva o limit
 Generaliza \(\theta=x\) para \(\theta=\alpha x+\beta\), deriva o oráculo quadrático independente e compara-o com a relaxação de McCormick. Um exemplo racional mostra melhoria do limite após subdivisão, mas gap de branch-and-bound ainda aberto.
 
 **Estado:** deduções analíticas; AFF1–AFF10 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 048 — Inclinação negativa, inclinação nula e intervalos assimétricos
+
+- [Caderno 048 — Inclinação negativa, inclinação nula e intervalos assimétricos no domínio afim](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_048_INCLINACAO_NEGATIVA_ZERO_INTERVALOS_ASSIMETRICOS.md)
+
+Demonstra a exatidão da relaxação inferior para o mínimo de \(x\theta\) sob relação afim decrescente em uma dimensão e a representação exata quando a coordenada correlacionada é constante. Restringe expressamente a conclusão ao produto puro e aos limites exatos.
+
+**Estado:** deduções analíticas; testes NEG1–NEG5, ZERO1–ZERO2, ASYM1, SIGN1 e SCOPE1 propostos, não executados. Fórmulas 001–122 preservadas.
