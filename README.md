@@ -649,3 +649,10 @@ Foi acrescentado o [Caderno Técnico Experimental 097](04_REVISOES_E_VALIDACOES/
 Foi acrescentado o [Caderno Técnico Experimental 098](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_098_ERRATA_CONTROLADA_ACHADOS_097.md), proposta de errata controlada para os dez achados do Caderno 097. O documento esclarece framing e término de mensagem, propõe bootstrap fixo, distingue níveis de identidade do runtime, apresenta duas políticas explícitas para chaves duplicadas sem escolher uma, decompõe o orçamento de retenção, organiza a política Unicode e define maturidade como vetor de dimensões independentes. Doze fixtures foram propostos, ainda não executados.
 
 **Estado:** proposta documental não aprovada, não congelada e não implementada. Transporte/framing, bootstrap, valores/unidades de recursos, escolha A/B, precedência completa, identidade do runtime, gramática versionada e governança continuam pendentes. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 099 — revisão adversarial.
+
+
+## Continuidade técnica — Caderno 099
+
+Foi acrescentado o [Caderno Técnico Experimental 099](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_099_REVISAO_ADVERSARIAL_CADERNO_098.md), revisão adversarial documental do Caderno 098. Foram registrados dez achados (sete P0 e três P1) sobre prova de término da mensagem, precedência, ordenação de eventos, identidade do bootstrap, duplicatas/hash, contagem de recursos, limites locais, Unicode incremental e maturidade. Dez fixtures foram propostos, ainda não executados.
+
+**Estado:** revisão documental, sem implementação, testes, fuzzing, comparação diferencial ou validação computacional. O Caderno 098 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 100 — errata controlada.
