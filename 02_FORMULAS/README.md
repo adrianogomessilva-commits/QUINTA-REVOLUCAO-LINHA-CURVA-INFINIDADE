@@ -1,20 +1,19 @@
-# Índice documental — Linha/Curva da Infinidade
+# Índice documental — Linha/Curva da Infinitude
 
 | Documento | Conteúdo | Estado |
 |---|---|---|
-| [README.md](../README.md) | Visão geral, autoria, propósito e princípios | Criado |
-| [Registro Mestre e Plano de Recuperação](../REGISTRO_MESTRE_E_PLANO_DE_RECUPERACAO.md) | Estado do arquivo, integridade histórica, pauta 119–120 | Criado |
-| [Fundamentos Conceituais](../01_FUNDAMENTOS_CONCEITUAIS.md) | Linha conceitual, notações iniciais, distinções e questões abertas | Criado |
-| [Fórmulas 113–118](FORMULAS_113_118_REGISTRO_RECUPERADO.md) | Fórmulas e glossário mínimo recuperável | Criado; precisa conferência com originais |
+| [README.md](../README.md) | Visão geral, autoria, propósito e princípios | Atualizado |
+| [Registro Mestre e Plano de Recuperação](../REGISTRO_MESTRE_E_PLANO_DE_RECUPERACAO.md) | Estado do arquivo, integridade histórica e recuperação das fórmulas | Em atualização progressiva |
+| [Fundamentos Conceituais](../01_FUNDAMENTOS_CONCEITUAIS.md) | Linha conceitual, notações iniciais, distinções e questões abertas | Documento de fundamentos |
+| [Fórmulas 113–118](FORMULAS_113_118_REGISTRO_RECUPERADO.md) | Fórmulas e glossário mínimo recuperável | Precisa de conferência com originais |
 | Fórmulas 001–112 | Blocos da sequência anterior | A organizar a partir do resumo e dos registros originais |
 | Glossário geral completo | Símbolos e operadores de toda a sequência | Pendente de reconstrução fiel e validação |
-| Fórmulas 119–120 | Relação entre características ao longo das escalas | Pauta registrada; ainda não formalizadas |
+| [Fórmulas 119–120](FORMULAS_119_120.md) | Perfil multiescalar da relação entre duas características e reaparecimento com comparação de intensidade/direção/configuração | Proposta formalizada; validação empírica pendente |
+| [Comparação científica e plano de validação 119–120](../04_REVISOES_E_VALIDACOES/COMPARACAO_CIENTIFICA_E_PLANO_DE_VALIDACAO_119_120.md) | Scale-space, redes multicamadas, invariância de medida, MAUP, V&V/UQ e protocolo de comparação | Revisão preliminar; não sistemática |
+| [Programa interdisciplinar](../04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md) | Matriz interdisciplinar, cálculos sintéticos, Fórmula 122 e protocolo progressivo | Plano de pesquisa; exemplos iniciais sintéticos |
+| [Caderno Técnico Experimental 001](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md) | Teste controlado de associação multiescalar, inversão de sinal, P–A–P, ruído e controle nulo | Teste sintético reproduzível; não é validação empírica |
 
 ## Regra de integridade
 Não chamar uma reconstrução baseada em resumo de transcrição literal. Quando o registro original for recuperado, conferir e ampliar sem apagar o histórico ou alterar silenciosamente fórmulas anteriores.
 
-| [Fórmulas 119–120](FORMULAS_119_120.md) | Perfil da relação entre duas características e reaparecimento com comparação de intensidade/direção/configuração | Proposta formalizada; validação pendente |
-| [Comparação científica e plano de validação](../04_REVISOES_E_VALIDACOES/COMPARACAO_CIENTIFICA_E_PLANO_DE_VALIDACAO_119_120.md) | Métodos semelhantes, contribuições candidatas, prós/contras e protocolo de testes | Revisão preliminar; não sistemática |
-
-
-| [Programa interdisciplinar de comparação, cálculos e validação](../04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md) | Matriz de comparação científica, exemplos matemáticos, Fórmula 122 e protocolo progressivo de experiências | Documento de pesquisa inicial; exemplos sintéticos; validação empírica pendente |
+A sequência deve permanecer cumulativa. Fórmulas 121 e 122 e quaisquer desenvolvimentos posteriores devem receber documentação própria, com glossário completo, sem serem confundidos com resultados empiricamente validados.
