@@ -302,3 +302,10 @@ Não avançar à implementação enquanto houver ambiguidade material no contrat
 **Não realizado:** revisão independente do contrato, congelamento formal após aprovação, parser, serializador, canonicalização byte a byte, digest de produção, núcleo racional implementado, verificador, testes automatizados, fuzzing, benchmark ou validação computacional.
 
 **Conclusão:** Caderno 068 é uma especificação documental proposta. A matemática dos exemplos foi deduzida algebricamente no texto; nenhum software foi executado. Fórmulas 001–122 permanecem intactas. Nenhuma fórmula principal foi criada, alterada ou renumerada.
+
+
+## Complemento posterior — Caderno 071
+
+O Caderno 071 apresenta uma matriz proposta de compatibilidade entre claim, certificate_type, campos, verificações e resultados. A matriz preserva os quatro claims e os dois tipos de certificado desta versão. Para PRIMAL_FEASIBILITY, mantém LP_PRIMAL_DUAL por compatibilidade com o esquema atual, mas limita a conclusão a Az=b e z≥0; dual_y é estruturalmente exigido, porém não é usado para inferir viabilidade dual ou otimalidade. Para OPTIMALITY, gap positivo resulta em rejeição matemática do claim, sem rebaixamento automático. Combinações não listadas são rejeitadas.
+
+Este complemento não altera silenciosamente o contrato normativo original. Os critérios do Caderno 071 aguardam aprovação e incorporação por errata versionada. Até lá, o Caderno 068 permanece rascunho documental, não congelado para implementação. Ver [Caderno 071](CADERNO_TECNICO_EXPERIMENTAL_071_MATRIZ_COMPATIBILIDADE_CLAIM_CERTIFICATE_RESULTADO.md).
