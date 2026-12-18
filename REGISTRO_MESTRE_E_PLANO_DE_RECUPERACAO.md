@@ -680,3 +680,12 @@ O Caderno 069 propõe resoluções, apresenta um pacote LP-OPT-01 integral ilust
 **Estado real:** auditoria documental, não validação computacional. O Caderno 068 não deve ser declarado congelado nem pronto para implementação até que as propostas do 069 sejam revisadas e incorporadas por errata controlada. Parser, serializador, digest de produção, verificador, testes automatizados, fuzzing e benchmark continuam não realizados. Fórmulas 001–122 preservadas; nenhuma fórmula principal criada, alterada ou renumerada.
 
 **Reconciliação histórica:** registros anteriores que descrevem integrity como opcional ou apontam para um nome de arquivo alternativo do Caderno 068 ficam identificados como históricos e supersedidos pela revisão documental, sem apagamento de sua proveniência.
+
+
+## Atualização — Caderno Técnico Experimental 070
+
+Foi publicado o [Caderno 070 — Pacotes completos de referência LP/Farkas e revisão dos achados documentais](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_070_PACOTES_REFERENCIA_LP_FARKAS_E_REVISAO_ACHADOS.md). Foram construídos quatro pacotes completos com as seis seções do envelope: PRIMAL_FEASIBILITY, PRIMAL_DUAL_BOUND, OPTIMALITY e INFEASIBILITY_FARKAS. Cada pacote recebeu conferência algébrica manual e resultado esperado. Também foram definidos dez casos negativos adicionais.
+
+**Autocorreção metodológica:** a revisão do Caderno 069 concluiu que a ausência de um certificado primal-only não é, por si só, contradição do contrato 068. O tipo LP_PRIMAL_DUAL pode conter ambos os vetores, enquanto o claim PRIMAL_FEASIBILITY limita a conclusão à viabilidade primal. A069-01 foi reclassificado como decisão de minimalidade, não como bloqueio estrutural. O histórico do Caderno 069 permanece preservado e a revisão está documentada no Caderno 070.
+
+**Estado real:** quatro fixtures documentais completas, conferidas manualmente; nenhuma foi executada por parser/verificador. Testes, fuzzing, digest e validação computacional não realizados. O contrato 068 continua em rascunho até fechamento dos itens da seção 10 do Caderno 070. Fórmulas 001–122 permanecem intactas.
