@@ -175,6 +175,6 @@ Toda alteração deve indicar o nó afetado, os nós descendentes, os testes imp
 
 **Não realizado:** implementação, execução de testes, medição de cobertura, fuzzing, benchmark, comparação independente e validação computacional.
 
-**Próxima etapa recomendada:** Caderno 068 — congelamento da especificação mínima da instância LP/Farkas e do envelope de entrada, com catálogo de campos obrigatórios, tipos, dimensões, convenções, estados de rejeição e exemplos canônicos/inválidos. O congelamento deve anteceder a escolha de parser e digest de produção.
+**Continuidade após a publicação do Caderno 068:** a especificação mínima da instância LP/Farkas e do envelope de entrada foi desenvolvida no Caderno 068 como contrato documental proposto. A próxima etapa é revisar e congelar formalmente esse contrato, resolver ambiguidades remanescentes e só depois definir serialização/canonicalização e digest de produção. Parser e verificador continuam bloqueados até a conclusão dessas etapas.
 
 Este caderno não cria fórmula principal, não modifica as Fórmulas 001–122 e não declara o verificador validado.
