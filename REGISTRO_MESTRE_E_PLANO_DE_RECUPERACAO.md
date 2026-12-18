@@ -219,3 +219,12 @@ Foi acrescentado o [Caderno 022 — Identificabilidade e equivalência observaci
 O caderno demonstra, dentro do esquema de observação do Caderno 021, que uma reparametrização bijetiva da variável latente pode preservar exatamente as observações. Define equivalência observacional entre modelos e distingue identificabilidade, identificabilidade parcial, não identificabilidade e indeterminação. Propõe seis testes sintéticos envolvendo reparametrização, âncoras, indicadores redundantes, intervenções e equivalência aproximada.
 
 **Limite:** a proposição é matemática e condicional ao modelo definido. Os testes sintéticos ainda não foram executados; não há resultados numéricos nem validação empírica. Nenhuma fórmula numerada foi criada, alterada ou renumerada.
+
+
+## 18. Testes de identificabilidade e critérios de refutação — Caderno 023
+
+Foi acrescentado o [Caderno 023 — Testes de identificabilidade e critérios de refutação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_023_TESTES_DE_IDENTIFICABILIDADE_E_CRITERIOS_DE_REFUTACAO.md).
+
+O documento distingue quatro níveis de equivalência (coincidência amostral, equivalência distributiva sob protocolo, equivalência restrita e equivalência estrutural por transformação admissível). Inclui exemplo algébrico controlado, condições para uma âncora independente, critérios de refutação por hipótese, matriz operacional de decisão e nove cenários sintéticos S1–S9.
+
+**Limite:** exemplos algébricos verificáveis por substituição; os cenários computacionais não foram executados. Não há resultados empíricos novos. Nenhuma fórmula numerada foi criada, modificada ou renumerada.
