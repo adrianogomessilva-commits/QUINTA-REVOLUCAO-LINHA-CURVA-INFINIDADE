@@ -45,12 +45,13 @@ Material exploratório e educacional. A publicação aberta permite leitura e re
 
 **Estado:** as fórmulas foram formalizadas como propostas metodológicas; ainda não foram validadas empiricamente. A análise de literatura é preliminar, não uma revisão sistemática nem uma afirmação de ineditismo.
 
-## Programa interdisciplinar e cálculos
+## Programa interdisciplinar e cadernos técnicos
 - [Programa interdisciplinar de comparação, cálculos e validação](04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md): matriz interdisciplinar, cálculos sintéticos, Fórmula 122 e plano de validação.
-- [Caderno Técnico Experimental 001 — Associação multiescalar e mudança de direção](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md): teste controlado com suavização gaussiana, inversão de sinal, P–A–P orientado, análise de ruído e controle nulo.
-- [Caderno Técnico Experimental 002 — Sensibilidade a escalas, limiares e contagem de episódios](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_002_SENSIBILIDADE_E_EPISODIOS.md): sensibilidade aos limiares e à densidade de escalas; distingue combinações de índices de episódios independentes.
-- [Caderno Técnico Experimental 003 — Relação temporal em dados macroeconômicos públicos](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_003_DADOS_MACROECONOMICOS_ESCALAS_TEMPORAIS.md): exploração histórica real com desemprego e inflação em escalas temporais.
-- [Caderno Técnico Experimental 004 — Diagnósticos de estacionariedade e quebra estrutural](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_004_DIAGNOSTICOS_DE_ESTACIONARIEDADE.md): testes ADF, KPSS e Zivot–Andrews, com resultados sensíveis à tendência, persistência e possível quebra estrutural.
-- [Caderno Técnico Experimental 005 — Separação entre tendência e ciclo e sensibilidade ao método](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_005_TENDENCIA_CICLO_E_METODOS.md): compara tendências e ciclos HP, primeiras diferenças, detrending linear e regressão preditiva de Hamilton.
+- [Caderno 001 — Associação multiescalar e mudança de direção](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md): sinais sintéticos controlados, inversão de sinal, ruído e controle nulo.
+- [Caderno 002 — Sensibilidade a escalas, limiares e contagem de episódios](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_002_SENSIBILIDADE_E_EPISODIOS.md): sensibilidade aos limiares e à densidade de escalas; triplos e multiplicidade.
+- [Caderno 003 — Relação temporal em dados macroeconômicos públicos](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_003_DADOS_MACROECONOMICOS_ESCALAS_TEMPORAIS.md): exploração histórica real com desemprego e inflação em escalas temporais.
+- [Caderno 004 — Diagnósticos de estacionariedade e quebra estrutural](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_004_DIAGNOSTICOS_DE_ESTACIONARIEDADE.md): testes ADF, KPSS e Zivot–Andrews.
+- [Caderno 005 — Separação entre tendência e ciclo e sensibilidade ao método](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_005_TENDENCIA_CICLO_E_METODOS.md): tendências/ciclos HP, diferenças, detrending linear e regressão preditiva.
+- [Caderno 006 — Episódios canônicos, sobreposição e estabilidade das intensidades](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_006_EPISODIOS_CANONICOS_E_ESTABILIDADE.md): comparação de triplos permissivos, episódios contínuos e seleção não sobreposta; revisão estatística da Fórmula 122.
 
 Os cadernos são registros progressivos de estudo. Os experimentos sintéticos não são validação empírica; as análises macroeconômicas são descritivas e não demonstram causalidade nem validam as fórmulas de modo geral.
