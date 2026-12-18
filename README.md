@@ -581,3 +581,9 @@ O [Caderno Técnico Experimental 087](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_E
 O [Caderno Técnico Experimental 088](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_088_ERRATA_CONTROLADA_CORRECAO_ACHADOS_087.md) apresenta errata controlada proposta para os seis achados do Caderno 087: corrige o exemplo schema_id; define regras de registro imutável/versionado dos perfis; amplia os requisitos de orçamento da detecção de chaves duplicadas; fixa convenções de offsets e eventos lógicos; retira regex auxiliar da referência normativa; e propõe E0 para classificar perfil local incompatível sem atribuir falha matemática ao pacote.
 
 **Estado:** proposta documental não aprovada, não congelada e não implementada. Registro concreto, identificação de conteúdo, limites numéricos, fixtures e testes permanecem pendentes. Fórmulas 001–122 e Cadernos 001–087 preservados. Próxima etapa: Caderno 089 — revisão adversarial.
+
+## Continuidade técnica — Caderno 089
+
+O [Caderno Técnico Experimental 089](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_089_REVISAO_ADVERSARIAL_CADERNO_088.md) revisa adversarialmente o Caderno 088 e registra seis achados sobre E0 e descoberta do schema, integridade ainda não operacional do perfil, separação entre estado ambiental e veredito do pacote, reprodução histórica de perfis retirados, portabilidade dos limites de operações e precedência intraevento.
+
+**Estado:** revisão documental, sem testes computacionais. O Caderno 088 requer errata controlada. Fórmulas 001–122 e Cadernos 001–088 preservados. Próxima etapa: Caderno 090 — errata controlada.
