@@ -751,3 +751,10 @@ A revisão não encontrou motivo para alterar as condições matemáticas declar
 Foi acrescentado o **Caderno Técnico Experimental 078 — Errata controlada para resolução dos achados 077**. A proposta define bootstrap e seleção exata de schema; matriz fechada dos quatro pares claim/certificate; distinção entre reconhecimento lexical e canonicalidade de racionais; parsing limitado com precedência de recursos; schema exato de integrity; retirada de REPORT_* do núcleo matemático 0.1.x; e preservação de dual_y como requisito estrutural herdado, não como necessidade matemática de PRIMAL_FEASIBILITY.
 
 **Estado:** proposta documental não aprovada, não congelada e não implementada. Limites operacionais, serialização byte a byte, digest, payloads integrais de fixtures, parser, verificador, testes e revisão independente permanecem pendentes. Fórmulas 001–122 e Cadernos 001–077 preservados; nenhuma fórmula principal foi criada, alterada ou renumerada.
+
+
+## Errata controlada proposta — Caderno Técnico Experimental 078
+
+Foi acrescentado o [Caderno 078](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_078_ERRATA_CONTROLADA_RESOLUCAO_077.md), em resposta aos oito achados do Caderno 077. A proposta define envelope-bootstrap e seleção exata de schema; enumera os quatro pares admitidos claim/certificate para LP racional 0.1.0; harmoniza combinações conhecidas não admitidas como REJECTED_UNSUPPORTED_SCOPE; separa reconhecimento lexical de canonicalidade racional; fixa a representação documental de integrity; descreve parsing incremental com limites; retira REPORT_* do núcleo matemático; e registra a dívida estrutural de dual_y.
+
+**Estado:** proposta documental não aprovada nem congelada. O catálogo statement_version, os limites concretos, gramática byte a byte, parser, serialização/canonicalização, digest, implementação, execução de fixtures e revisão independente permanecem pendentes. D078-01 a D078-14 foram especificados, não executados. Fórmulas 001–122 e Cadernos 001–077 permanecem preservados; nenhuma fórmula principal foi criada ou renumerada.
