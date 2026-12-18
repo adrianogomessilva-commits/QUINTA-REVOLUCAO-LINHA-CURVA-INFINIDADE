@@ -628,3 +628,10 @@ Foi acrescentado o [Caderno Técnico Experimental 094](04_REVISOES_E_VALIDACOES/
 Foi acrescentado o [Caderno Técnico Experimental 095](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_095_REVISAO_ADVERSARIAL_CADERNO_094.md), revisão adversarial documental do Caderno 094. Foram registrados dez achados (oito P0 e dois P1) sobre limite de bytes/EOF, BOM, captura consistente do snapshot, dependências mutáveis, limites do parser, Unicode/surrogates, duplicatas, governança/âncora de confiança e reprodução histórica. Também foram propostos dezesseis fixtures adversariais, ainda não executados.
 
 **Estado:** revisão documental, sem implementação, testes automatizados, fuzzing, comparação diferencial ou validação computacional. O Caderno 094 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 096 — errata controlada.
+
+
+## Continuidade técnica — Caderno 096
+
+Foi acrescentado o [Caderno Técnico Experimental 096](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_096_ERRATA_CONTROLADA_ACHADOS_095.md), proposta de errata controlada para os dez achados do Caderno 095. O documento esclarece a fronteira B/EOF, BOM e UTF-8, captura e materialização de snapshot, limites do parser genérico, decodificação Unicode, escopo por objeto das chaves duplicadas, governança de perfis, níveis de reprodução histórica e maturidade das evidências. Foram propostos dez novos fixtures, ainda não executados.
+
+**Estado:** proposta documental não aprovada, não congelada e não implementada. Framing, valores de recursos, máquina de estados completa, confiança, schema de relatório, mecanismos de snapshot e testes continuam pendentes. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 097 — revisão adversarial.
