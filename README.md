@@ -452,3 +452,10 @@ Foi acrescentado o [Caderno Técnico Experimental 065](04_REVISOES_E_VALIDACOES/
 Foi acrescentado o [Caderno 068](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_068_CONTRATO_ENTRADA_VERIFICADOR_LP_FARKAS.md), que define o modelo lógico do pacote de entrada, campos obrigatórios e opcionais, convenções matemáticas LP primal-dual e Farkas, tipos e dimensões, gramática racional canônica, política para campos desconhecidos/duplicados, estados e exemplos válidos/inválidos.
 
 **Estado:** especificação documental LPF-INPUT-1.0-draft. Serialização física, canonicalização byte a byte, digest, limites concretos de recursos e linguagem/runtime ainda estão deliberadamente em aberto. Parser, verificador e digest de produção não implementados; testes não executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno Técnico 068 — Contrato mínimo de entrada do verificador LP/Farkas
+
+Foi acrescentado o [Caderno 068](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_068_CONTRATO_MINIMO_ENTRADA_VERIFICADOR_LP_FARKAS.md), que define a estrutura lógica mínima da entrada do verificador: LP racional na forma padrão de minimização, dual associado, certificado de inviabilidade de Farkas, campos do envelope, tipos, dimensões, racionais canônicos, compatibilidade entre afirmação e certificado, política de chaves e estados de saída. Inclui fixtures algébricas positivas, negativas e estruturais, com resultados esperados ainda não executados por software.
+
+**Estado:** especificação documental proposta. A serialização byte a byte, canonicalização física, algoritmo digest, limites concretos de recursos e linguagem/runtime permanecem em aberto. Parser, verificador e digest de produção não implementados; testes não executados. Fórmulas 001–122 e Cadernos 001–067 preservados.
