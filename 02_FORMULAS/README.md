@@ -261,3 +261,12 @@ Deriva o oráculo para q=cxθ+dx+e com θ=x; compara curvatura positiva e negati
 Estuda \(\theta=x/2+1/4\), reduz a função original a \(x^2/2\), deriva o limite inicial de McCormick \(-1/2\) e demonstra que a subdivisão em duas regiões fornece limite global 0, igual ao ótimo e à incumbente.
 
 **Estado:** demonstração algébrica racional; AFF1–AFF10 propostos, não executados automaticamente; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–046 preservados.
+
+
+## Caderno 047 — Domínio correlacionado afim
+
+- [Caderno 047 — Domínio correlacionado afim: oráculo quadrático e relaxação de McCormick](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_047_DOMINIO_CORRELACIONADO_AFINIDADE.md)
+
+Generaliza \(\theta=x\) para \(\theta=\alpha x+\beta\), deriva o oráculo quadrático independente e compara-o com a relaxação de McCormick. Um exemplo racional mostra melhoria do limite após subdivisão, mas gap de branch-and-bound ainda aberto.
+
+**Estado:** deduções analíticas; AFF1–AFF10 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
