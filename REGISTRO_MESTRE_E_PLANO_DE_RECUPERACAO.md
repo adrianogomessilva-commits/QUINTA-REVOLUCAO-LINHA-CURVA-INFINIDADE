@@ -471,3 +471,12 @@ O caderno consolida limites inferiores locais das relaxações e valores incumbe
 Também especifica uma trilha mínima de auditoria e uma pontuação heurística de subdivisão, explicitamente não tratada como certificado. Foram propostos BB1–BB12.
 
 **Estado:** formalização matemática; BB1–BB12 não executados; sem implementação, solver, benchmark, simulação, aritmética intervalar executada, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–043 preservados.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 045
+
+Foi acrescentado o [Caderno 045 — Exemplo racional completo: oráculo bilinear, subdivisão e certificado global](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_045_EXEMPLO_RACIONAL_ORACULO_BILINEAR.md). O exemplo usa Ω={(x,θ): θ=x, −1≤x≤1} e q(x,θ)=xθ+1/4. A solução original é q*=1/4. A relaxação na caixa inicial fornece limite inferior −3/4, enquanto o ponto admissível (0,0) fornece incumbente 1/4. Após subdividir em [-1,0] e [0,1], cada relaxação filha fornece limite inferior 1/4. As duas regiões cobrem o domínio; portanto o limite global e a incumbente coincidem, o gap é zero e o ótimo fica certificado exatamente.
+
+O documento fornece livro-razão da árvore, valores racionais exatos, glossário e dez testes de referência OR1–OR10.
+
+**Estado:** demonstração algébrica exata no documento; OR1–OR10 ainda não executados automaticamente; sem implementação, solver, benchmark, simulação, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–044 preservados.
