@@ -689,3 +689,14 @@ Foi publicado o [Caderno 070 — Pacotes completos de referência LP/Farkas e re
 **Autocorreção metodológica:** a revisão do Caderno 069 concluiu que a ausência de um certificado primal-only não é, por si só, contradição do contrato 068. O tipo LP_PRIMAL_DUAL pode conter ambos os vetores, enquanto o claim PRIMAL_FEASIBILITY limita a conclusão à viabilidade primal. A069-01 foi reclassificado como decisão de minimalidade, não como bloqueio estrutural. O histórico do Caderno 069 permanece preservado e a revisão está documentada no Caderno 070.
 
 **Estado real:** quatro fixtures documentais completas, conferidas manualmente; nenhuma foi executada por parser/verificador. Testes, fuzzing, digest e validação computacional não realizados. O contrato 068 continua em rascunho até fechamento dos itens da seção 10 do Caderno 070. Fórmulas 001–122 permanecem intactas.
+
+
+## Atualização — Caderno Técnico Experimental 071
+
+Foi publicado o [Caderno 071 — Matriz normativa de compatibilidade entre afirmação, certificado, campos e resultado](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_071_MATRIZ_COMPATIBILIDADE_CLAIM_CERTIFICATE_RESULTADO.md). A matriz relaciona os quatro claims aceitos no escopo LP/Farkas aos tipos de certificado, campos obrigatórios, dimensões, verificações matemáticas, estados positivos e limites de conclusão.
+
+A regra central é não ampliar a conclusão além do claim. Para PRIMAL_FEASIBILITY, o contrato 0.1.x mantém LP_PRIMAL_DUAL e exige ambos os vetores estruturalmente, mas só verifica Az=b e z≥0; dual_y não autoriza conclusão dual ou de otimalidade. Para OPTIMALITY, gap positivo rejeita o claim, sem downgrade automático para PRIMAL_DUAL_BOUND. Combinações não listadas são rejeitadas.
+
+Foram especificados doze vetores T071-01 a T071-12, incluindo o caso em que dual_y é estruturalmente válido, porém matematicamente inviável, sem afetar a conclusão estritamente primal. Esses vetores não foram executados.
+
+**Estado real:** matriz documental proposta; sem implementação, parser, digest, testes automatizados, fuzzing, benchmark ou validação computacional. O Caderno 068 continua não congelado até aprovação da matriz e errata controlada. Fórmulas 001–122 preservadas.
