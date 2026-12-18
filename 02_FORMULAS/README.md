@@ -29,6 +29,9 @@
 | [Caderno 016](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_016_AUDITORIA_DOCUMENTAL_CONTROLES_CIRCULARES.md) | Auditoria documental dos Cadernos 012–015; especificação reprodutível, validade do deslocamento restrito e plano de reprodução | Auditoria documental; nenhum recálculo novo realizado |
 | [Caderno 011](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_011_OCEANOGRAFIA_AUTOCORRELACAO_E_SUAVIZACAO.md) | Dados oceânicos históricos e controle nulo; autocorrelação aumenta com suavização, inclusive em ruído branco | Exploração empírica + controle sintético; efeito do filtro demonstrado no cenário testado |
 
+
+| [Caderno 017](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_017_PROTOCOLO_INTEGRADO_DE_REPRODUCAO_E_VALIDACAO.md) | Protocolo integrado de reprodução histórica, validação estatística, revisão das Fórmulas 119–122 e continuidade das sete fases | Protocolo prospectivo; sem novos resultados numéricos |
+
 ## Regra de integridade
 Não chamar uma reconstrução baseada em resumo de transcrição literal. Quando o registro original for recuperado, conferir e ampliar sem apagar o histórico ou alterar silenciosamente fórmulas anteriores.
 
