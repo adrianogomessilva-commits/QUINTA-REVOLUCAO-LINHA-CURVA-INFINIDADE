@@ -104,3 +104,10 @@ Diferencia preservação relativa a uma tarefa, transformação reversível, per
 - [Caderno 028 — Distinguibilidade e recuperação de características entre escalas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_028_DISTINGUIBILIDADE_ENTRE_ESCALAS.md) | Formalização matemática preliminar: indistinguibilidade como relação de equivalência; comparação de escalas por refinamento de partições; observação conjunta; critério necessário e suficiente para recuperação exata de uma tarefa; exemplos de escalas incomparáveis. Proposições demonstradas sob modelo determinístico; testes computacionais e validação empírica pendentes.
 
 **Integridade:** nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+
+## Caderno 029 — Distinguibilidade probabilística e amostras finitas
+- [Caderno 029 — Distinguibilidade probabilística e amostras finitas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_029_DISTINGUIBILIDADE_PROBABILISTICA_E_AMOSTRAS_FINITAS.md) | Formalização baseada em variação total, erro ótimo binário sob priors/custos iguais, amostras independentes e desigualdade de processamento. Testes P1–P8 e validação empírica pendentes.
+
+**Integridade:** nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
