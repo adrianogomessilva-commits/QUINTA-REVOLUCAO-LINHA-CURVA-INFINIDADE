@@ -65,6 +65,7 @@ Links:
 - [Caderno 008](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_008_DEPENDENCIA_E_INCERTEZA_FORMULA_122.md)
 - [Caderno 009](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_009_ERROS_DE_CLASSIFICACAO_E_EPISODIOS.md)
 - [Caderno 010](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_010_CONSENSO_E_ERRO_SISTEMATICO.md)
+- [Caderno 011](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_011_OCEANOGRAFIA_AUTOCORRELACAO_E_SUAVIZACAO.md)
 
 ## 5. Princípios de rigor
 
@@ -86,10 +87,11 @@ Links:
 1. Continuar a comparação interdisciplinar, começando por estudos com dados públicos, métodos convencionais bem definidos e resultados reproduzíveis.
 2. Aprofundar a série macroeconômica com modelos de referência, tratamento de dependência temporal e mudanças de regime, sem inferir causalidade de correlação.
 3. Testar filtros e métodos alternativos, reconhecendo que toda transformação possui pressupostos e limitações.
-4. Continuar a comparar regras de agrupamento de episódios e avaliar se o maior número de episódios é realmente o objetivo adequado em cada domínio.
-5. Formalizar a Fórmula 122 em documento individual, incluindo comparabilidade, dispersão descritiva, autocorrelação e inferência.
-6. Recuperar os registros literais antigos e revisar a sequência 001–118 sem reconstruir conteúdo ausente por adivinhação.
-7. Ampliar o programa empírico a outros domínios somente depois de definir pergunta, escalas, dados, métodos de referência e critérios de sucesso.
+4. Em toda análise transformada, incluir controles nulos/negativos submetidos à mesma transformação, para medir padrões que o procedimento pode criar por si só.
+5. Continuar a comparar regras de agrupamento de episódios e avaliar se o maior número de episódios é realmente o objetivo adequado em cada domínio.
+6. Formalizar a Fórmula 122 em documento individual, incluindo comparabilidade, dispersão descritiva, autocorrelação e inferência.
+7. Recuperar os registros literais antigos e revisar a sequência 001–118 sem reconstruir conteúdo ausente por adivinhação.
+8. Ampliar o programa empírico a outros domínios somente depois de definir pergunta, escalas, dados, métodos de referência e critérios de sucesso.
 
 ## 7. Estado atual
 
