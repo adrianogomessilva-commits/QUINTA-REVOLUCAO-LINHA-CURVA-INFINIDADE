@@ -243,3 +243,12 @@ Integra limites inferiores das relaxações por região e limites superiores de 
 Instância racional com domínio correlacionado θ=x. Demonstra solução exata q*=1/4, limite inicial de McCormick −3/4, limites filhos 1/4 e gap global zero após subdivisão.
 
 **Estado:** demonstração algébrica; OR1–OR10 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 046 — Família de oráculos racionais
+
+- [Caderno 046 — Família de oráculos racionais: curvatura, posição do mínimo e exatidão da relaxação](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_046_FAMILIA_ORACULOS_QUADRATICOS.md)
+
+Deriva o oráculo para q=cxθ+dx+e com θ=x; compara curvatura positiva e negativa, mínimos internos e de fronteira, e registra uma subdivisão que melhora o limite sem fechar o gap.
+
+**Estado:** deduções analíticas; FAM1–FAM10 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
