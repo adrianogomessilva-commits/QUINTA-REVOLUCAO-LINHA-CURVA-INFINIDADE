@@ -91,3 +91,9 @@ Propõe medir preservação em relação a uma tarefa explícita, por risco espe
 - [Caderno 026 — Oráculos analíticos para preservação do conhecimento](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_026_ORACULOS_ANALITICOS_PRESERVACAO.md)
 
 Apresenta cinco oráculos exatos: observação perfeita, transformação bijetiva, agregação com perda para uma tarefa, a mesma agregação para uma tarefa diferente e ruído de inversão binária. Resultados derivados analiticamente; simulações ainda não executadas.
+
+
+## Caderno 027 — Preservação, transformação, perda e indeterminação
+- [Caderno 027 — Preservação, transformação, perda e indeterminação](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_027_PRESERVACAO_TRANSFORMACAO_PERDA_INDETERMINACAO.md)
+
+Diferencia preservação relativa a uma tarefa, transformação reversível, perda relativa à tarefa e indeterminação; apresenta matriz de diagnóstico, ficha mínima, oito testes propostos e critérios de falha. Especificação metodológica; testes ainda não executados, sem simulação ou validação empírica. Nenhuma fórmula numerada foi criada ou alterada.
