@@ -61,6 +61,8 @@ Links:
 - [Caderno 004](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_004_DIAGNOSTICOS_DE_ESTACIONARIEDADE.md)
 - [Caderno 005](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_005_TENDENCIA_CICLO_E_METODOS.md)
 - [Caderno 006](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_006_EPISODIOS_CANONICOS_E_ESTABILIDADE.md)
+- [Caderno 007](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_007_VERIFICACAO_EXAUSTIVA_EPISODIOS.md)
+- [Caderno 008](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_008_DEPENDENCIA_E_INCERTEZA_FORMULA_122.md)
 
 ## 5. Princípios de rigor
 
@@ -82,13 +84,13 @@ Links:
 1. Continuar a comparação interdisciplinar, começando por estudos com dados públicos, métodos convencionais bem definidos e resultados reproduzíveis.
 2. Aprofundar a série macroeconômica com modelos de referência, tratamento de dependência temporal e mudanças de regime, sem inferir causalidade de correlação.
 3. Testar filtros e métodos alternativos, reconhecendo que toda transformação possui pressupostos e limitações.
-4. Definir uma regra formal de agrupamento/enumeração de episódios para a Fórmula 121 e submetê-la a testes sintéticos com padrões conhecidos.
-5. Formalizar a Fórmula 122 em documento individual, incluindo condições de comparabilidade e inferência.
+4. Continuar a comparar regras de agrupamento de episódios e avaliar se o maior número de episódios é realmente o objetivo adequado em cada domínio.
+5. Formalizar a Fórmula 122 em documento individual, incluindo comparabilidade, dispersão descritiva, autocorrelação e inferência.
 6. Recuperar os registros literais antigos e revisar a sequência 001–118 sem reconstruir conteúdo ausente por adivinhação.
-7. Só passar a estudos empíricos em novos domínios depois de definir a pergunta, as escalas, os dados, os métodos de referência e os critérios de sucesso.
+7. Ampliar o programa empírico a outros domínios somente depois de definir pergunta, escalas, dados, métodos de referência e critérios de sucesso.
 
 ## 7. Estado atual
 
-**Pesquisa em desenvolvimento.** Há formalizações conceituais, comparações preliminares, testes sintéticos reproduzíveis e uma primeira aplicação exploratória em dados históricos públicos. Ainda não há comprovação empírica independente de vantagem das fórmulas, mecanismo causal, ineditismo ou aplicabilidade universal.
+**Pesquisa em desenvolvimento.** Há formalizações conceituais, comparações preliminares, testes sintéticos reproduzíveis, verificações exaustivas de uma regra combinatória e aplicações exploratórias em dados históricos públicos. Ainda não há comprovação empírica independente de vantagem das fórmulas, mecanismo causal, ineditismo ou aplicabilidade universal.
 
 Este Registro Mestre descreve o estado atual e orienta a continuidade. Não substitui os documentos técnicos nem encerra a investigação.
