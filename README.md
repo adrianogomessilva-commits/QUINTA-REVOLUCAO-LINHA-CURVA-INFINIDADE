@@ -466,3 +466,10 @@ Foi acrescentado o [Caderno 068](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERI
 - [Caderno 070 — Pacotes completos de referência LP/Farkas e revisão dos achados documentais](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_070_PACOTES_REFERENCIA_LP_FARKAS_E_REVISAO_ACHADOS.md): quatro pacotes integrais de referência, conferência algébrica manual, mutações negativas e autocorreção da classificação do achado A069-01.
 
 **Estado:** documentação e conferência manual; sem execução de parser, verificador ou testes automatizados. O contrato 068 permanece não congelado.
+
+
+## Caderno 071 — Matriz de compatibilidade LP/Farkas
+
+- [Caderno 071 — Matriz normativa de compatibilidade entre afirmação, certificado, campos e resultado](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_071_MATRIZ_COMPATIBILIDADE_CLAIM_CERTIFICATE_RESULTADO.md): define quais certificados e campos sustentam cada claim, quais verificações são obrigatórias e quais conclusões ficam proibidas. Inclui doze vetores de teste especificados.
+
+**Estado:** proposta documental ainda sujeita a aprovação; nenhum vetor foi executado em software. O contrato 068 permanece não congelado.
