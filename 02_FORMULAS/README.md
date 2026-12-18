@@ -19,6 +19,7 @@
 | [Caderno 006](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_006_EPISODIOS_CANONICOS_E_ESTABILIDADE.md) | Definição operacional de episódios, sobreposição, seleção de intervalos e variância da Fórmula 122 | Testes sintéticos; regra ainda em avaliação |
 | [Caderno 007](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_007_VERIFICACAO_EXAUSTIVA_EPISODIOS.md) | Verificação exaustiva da seleção de intervalos: 1.398.100 sequências e comparação com busca combinatória | Propriedade combinatória confirmada para a regra testada |
 | [Caderno 008](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_008_DEPENDENCIA_E_INCERTEZA_FORMULA_122.md) | Simulação AR(1), tamanho efetivo de amostra e cobertura de intervalos sob dependência | Resultado sintético; alerta para inferência com episódios dependentes |
+| [Caderno 009](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_009_ERROS_DE_CLASSIFICACAO_E_EPISODIOS.md) | Simulação de inversão de estados e apagamento em U; precisão, revocação e recuperação de episódios | Resultado sintético; sensibilidade da detecção demonstrada no cenário testado |
 
 ## Regra de integridade
 Não chamar uma reconstrução baseada em resumo de transcrição literal. Quando o registro original for recuperado, conferir e ampliar sem apagar o histórico ou alterar silenciosamente fórmulas anteriores.
