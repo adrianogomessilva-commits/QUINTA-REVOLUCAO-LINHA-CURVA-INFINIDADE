@@ -21,6 +21,7 @@
 | [Caderno 008](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_008_DEPENDENCIA_E_INCERTEZA_FORMULA_122.md) | Simulação AR(1), tamanho efetivo de amostra e cobertura de intervalos sob dependência | Resultado sintético; alerta para inferência com episódios dependentes |
 | [Caderno 009](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_009_ERROS_DE_CLASSIFICACAO_E_EPISODIOS.md) | Simulação de inversão de estados e apagamento em U; precisão, revocação e recuperação de episódios | Resultado sintético; sensibilidade da detecção demonstrada no cenário testado |
 | [Caderno 010](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_010_CONSENSO_E_ERRO_SISTEMATICO.md) | Consenso de 1, 3, 5 e 7 avaliadores; erros individuais e compartilhados; Fleiss' kappa versus acurácia | Resultado sintético; consenso não elimina erro comum |
+| [Caderno 011](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_011_OCEANOGRAFIA_AUTOCORRELACAO_E_SUAVIZACAO.md) | Dados oceânicos históricos e controle nulo; autocorrelação aumenta com suavização, inclusive em ruído branco | Exploração empírica + controle sintético; efeito do filtro demonstrado no cenário testado |
 
 ## Regra de integridade
 Não chamar uma reconstrução baseada em resumo de transcrição literal. Quando o registro original for recuperado, conferir e ampliar sem apagar o histórico ou alterar silenciosamente fórmulas anteriores.
