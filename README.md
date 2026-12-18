@@ -540,3 +540,10 @@ Foi acrescentado o [Caderno 079](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERI
 Foi acrescentado o [Caderno 080](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_080_ERRATA_CONTROLADA_CORRECAO_ACHADOS_079.md), proposta de errata documental que responde aos oito achados do Caderno 079. Inclui a matriz completa de compatibilidade com statement_version, a ordem P0–P12 com seleção do schema antes da validação específica, uma tabela única de precedência, a classificação de integrity, a correção textual das condições matemáticas e um fixture de viabilidade primal com dual_y estruturalmente válido, mas matematicamente inviável.
 
 **Status:** proposta documental não aprovada nem congelada. Os casos D080 são propostos, não executados. Não há implementação, parser, serializador, digest, testes automatizados ou validação computacional. Fórmulas 001–122 e Cadernos 001–079 preservados.
+
+
+## Caderno Técnico Experimental 081 — Revisão adversarial do Caderno 080
+
+Foi acrescentado o [Caderno 081](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_081_REVISAO_ADVERSARIAL_CADERNO_080.md), que registra oito achados documentais sobre segurança de recursos, ordem de validação, bootstrap, completude dos fixtures, resultados positivos, classificação de identificadores e determinismo da precedência.
+
+**Status:** revisão documental e conferência algébrica manual limitada. Nenhum fixture foi executado; não houve implementação ou validação computacional. O Caderno 080 permanece não aprovado e não congelado. Fórmulas 001–122 e Cadernos 001–080 preservados.
