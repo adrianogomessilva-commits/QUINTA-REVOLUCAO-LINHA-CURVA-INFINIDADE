@@ -551,3 +551,7 @@ Foi acrescentado o [Caderno 081](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERI
 ## Continuidade técnica — Caderno 082
 
 O [Caderno Técnico Experimental 082](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_082_ERRATA_CONTROLADA_CORRECAO_ACHADOS_081.md) apresenta errata controlada para os oito achados do Caderno 081. O texto separa limites incrementais, bootstrap/schema, validação estrutural e semântica, contagem em fluxo, materialização e verificação matemática. É proposta documental não aprovada nem congelada; não houve implementação nem execução de testes computacionais. Próxima etapa: revisão adversarial no Caderno 083.
+
+## Continuidade técnica — Caderno 083
+
+O [Caderno Técnico Experimental 083](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_083_REVISAO_ADVERSARIAL_CADERNO_082.md) revisa adversarialmente o Caderno 082 e registra seis achados sobre parsing JSON completo versus seleção precoce de schema, determinismo do bootstrap, gramática de identificadores, limites de recursos, taxonomia P10 e chaves duplicadas. Revisão exclusivamente documental, sem testes computacionais. Próxima etapa: Caderno 084 — errata controlada.
