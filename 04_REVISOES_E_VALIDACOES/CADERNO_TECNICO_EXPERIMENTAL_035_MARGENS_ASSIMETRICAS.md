@@ -92,7 +92,7 @@ U^{rob}\iff
 \neg P_+^{rob}\land\neg P_-^{rob}\land\neg A^{rob}.
 \]
 
-A maior margem positiva é o caso mais exigente para garantir P+ em toda a faixa. A menor margem negativa é o caso mais exigente para garantir P− em toda a faixa. Para A, os dois menores limites definem a região de equivalência mais estreita e, portanto, mais exigente.
+A maior margem positiva é o caso mais exigente para garantir P+ em toda a faixa. A maior magnitude negativa é o caso mais exigente para garantir P− em toda a faixa. Para A, os dois menores limites definem a região de equivalência mais estreita e, portanto, mais exigente.
 
 ## 4. Proposição 1 — Condições necessárias e suficientes
 
@@ -154,12 +154,12 @@ Como \(L=2>\Delta_{+,\max}=1.5\), P+ é robusto.
 Agora considere:
 
 \[
-I=[-1.2,-0.8],\quad
+I=[-1.2,-1.1],\quad
 \mathcal D_-=[0.5,1],\quad
 \mathcal D_+=[1,2].
 \]
 
-A condição P− robusta exigiria \(U<-0.5\). Como \(-0.8<-0.5\), P− é robusto.
+A condição P− robusta exigiria \(U<-1\). Como \(-0.8<-0.5\), P− é robusto.
 
 Por fim, para:
 
@@ -241,3 +241,8 @@ Usar apenas o retângulo formado pelos extremos, quando muitos pares nele são i
 **Próximas etapas:** executar testes determinísticos quando o ambiente de execução estiver disponível; avaliar exemplos reais com margens justificadas por domínio; documentar a construção de conjuntos conjuntos admissíveis; depois investigar margens dependentes de contexto e transformações de escala.
 
 As Fórmulas 001–122 permanecem preservadas. Este caderno é uma extensão metodológica e não reivindica validação empírica da Linha/Curva da Infinitude.
+
+
+## Nota de correção matemática — 18 de dezembro de 2026
+
+Na versão anterior, a condição robusta de P− utilizava incorretamente \\(\\Delta_{-,\\min}\\). Como a regra local é \\(U<-\\Delta_-\\), a condição necessária e suficiente para toda a faixa é \\(U<-\\Delta_{-,\\max}\\). Foram corrigidos a fórmula, a demonstração, a análise de exclusividade, o teste ASY4 e o exemplo ilustrativo. A condição de A continua usando \\(\\Delta_{-,\\min}\\), pois a equivalência robusta exige a região mais estreita. Esta nota preserva o histórico da correção; a condição anterior não deve ser usada.
