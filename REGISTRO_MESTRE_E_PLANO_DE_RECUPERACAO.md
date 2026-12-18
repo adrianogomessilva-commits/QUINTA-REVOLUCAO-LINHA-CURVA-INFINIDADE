@@ -427,3 +427,14 @@ O domínio é representado por desigualdades e igualdades lineares. Quatro funç
 Também documenta a necessidade de verificar não vacuidade, limitação, validade das restrições, dependências, unidades e precisão numérica. Um exemplo racional foi resolvido analiticamente. Foram propostos LP1–LP12 para testes futuros.
 
 **Estado:** formalização e exemplo analítico; LP1–LP12 não executados; nenhum solver chamado, sem benchmark, aritmética intervalar executada, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 041
+
+Foi acrescentado o [Caderno 041 — Enumeração exata de vértices e oráculo poliedral](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_041_ENUMERACAO_EXATA_VERTICES.md), em continuidade aos Cadernos 038–040.
+
+O procedimento parte de um poliedro não vazio e limitado, seleciona combinações de desigualdades ativas, resolve sistemas quadrados de posto completo por aritmética racional e verifica cada candidato contra todas as restrições originais. A caracterização por restrições ativas sustenta a completude da enumeração exaustiva. O caderno também demonstra que o mínimo de uma função afim sobre um poliedro compacto coincide com o menor valor nos vértices.
+
+A enumeração é proposta como oráculo independente para conferir problemas de programação linear pequenos, não como substituta universal de solvers: o número de combinações pode crescer combinatoriamente. Foram tratados posto, igualdades redundantes, degenerescência, dimensão reduzida, fronteiras e trilha de auditoria.
+
+**Estado:** formalização matemática e exemplo racional resolvido analiticamente; algoritmo ainda não implementado nem executado; VTX1–VTX12 propostos, não executados; sem solver, benchmark, simulação ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
