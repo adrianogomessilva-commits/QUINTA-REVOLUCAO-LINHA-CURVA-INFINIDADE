@@ -557,3 +557,9 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 086 — Errata controlada para correção dos achados 085](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_086_ERRATA_CONTROLADA_CORRECAO_ACHADOS_085.md): responde documentalmente A085-01 a A085-07. Propõe gramáticas mais precisas para schema_id e target; validação de strings como valores escalares Unicode; parser genérico streaming com stack limitada e detecção de chaves duplicadas por objeto; igualdade exata de chaves após decodificação; perfil de recursos local, identificável e versionado; diagnóstico determinístico de limites; e preservação da matriz matemática LP/Farkas do Caderno 072.
 
 **Estado:** errata documental proposta, não aprovada, não congelada e não implementada. O perfil concreto e os limites numéricos permanecem pendentes. Nenhum parser, fixture, teste automatizado, fuzzing, benchmark ou validação computacional foi executado. Fórmulas 001–122 e Cadernos 001–085 preservados.
+
+## Caderno 087 — Revisão adversarial do Caderno 086
+
+- [Caderno 087 — Revisão adversarial do Caderno 086](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_087_REVISAO_ADVERSARIAL_CADERNO_086.md): registra seis achados documentais: exemplo de schema_id incompatível com a gramática; identidade reproduzível do perfil de recursos; orçamento de memória/custo para detecção de duplicatas; semântica precisa de offsets e primeira evidência; equivalência entre gramática e regex auxiliar; e classificação de perfil incompatível na taxonomia existente.
+
+**Estado:** revisão documental adversarial; nenhum teste computacional executado. O Caderno 086 requer errata controlada. Fórmulas 001–122 e Cadernos 001–086 preservados.
