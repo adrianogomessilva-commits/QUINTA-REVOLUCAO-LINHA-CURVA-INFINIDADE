@@ -833,3 +833,11 @@ Foi acrescentado o [Caderno 087 — Revisão adversarial do Caderno 086](04_REVI
 **Estado real:** revisão documental, sem execução de parser, fixtures, testes automatizados, fuzzing, benchmark ou validação computacional. O Caderno 086 requer errata controlada e não deve ser congelado.
 
 **Próxima etapa:** Caderno 088 — errata controlada para A087-01 a A087-06.
+
+## 9. Continuidade — Caderno Técnico Experimental 088
+
+Foi acrescentado o [Caderno 088 — Errata controlada para correção dos achados 087](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_088_ERRATA_CONTROLADA_CORRECAO_ACHADOS_087.md). A proposta corrige o exemplo lexical contraditório de schema_id; exige registro imutável e versionado dos perfis de recursos, com arquivo integral e identidade de conteúdo ainda a definir; amplia os requisitos de orçamento para armazenamento/comparação de chaves duplicadas; fixa offsets zero-based e separa bytes em buffer de eventos logicamente consumidos; retira a regex auxiliar da referência normativa; e propõe pré-condição ambiental E0, com NOT_VERIFIED_UNSUPPORTED para perfil local ausente/incompatível, sem confundir isso com defeito do pacote ou resultado matemático.
+
+**Estado real:** errata documental proposta, não aprovada, não congelada e não implementada. Registro concreto de perfis, mecanismo de identificação de conteúdo, limites numéricos, fixtures, parser, testes, fuzzing e validação computacional permanecem pendentes.
+
+**Próxima etapa:** Caderno 089 — revisão adversarial do Caderno 088.
