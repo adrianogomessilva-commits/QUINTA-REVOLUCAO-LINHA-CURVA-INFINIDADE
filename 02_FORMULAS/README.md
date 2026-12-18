@@ -170,7 +170,7 @@ A revisão dos Cadernos 034 e 035 corrigiu a condição de P− robusto. Para a 
 
 ## Caderno 037 — Incerteza conjunta do intervalo e das margens
 
-- [Caderno 037 — Incerteza conjunta do intervalo e das margens](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_037_INcerteza_CONJUNTA_INTERVALO_MARGENS.md)
+- [Caderno 037 — Incerteza conjunta do intervalo e das margens](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_037_INCERTEZA_CONJUNTA_INTERVALO_MARGENS.md)
 
 Integra a incerteza dos limites do intervalo e das duas margens; distingue faixas retangulares de conjuntos conjuntos dependentes; demonstra condicionalmente exclusividade, exaustividade e monotonicidade conservadora. JOI1–JOI10 propostos, não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
 
