@@ -418,3 +418,12 @@ Integra os contratos dos Cadernos 058–060: representação racional, pacote de
 Organiza a separação entre produtor e verificador, módulos de validação, fronteiras de confiança, classes de falhas, segurança e plano de testes independentes.
 
 **Estado:** arquitetura especificada, ainda não implementada nem testada. Fórmulas 001–122 preservadas.
+
+
+## Caderno 063 — Comparação entre implementações independentes
+
+- [Caderno 063 — Comparação entre implementações independentes](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_063_COMPARACAO_IMPLEMENTACOES_INDEPENDENTES.md)
+
+Define protocolo de comparação diferencial entre verificadores, independência, divergências, testes metamórficos, oráculos de referência e prevenção de erros compartilhados.
+
+**Estado:** protocolo documental; nenhuma implementação comparada ou teste executado. Fórmulas 001–122 preservadas.
