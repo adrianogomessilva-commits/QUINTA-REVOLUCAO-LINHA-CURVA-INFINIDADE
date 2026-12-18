@@ -209,3 +209,12 @@ Especializa o oráculo contínuo a conjuntos poliedrais compactos e funções af
 Apresenta um procedimento exaustivo para recuperar vértices de poliedros racionais compactos, inclusive com igualdades redundantes e degenerescência, e demonstra que o mínimo de uma função afim é atingido em algum vértice. Propõe usar a enumeração como oráculo exato de referência para conferir programação linear e certificados duais em instâncias pequenas.
 
 **Estado:** formalização matemática e exemplo racional analítico; algoritmo especificado, não implementado nem executado; VTX1–VTX12 propostos, não executados; sem benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 042 — Incerteza paramétrica poliedral e oráculo bilinear
+
+- [Caderno 042 — Incerteza paramétrica poliedral e oráculo bilinear](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_042_INCERTEZA_PARAMETRICA_POLIEDRAL.md)
+
+Estuda funções afins em x cujos coeficientes dependem afimmente de parâmetros incertos θ. Demonstra que, sob domínio exatamente igual ao produto cartesiano de dois poliedros compactos, o mínimo bilinear-afim é atingido em algum par de vértices. Apresenta contraexemplo que impede transferir o resultado diretamente a conjuntos correlacionados.
+
+**Estado:** teorema e exemplos analíticos; PAR1–PAR12 propostos, não executados; sem implementação, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
