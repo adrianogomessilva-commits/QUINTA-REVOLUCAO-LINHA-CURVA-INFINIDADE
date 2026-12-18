@@ -480,3 +480,9 @@ Foi acrescentado o [Caderno 068](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERI
 - [Caderno 072 — Errata controlada proposta para consolidação do contrato LP/Farkas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_072_ERRATA_CONTROLADA_CONTRATO_LP_FARKAS.md): consolida as decisões documentais dos Cadernos 068–071 e registra a matriz de claims, catálogo de versões de afirmação, campos, integridade, gramática racional e precedência de erros.
 
 **Estado:** proposta ainda não aprovada nem congelada; não é especificação implementável final. Parser, digest, implementação e testes permanecem pendentes.
+
+## Atualização de pesquisa — Caderno 073
+
+A revisão adversarial da errata LP/Farkas 072 foi registrada no [Caderno Técnico Experimental 073](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_073_REVISAO_ADVERSARIAL_ERRATA_LP_FARKAS.md). Foram identificados 13 pontos para correção ou decisão, incluindo limites de recursos, gramática lexical, canonicalização, precedência, semântica dos estados, escopo matemático e proveniência.
+
+**Status:** revisão documental, não teste de software nem auditoria independente. O contrato LP/Farkas continua não aprovado e não congelado; não há implementação ou validação computacional declarada. Fórmulas 001–122 preservadas.
