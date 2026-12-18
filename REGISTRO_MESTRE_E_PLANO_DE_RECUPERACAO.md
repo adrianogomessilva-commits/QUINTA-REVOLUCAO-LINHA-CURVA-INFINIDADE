@@ -228,3 +228,14 @@ Foi acrescentado o [Caderno 023 — Testes de identificabilidade e critérios de
 O documento distingue quatro níveis de equivalência (coincidência amostral, equivalência distributiva sob protocolo, equivalência restrita e equivalência estrutural por transformação admissível). Inclui exemplo algébrico controlado, condições para uma âncora independente, critérios de refutação por hipótese, matriz operacional de decisão e nove cenários sintéticos S1–S9.
 
 **Limite:** exemplos algébricos verificáveis por substituição; os cenários computacionais não foram executados. Não há resultados empíricos novos. Nenhuma fórmula numerada foi criada, modificada ou renumerada.
+
+
+## 19. Benchmark sintético e oráculo analítico — Caderno 024
+
+Foi acrescentado o [Caderno 024 — Benchmark sintético e oráculo analítico para identificabilidade](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_024_BENCHMARK_SINTETICO_E_ORACULO_ANALITICO.md).
+
+O benchmark estabelece oráculos analíticos para nove cenários: equivalência exata por reparametrização; âncora externa de unidade fixa; âncora ruidosa; indicadores com erros independentes; indicadores com erros correlacionados; intervenção discriminante; equivalência aproximada; mudança de unidade/resolução; e mudança latente não capturada pelo indicador.
+
+Correção conceitual importante: uma reparametrização de coordenadas latentes não deve ser tratada como duas identidades físicas concorrentes. Para que uma âncora quebre a equivalência, sua unidade e calibração precisam ser externas, fixas e justificadas; se a âncora também for transformada, a equivalência pode permanecer.
+
+**Limite:** igualdade algébrica de S1 demonstrada; condições de S2 explicitadas; S3–S9 ainda requerem especificação completa e execução. Nenhuma simulação ou validação empírica foi realizada. Nenhuma fórmula numerada foi criada, alterada ou renumerada.
