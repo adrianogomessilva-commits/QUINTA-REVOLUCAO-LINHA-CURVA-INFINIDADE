@@ -841,3 +841,13 @@ Foi acrescentado o [Caderno 088 — Errata controlada para correção dos achado
 **Estado real:** errata documental proposta, não aprovada, não congelada e não implementada. Registro concreto de perfis, mecanismo de identificação de conteúdo, limites numéricos, fixtures, parser, testes, fuzzing e validação computacional permanecem pendentes.
 
 **Próxima etapa:** Caderno 089 — revisão adversarial do Caderno 088.
+
+## 10. Revisão adversarial — Caderno Técnico Experimental 089
+
+Foi acrescentado o [Caderno 089 — Revisão adversarial do Caderno 088](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_089_REVISAO_ADVERSARIAL_CADERNO_088.md), com seis achados: (A089-01) E0 exige compatibilidade com schema antes de o schema do pacote ser conhecido; (A089-02) E0 exige integridade do perfil por mecanismo ainda pendente; (A089-03) NOT_VERIFIED_UNSUPPORTED pode confundir estado ambiental com veredito do pacote; (A089-04) falta distinguir nova execução de reprodução histórica de perfil retirado; (A089-05) orçamento de operações de comparação não tem unidade portável; (A089-06) precedência para falhas demonstráveis no mesmo evento lógico não está fechada.
+
+**Prioridade:** P0 para A089-01, A089-02, A089-03 e A089-06; P1 para A089-04 e A089-05.
+
+**Estado real:** revisão documental, sem parser, fixtures, testes automatizados, fuzzing, benchmark ou validação computacional. O Caderno 088 requer errata controlada e não deve ser congelado.
+
+**Próxima etapa:** Caderno 090 — errata controlada para A089-01 a A089-06.
