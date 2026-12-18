@@ -47,4 +47,7 @@ Material exploratório e educacional. A publicação aberta permite leitura e re
 
 ## Programa interdisciplinar e cálculos
 - [Programa interdisciplinar de comparação, cálculos e validação](04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md): matriz de campos científicos, métodos relacionados, cálculos sintéticos, Fórmula 122 e protocolo de validação. Os exemplos iniciais são sintéticos; não são resultados empíricos.
-- [Caderno Técnico Experimental 001 — Associação multiescalar e mudança de direção](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md): primeiro teste controlado com suavização gaussiana, inversão de sinal, P–A–P orientado, análise de ruído e controle nulo. O caderno registra resultados sintéticos e limitações, não uma comprovação empírica.
+- [Caderno Técnico Experimental 001 — Associação multiescalar e mudança de direção](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md): primeiro teste controlado com suavização gaussiana, inversão de sinal, P–A–P orientado, análise de ruído e controle nulo.
+- [Caderno Técnico Experimental 002 — Sensibilidade a escalas, limiares e contagem de episódios](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_002_SENSIBILIDADE_E_EPISODIOS.md): quantifica como limiares e densidade de escalas mudam a classificação e o número de triplos; identifica a necessidade de distinguir combinações de índices de episódios independentes.
+
+Os cadernos registram resultados sintéticos e limitações, não uma comprovação empírica.
