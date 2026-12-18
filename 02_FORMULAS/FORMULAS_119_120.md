@@ -105,8 +105,20 @@ em que:
 \[
 \Delta q_{r,s}^{i,k}
 =
-q_{r,s}(\sigma_k)-q_{r,s}(\sigma_i).
+q_{r,s}(\sigma_k)-q_{r,s}(\sigma_i),
+\quad \text{somente quando }\operatorname{Comp}_{q}
+(q_{r,s}(\sigma_i),q_{r,s}(\sigma_k);\mathcal C_q)=\mathsf P.
 \]
+\[
+\Delta\eta_{r,s}^{i,k}=
+\operatorname{Comp}_{\eta}
+(\eta_{r,s}(\sigma_i),\eta_{r,s}(\sigma_k);\mathcal C_{\eta}),
+\qquad
+\Delta\theta_{r,s}^{i,k}=
+\operatorname{Comp}_{\theta}
+(\theta_{r,s}(\sigma_i),\theta_{r,s}(\sigma_k);\mathcal C_{\theta}).
+\]
+Se a comparabilidade de q não for confirmada, a diferença de intensidade fica **indeterminada**; não se atribui zero. As comparações de direção e configuração também devem retornar indeterminado quando seus critérios não permitirem comparação.
 
 O conjunto de episódios e seus perfis comparativos é:
 
@@ -138,6 +150,11 @@ A fórmula não pergunta apenas se a relação voltou a ser identificada. Ela pe
 - \(\theta_{r,s}(\sigma_i)\): descritor de forma, configuração ou estrutura da relação na escala i; deve ter representação definida no protocolo.
 - \(\mathbf V_{r,s}^{i,k}\): vetor de comparação entre as assinaturas observadas nas escalas i e k.
 - \(\Delta q_{r,s}^{i,k}\): diferença da intensidade entre a última e a primeira presença confirmada.
+- \(\operatorname{Comp}_{q}\): procedimento que verifica se duas medidas de intensidade podem ser comparadas.
+- \(\operatorname{Comp}_{\eta}\): procedimento que compara a orientação/direção entre duas escalas.
+- \(\operatorname{Comp}_{\theta}\): procedimento que compara as configurações/estruturas entre duas escalas.
+- \(\mathcal C_q\), \(\mathcal C_{\eta}\), \(\mathcal C_{\theta}\): critérios específicos de comparabilidade para intensidade, orientação e configuração.
+- O resultado \(\mathsf P\) na expressão de \(\operatorname{Comp}_{q}\) significa que a comparabilidade foi confirmada; não é a classificação de presença da relação em si.
 - \(\Delta\eta_{r,s}^{i,k}\): resultado da comparação da direção/orientação entre as escalas i e k; é uma classificação ou medida definida pelo domínio, não necessariamente uma subtração numérica.
 - \(\Delta\theta_{r,s}^{i,k}\): resultado da comparação da configuração estrutural entre as escalas i e k; pode ser distância, diferença categórica ou outra medida previamente especificada.
 - \(\mathcal T_{r,s}(W;\Sigma)\): conjunto de episódios P→A→P acompanhado do respectivo perfil de transformação relacional.
