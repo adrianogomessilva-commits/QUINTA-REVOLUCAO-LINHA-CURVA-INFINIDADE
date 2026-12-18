@@ -662,3 +662,10 @@ Foi criado e publicado o [Caderno 068](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_
 **Decisões mantidas em aberto deliberadamente:** codificação física e serialização byte a byte, canonicalização física, algoritmo e escopo do digest, limites concretos de recursos, linguagem/runtime e precedência exaustiva de erros. O campo `integrity` permanece opcional; nenhum hash é apresentado como válido.
 
 **Estado real:** especificação documental criada. Parser, serializador, digest de produção, núcleo racional e verificador não implementados; testes, fuzzing, benchmark e comparação independente não executados. A próxima etapa é revisão crítica e resolução explícita das decisões abertas antes de congelar uma versão implementável. Fórmulas 001–122 permanecem intactas; nenhuma fórmula principal foi criada ou renumerada.
+
+
+## Atualização — Caderno Técnico Experimental 068
+
+Foi acrescentado o [Caderno 068 — Contrato mínimo de entrada do verificador LP/Farkas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_068_CONTRATO_MINIMO_ENTRADA_VERIFICADOR_LP_FARKAS.md). O documento define o contrato lógico para a forma padrão \(\min c^Tz\), \(Az=b\), \(z\geq0\), seu dual \(\max b^Ty\), \(A^Ty\leq c\), e o testemunho de Farkas \(A^Ty\geq0\), \(b^Ty<0\). Especifica os campos obrigatórios do envelope, tipos e dimensões de A, b, c, z e y, representação racional canônica, compatibilidade entre afirmação e certificado, política de chaves, estados de rejeição/verificação/indeterminação e fixtures algébricas válidas e inválidas.
+
+**Estado real:** especificação documental proposta; revisão independente e congelamento formal ainda pendentes. Serialização byte a byte, canonicalização física, algoritmo digest, limites concretos de recursos e linguagem/runtime permanecem deliberadamente abertos. Parser, serializador, digest de produção, núcleo racional e verificador não implementados; testes automatizados, fuzzing, benchmark e validação computacional não executados. Fórmulas 001–122 e Cadernos 001–067 preservados; nenhuma fórmula principal criada, alterada ou renumerada.
