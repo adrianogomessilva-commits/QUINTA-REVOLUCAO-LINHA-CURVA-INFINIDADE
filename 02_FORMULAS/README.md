@@ -458,3 +458,9 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 069 — Auditoria de consistência do contrato LP/Farkas e pacotes de referência](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_069_AUDITORIA_CONSISTENCIA_CONTRATO_LP_FARKAS.md): registra dez achados documentais, propõe erratas controladas, inclui um pacote LP-OPT-01 integral ilustrativo e mutações negativas.
 
 **Estado:** auditoria documental e conferência algébrica manual; sem parser, execução de testes, digest, verificador, fuzzing ou validação computacional. O Caderno 068 permanece rascunho até revisão das propostas do 069. Fórmulas 001–122 preservadas.
+
+
+## Caderno Técnico 070 — Pacotes completos de referência LP/Farkas
+- [Caderno 070 — Pacotes completos de referência LP/Farkas e revisão dos achados documentais](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_070_PACOTES_REFERENCIA_LP_FARKAS_E_REVISAO_ACHADOS.md): apresenta quatro pacotes integrais (PRIMAL_FEASIBILITY, PRIMAL_DUAL_BOUND, OPTIMALITY e INFEASIBILITY_FARKAS), conferência algébrica manual, mutações negativas e revisão crítica do achado A069-01.
+
+**Estado:** fixtures documentais completas e contas conferidas manualmente; não executadas em parser ou verificador. O contrato 068 ainda não está congelado. Fórmulas 001–122 preservadas.
