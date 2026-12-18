@@ -887,3 +887,14 @@ O [Caderno Técnico Experimental 093](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_E
 O [Caderno Técnico Experimental 094](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_094_ERRATA_CONTROLADA_CORRECAO_ACHADOS_093.md) propõe errata para os oito achados do Caderno 093. Separa perfil de bootstrap e perfil semântico; define snapshot lógico de configuração; propõe rejeição do BOM UTF-8 inicial; esclarece offsets e limites byte a byte; fixa igualdade exata de sequências Unicode para duplicatas; estabelece requisitos de governança; e distingue mensagem bruta de prefixo aceito na reprodução histórica.
 
 **Estado:** proposta documental não aprovada, não congelada e não implementada. Valores de perfis, mecanismo de integridade, governança, parser, fixtures e testes permanecem pendentes. Nenhum teste computacional foi executado. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 095 — revisão adversarial.
+
+
+## Continuidade técnica — Caderno 095
+
+Foi acrescentado o [Caderno Técnico Experimental 095 — Revisão adversarial do Caderno 094](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_095_REVISAO_ADVERSARIAL_CADERNO_094.md). A revisão registra dez achados, oito P0 e dois P1: (A095-01) ambiguidade entre limite de quantidade B e offset; (A095-02) BOM UTF-8 versus evidência parcial e limite; (A095-03) snapshot sem garantia de captura atômica/coerente; (A095-04) detecção de mudança de dependências; (A095-05) limites e orçamento do parser genérico; (A095-06) decodificação Unicode e surrogate pairs; (A095-07) escopo/custo de detecção de duplicatas; (A095-08) governança e âncora de confiança; (A095-09) canonicalização do registro histórico; e (A095-10) classificação prematura de achados como resolvidos.
+
+Foram propostos dezesseis fixtures adversariais para limites B=0/B=1, EOF, excesso, BOM fragmentado, UTF-8/JSON incompletos, variação de chunks, mudança de perfil, Unicode, duplicatas, schema desconhecido e limites simultâneos. Os resultados são expectativas de teste, não resultados observados.
+
+**Estado real:** revisão documental. Não houve implementação, execução de fixtures, testes automatizados, fuzzing, benchmark, comparação diferencial, validação computacional ou auditoria independente. O Caderno 094 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas permanecem preservadas.
+
+**Próxima etapa:** Caderno 096 — errata controlada para os achados A095-01 a A095-10.
