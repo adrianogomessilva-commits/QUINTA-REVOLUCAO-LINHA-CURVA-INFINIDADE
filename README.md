@@ -195,3 +195,10 @@ Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos
 - [Caderno 038 — Oráculo finito e perfil das configurações admissíveis](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_038_ORACULO_FINITO_PERFIL_CONFIGURACOES.md): avalia exatamente conjuntos finitos dependentes por enumeração; separa decisão robusta do perfil de classes individuais e mostra quando projeções de extremos são excessivamente conservadoras.
 
 **Estado:** formalização matemática e exemplos analíticos; testes FIN1–FIN12 ainda não executados; sem implementação, benchmark, simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 039 — Oráculo contínuo e certificação de conjuntos admissíveis
+
+- [Caderno 039 — Oráculo contínuo e certificação de conjuntos admissíveis](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_039_ORACULO_CONTINUO_CERTIFICACAO.md): estende a decisão robusta a domínios contínuos; estabelece condições por extremos globais sob compactação e continuidade, e define certificação conservadora por limites externos e subdivisão.
+
+**Estado:** formalização matemática condicional e exemplos analíticos; testes CONT1–CONT12 ainda não executados; sem implementação, otimização numérica, benchmark, simulação ou validação empírica. Fórmulas 001–122 preservadas.
