@@ -758,3 +758,12 @@ Foi acrescentado o **Caderno Técnico Experimental 078 — Errata controlada par
 Foi acrescentado o [Caderno 078](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_078_ERRATA_CONTROLADA_RESOLUCAO_077.md), em resposta aos oito achados do Caderno 077. A proposta define envelope-bootstrap e seleção exata de schema; enumera os quatro pares admitidos claim/certificate para LP racional 0.1.0; harmoniza combinações conhecidas não admitidas como REJECTED_UNSUPPORTED_SCOPE; separa reconhecimento lexical de canonicalidade racional; fixa a representação documental de integrity; descreve parsing incremental com limites; retira REPORT_* do núcleo matemático; e registra a dívida estrutural de dual_y.
 
 **Estado:** proposta documental não aprovada nem congelada. O catálogo statement_version, os limites concretos, gramática byte a byte, parser, serialização/canonicalização, digest, implementação, execução de fixtures e revisão independente permanecem pendentes. D078-01 a D078-14 foram especificados, não executados. Fórmulas 001–122 e Cadernos 001–077 permanecem preservados; nenhuma fórmula principal foi criada ou renumerada.
+
+
+## Revisão adversarial do Caderno 078 — Caderno Técnico Experimental 079
+
+Foi acrescentado o [Caderno 079](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_079_REVISAO_ADVERSARIAL_CADERNO_078.md), com oito achados. A revisão identificou que o catálogo statement_version já consta no Caderno 072; que a seleção do schema deve preceder a validação de campos específicos; que a notação matemática da seção 10 do Caderno 078 foi corrompida na transcrição; e que há ajustes necessários na classificação de integrity, na matriz de compatibilidade, no fixture D078-14 e na tabela de precedência.
+
+O Caderno 079 não corrige silenciosamente o Caderno 078. As correções deverão ocorrer por errata controlada posterior. As condições matemáticas primal, dual, limite e Farkas não foram alteradas nesta revisão.
+
+**Estado:** revisão documental, sem implementação, execução de fixtures, testes automatizados ou validação computacional. Fórmulas 001–122 e Cadernos 001–078 preservados.
