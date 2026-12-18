@@ -470,3 +470,9 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 071 — Matriz normativa de compatibilidade entre afirmação, certificado, campos e resultado](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_071_MATRIZ_COMPATIBILIDADE_CLAIM_CERTIFICATE_RESULTADO.md): fecha a matriz proposta para os quatro claims LP/Farkas, campos exigidos, verificações, resultados permitidos, limites de conclusão e doze vetores de teste.
 
 **Estado:** especificação documental; vetores T071-01 a T071-12 não executados. A matriz depende de aprovação e errata do Caderno 068. Fórmulas 001–122 preservadas.
+
+
+## Caderno Técnico Experimental 072 — Errata controlada proposta do contrato LP/Farkas
+- [Caderno 072 — Errata controlada proposta para consolidação do contrato LP/Farkas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_072_ERRATA_CONTROLADA_CONTRATO_LP_FARKAS.md): consolida a matriz dos Cadernos 068–071, fixa proposta de target, statement_version, campos, integrity, gramática racional, extensões e precedência.
+
+**Estado:** proposta documental ainda não aprovada nem congelada. Serialização, digest, limites de recursos, parser, implementação e testes permanecem pendentes. Fórmulas 001–122 preservadas.
