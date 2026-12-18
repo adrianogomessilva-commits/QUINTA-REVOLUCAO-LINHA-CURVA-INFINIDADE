@@ -251,16 +251,16 @@ Considere a região inicial \(I=[-1,2]\), com \(m=1/2\) e \(h=3\).
 Os três termos do limite robusto são:
 
 \[
-\min_{\mathcal K}q_p(-1)=1-\sqrt{\frac{17}{64}},
+\min_{\mathcal K}q_p(-1)=1-\frac{\sqrt5}{8},
 \]
 
 \[
-\min_{\mathcal K}q_p(2)=\frac{11}{4}-\sqrt{\frac{65}{64}},
+\min_{\mathcal K}q_p(2)=\frac52-\frac{\sqrt{17}}4,
 \]
 
 \[
 \min_{\mathcal K}\left[q_p(1/2)-\frac{9A}{4}\right]
-=-\frac{21}{16}-\sqrt{\frac{145}{1024}}.
+=-\frac{13}{8}-\frac{\sqrt{65}}{16}.
 \]
 
 Portanto:
