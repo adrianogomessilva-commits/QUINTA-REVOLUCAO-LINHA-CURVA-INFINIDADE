@@ -268,3 +268,8 @@ O contrato lógico pode ser aprovado antes da escolha de digest, mas o campo `in
 **Não realizado:** parser, validação automática dos pacotes, testes unitários, fuzzing, digest, verificador, benchmark, comparação independente ou auditoria externa.
 
 **Conclusão:** os quatro claims podem ser ilustrados por pacotes completos sob o envelope do Caderno 068. A revisão reduz A069-01 de bloqueio estrutural para escolha de minimalidade do certificado. O contrato ainda não está congelado: os pontos da seção 10 precisam de decisão controlada. Fórmulas 001–122 permanecem intactas; nenhum novo número de fórmula principal foi criado ou renumerado.
+
+
+## Matriz de compatibilidade posterior — Caderno 071
+
+Os quatro pacotes REF-070-01 a REF-070-04 foram organizados em uma matriz normativa proposta no Caderno 071, que define compatibilidade claim/certificate, campos, verificações e limites de conclusão. A matriz não implica execução dos pacotes. Ver [Caderno 071](CADERNO_TECNICO_EXPERIMENTAL_071_MATRIZ_COMPATIBILIDADE_CLAIM_CERTIFICATE_RESULTADO.md).
