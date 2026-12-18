@@ -737,3 +737,10 @@ Foi acrescentado o [Caderno 076 — Errata controlada proposta para consolidaç�
 **Autocorreção documental:** durante a revisão do próprio texto, foi corrigida a notação do domínio racional no dual para \\(\\mathbb{Q}^m\\). A correção foi aplicada antes da atualização dos índices e deve ser confirmada na pós-verificação.
 
 **Estado real:** proposta documental, não aprovada nem congelada. Os limites concretos, a gramática byte a byte, canonicalização, parser, serializador, digest, verificador, execução dos fixtures, testes automatizados e revisão independente permanecem pendentes. A camada REPORT_* também depende de aprovação e versionamento. Fórmulas 001–122 permanecem intactas; Cadernos 001–075 preservados.
+
+
+## 14. Revisão adversarial da consolidação 076 — Caderno 077
+
+Foi acrescentado o [Caderno Técnico Experimental 077](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_077_REVISAO_ADVERSARIAL_CONSOLIDACAO_076.md), revisão documental adversarial do Caderno 076. Foram registrados oito achados: bootstrap/seleção de schema; catálogo fechado de compatibilidade claim/certificate; separação formal entre reconhecimento lexical e canonicalidade; parsing dimensional limitado sem alocação prematura; schema integral de integrity; oráculo incompleto do D076-13; contrato insuficiente da camada REPORT_*; e dívida de compatibilidade de dual_y em PRIMAL_FEASIBILITY.
+
+A revisão não encontrou motivo para alterar as condições matemáticas declaradas para primal, dual ou Farkas. Os achados são bloqueios documentais, não bugs observados em software. Não houve implementação, execução de fixtures, testes automatizados, fuzzing, benchmark ou revisão independente. O contrato LP/Farkas permanece não aprovado e não congelado. Fórmulas 001–122 e Cadernos 001–076 permanecem preservados; nenhuma fórmula principal foi criada ou renumerada.
