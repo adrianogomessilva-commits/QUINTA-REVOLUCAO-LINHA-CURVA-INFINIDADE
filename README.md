@@ -188,3 +188,10 @@ Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos
 - [Caderno 037 — Incerteza conjunta do intervalo e das margens](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_037_INcerteza_CONJUNTA_INTERVALO_MARGENS.md): reúne a incerteza dos limites do intervalo e das margens positiva/negativa; distingue faixas retangulares de conjuntos conjuntos dependentes e formaliza uma decisão universal conservadora.
 
 **Estado:** demonstrações condicionais; testes JOI1–JOI10 ainda não executados; sem simulação, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 038 — Oráculo finito e perfil das configurações admissíveis
+
+- [Caderno 038 — Oráculo finito e perfil das configurações admissíveis](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_038_ORACULO_FINITO_PERFIL_CONFIGURACOES.md): avalia exatamente conjuntos finitos dependentes por enumeração; separa decisão robusta do perfil de classes individuais e mostra quando projeções de extremos são excessivamente conservadoras.
+
+**Estado:** formalização matemática e exemplos analíticos; testes FIN1–FIN12 ainda não executados; sem implementação, benchmark, simulação ou validação empírica. Fórmulas 001–122 preservadas.
