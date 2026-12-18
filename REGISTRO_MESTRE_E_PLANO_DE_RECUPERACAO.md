@@ -629,3 +629,10 @@ Foi acrescentado o [Caderno 062 — Arquitetura lógica do verificador independe
 Foi acrescentado o [Caderno 063 — Comparação entre implementações independentes](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_063_COMPARACAO_IMPLEMENTACOES_INDEPENDENTES.md). O documento estabelece um protocolo para comparar verificadores sobre os mesmos pacotes e versões, distinguindo concordância integral, concordância apenas de estado, divergência matemática, diferenças de escopo e limites de recursos. Inclui vetores positivos, negativos e de limite, testes diferenciais e metamórficos, oráculos independentes, métricas descritivas, risco de erros compartilhados e procedimento de investigação.
 
 **Estado:** protocolo documental; nenhuma implementação foi comparada e nenhuma execução, métrica, benchmark, auditoria externa ou validação computacional foi realizada. Fórmulas 001–122 e Cadernos 001–062 preservados; a expressão de concordância do caderno é métrica operacional auxiliar, não nova fórmula principal.
+## Caderno Técnico Experimental 064 — Geração sistemática de casos, cobertura e contraexemplos
+
+Arquivo: `04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_064_GERACAO_CASOS_COBERTURA_CONTRAEXEMPLOS.md`
+
+O Caderno 064 estabelece um protocolo de teste adversarial e reprodutível: classes de casos estruturais, fronteiriços, degenerados, adversariais e aleatórios; cobertura multidimensional; hierarquia de oráculos; testes metamórficos justificados; minimização de contraexemplos; estados de resultado; aplicação ao verificador racional e às propostas multiescalares; critérios de aceitação/refutação.
+
+**Estado real:** especificação documental. Nenhum gerador, suíte automatizada, minimizador, métrica de cobertura ou execução foi implementado/declarado. Caderno 064 complementa o Caderno 063 e não cria nova fórmula principal. Fórmulas 001–122 e Cadernos 001–063 permanecem preservados.
