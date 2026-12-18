@@ -547,3 +547,7 @@ Foi acrescentado o [Caderno 080](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERI
 Foi acrescentado o [Caderno 081](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_081_REVISAO_ADVERSARIAL_CADERNO_080.md), que registra oito achados documentais sobre segurança de recursos, ordem de validação, bootstrap, completude dos fixtures, resultados positivos, classificação de identificadores e determinismo da precedência.
 
 **Status:** revisão documental e conferência algébrica manual limitada. Nenhum fixture foi executado; não houve implementação ou validação computacional. O Caderno 080 permanece não aprovado e não congelado. Fórmulas 001–122 e Cadernos 001–080 preservados.
+
+## Continuidade técnica — Caderno 082
+
+O [Caderno Técnico Experimental 082](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_082_ERRATA_CONTROLADA_CORRECAO_ACHADOS_081.md) apresenta errata controlada para os oito achados do Caderno 081. O texto separa limites incrementais, bootstrap/schema, validação estrutural e semântica, contagem em fluxo, materialização e verificação matemática. É proposta documental não aprovada nem congelada; não houve implementação nem execução de testes computacionais. Próxima etapa: revisão adversarial no Caderno 083.
