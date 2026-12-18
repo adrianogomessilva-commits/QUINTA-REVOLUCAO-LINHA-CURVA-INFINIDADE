@@ -75,7 +75,7 @@ U^{rob}\iff
 Interpretação:
 
 - **P+ robusto:** até a maior margem admissível, o intervalo permanece inteiramente acima da margem.
-- **P− robusto:** até a menor margem admissível, o intervalo permanece inteiramente abaixo da margem negativa; essa é a condição mais exigente para garantir P− em toda a faixa.
+- **P− robusto:** até a maior magnitude admissível, o intervalo permanece inteiramente abaixo da margem negativa; essa é a condição mais exigente para garantir P− em toda a faixa.
 - **A robusto:** até a menor margem admissível, o intervalo permanece estritamente dentro da região de equivalência; a menor margem é a mais restritiva para A.
 - **U robusto:** nenhuma das três conclusões anteriores permanece válida em toda a faixa. A classificação é sensível à escolha da margem ou o intervalo não permite conclusão robusta.
 
@@ -216,3 +216,8 @@ Se a margem for tratada como variável aleatória, a presente regra não autoriz
 **Próximas etapas:** revisar a definição substantiva de margens em domínios concretos; implementar UNC1–UNC8 quando o ambiente de execução estiver disponível; estudar dependência entre contraste e margem; só depois avaliar margens assimétricas e modelos probabilísticos conjuntos.
 
 As Fórmulas 001–122 permanecem preservadas. Este caderno amplia a regra metodológica dos Cadernos 031–033 e não reivindica validação empírica da Linha/Curva da Infinitude.
+
+
+## Nota de correção matemática — 18 de dezembro de 2026
+
+Na versão anterior, a condição robusta de P− utilizava incorretamente \\(\\Delta_{\\min}\\). Como a regra local é \\(U<-\\Delta\\), o limite mais restritivo em toda a faixa ocorre na maior margem: a condição correta é \\(U<-\\Delta_{\\max}\\). A demonstração e o teste UNC3 foram corrigidos, assim como a descrição de sensibilidade UNC7. As condições de P+ e A não foram alteradas. Esta correção é registrada explicitamente para preservar o histórico, mas substitui a condição anterior nas aplicações futuras.
