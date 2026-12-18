@@ -366,3 +366,14 @@ O novo caderno permite que os limites substantivos para diferenças positivas e 
 A extensão trata conjuntos admissíveis de pares de margens e alerta que substituir esses conjuntos por um retângulo de extremos pode ser conservador quando alguns pares não são plausíveis. Foram propostos dez testes ASY1–ASY10, incluindo simetria recuperada, fronteiras, faixa conjunta, invariância sob mudança positiva de unidade e inversão de sinal.
 
 **Limites:** ASY1–ASY10 não foram executados; não houve simulação, aplicação a dados reais, calibração substantiva das margens ou revisão bibliográfica sistemática. As demonstrações são condicionais às definições apresentadas e não validam empiricamente a Linha/Curva da Infinitude. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 036
+
+Foi acrescentado o [Caderno 036 — Invariância de unidade, orientação e precisão numérica](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_036_INVARIANCIA_UNIDADES_PRECISAO.md), em continuidade aos Cadernos 031–035.
+
+O caderno formaliza a invariância da classificação P+/P−/A/U sob conversão positiva coerente de unidade; a troca de P+ por P− quando a orientação é invertida e as margens trocam de papel; e o cancelamento de deslocamento comum em contrastes. Também estabelece um tratamento conservador para erro limitado de representação: ampliar o intervalo de forma justificada pode retirar uma conclusão P ou A, mas não deve criar uma conclusão mais forte.
+
+Foram propostos dez testes INV1–INV10, cobrindo conversão de unidades, inversão de sinal, deslocamento comum e distinto, fronteiras estritas, expansão conservadora, quantização, margens incertas e conversão de ida e volta.
+
+**Limites:** INV1–INV10 não foram executados; não houve benchmark de ponto flutuante, simulação, aplicação a dados reais ou revisão bibliográfica sistemática. As demonstrações são condicionais e não validam empiricamente a Linha/Curva da Infinitude. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
