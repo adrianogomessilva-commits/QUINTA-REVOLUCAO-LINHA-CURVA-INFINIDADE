@@ -427,3 +427,8 @@ Organiza a separação entre produtor e verificador, módulos de validação, fr
 Define protocolo de comparação diferencial entre verificadores, independência, divergências, testes metamórficos, oráculos de referência e prevenção de erros compartilhados.
 
 **Estado:** protocolo documental; nenhuma implementação comparada ou teste executado. Fórmulas 001–122 preservadas.
+## Caderno 064 — Geração sistemática de casos, cobertura e contraexemplos
+
+Foi acrescentado o [Caderno Técnico Experimental 064](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_064_GERACAO_CASOS_COBERTURA_CONTRAEXEMPLOS.md). O documento define um protocolo para procurar falhas e contraexemplos nas próprias propostas, organizar casos estruturais, fronteiriços, degenerados e adversariais, medir cobertura de forma explícita, selecionar oráculos, aplicar testes metamórficos justificados, minimizar falhas e criar regressões.
+
+**Estado:** protocolo documental; geradores, testes automatizados, métricas de cobertura e minimizador ainda não implementados ou executados. Nenhuma fórmula principal nova; Fórmulas 001–122 e Cadernos 001–063 preservados.
