@@ -488,3 +488,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 074 — Matriz de decisão dos estados, erros e precedência do verificador LP/Farkas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_074_MATRIZ_DECISAO_ESTADOS_ERROS_PRECEDENCIA.md): organiza fases determinísticas de validação, critérios dos estados, distinção entre REJECTED_UNSUPPORTED_SCOPE e NOT_VERIFIED_UNSUPPORTED, textos autorizados para resultados e 20 fixtures adicionais propostos.
 
 **Estado:** proposta documental não aprovada nem congelada. Os limites concretos, gramática byte a byte, canonicalização, parser, digest e verificador continuam pendentes; os 20 fixtures não foram executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno 075 — Revisão adversarial da matriz 074
+
+- [Caderno 075 — Revisão adversarial da matriz de decisão 074](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_075_REVISAO_ADVERSARIAL_MATRIZ_074.md): identifica 14 ambiguidades e riscos de especificação, incluindo precedência, limites versus dimensões, gramática racional, estados, integrity, chaves duplicadas, escopo dos relatórios e dependência estrutural de dual_y. Acrescenta doze fixtures propostos.
+
+**Estado:** revisão documental adversarial; não é auditoria independente nem execução de software. Os achados ainda não foram incorporados como errata aprovada; não há parser, verificador, testes executados ou validação computacional. Fórmulas 001–122 e Cadernos 001–074 preservados.
