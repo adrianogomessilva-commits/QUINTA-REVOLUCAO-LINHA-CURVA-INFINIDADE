@@ -46,9 +46,10 @@ Material exploratório e educacional. A publicação aberta permite leitura e re
 **Estado:** as fórmulas foram formalizadas como propostas metodológicas; ainda não foram validadas empiricamente. A análise de literatura é preliminar, não uma revisão sistemática nem uma afirmação de ineditismo.
 
 ## Programa interdisciplinar e cálculos
-- [Programa interdisciplinar de comparação, cálculos e validação](04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md): matriz de campos científicos, métodos relacionados, cálculos sintéticos, Fórmula 122 e protocolo de validação.
+- [Programa interdisciplinar de comparação, cálculos e validação](04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md): matriz interdisciplinar, cálculos sintéticos, Fórmula 122 e plano de validação.
 - [Caderno Técnico Experimental 001 — Associação multiescalar e mudança de direção](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md): teste controlado com suavização gaussiana, inversão de sinal, P–A–P orientado, análise de ruído e controle nulo.
 - [Caderno Técnico Experimental 002 — Sensibilidade a escalas, limiares e contagem de episódios](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_002_SENSIBILIDADE_E_EPISODIOS.md): sensibilidade aos limiares e à densidade de escalas; distingue combinações de índices de episódios independentes.
-- [Caderno Técnico Experimental 003 — Relação temporal em dados macroeconômicos públicos](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_003_DADOS_MACROECONOMICOS_ESCALAS_TEMPORAIS.md): primeira exploração com dados históricos reais do Statsmodels, comparando desemprego e inflação em várias escalas de tempo.
+- [Caderno Técnico Experimental 003 — Relação temporal em dados macroeconômicos públicos](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_003_DADOS_MACROECONOMICOS_ESCALAS_TEMPORAIS.md): exploração histórica real com desemprego e inflação em escalas temporais.
+- [Caderno Técnico Experimental 004 — Diagnósticos de estacionariedade e quebra estrutural](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_004_DIAGNOSTICOS_DE_ESTACIONARIEDADE.md): ADF, KPSS e Zivot–Andrews para verificar persistência, tendências e possível quebra no conjunto macroeconômico.
 
-Os cadernos são registros progressivos de estudo. Os experimentos sintéticos não são validação empírica; o estudo macroeconômico é descritivo e não demonstra causalidade nem validação geral das fórmulas.
+Os cadernos são registros progressivos de estudo. Os experimentos sintéticos não são validação empírica; as análises macroeconômicas são descritivas e não demonstram causalidade nem validam as fórmulas de modo geral.
