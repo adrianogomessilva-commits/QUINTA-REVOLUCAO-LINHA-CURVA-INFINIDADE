@@ -225,3 +225,12 @@ Estuda funções afins em x cujos coeficientes dependem afimmente de parâmetros
 - [Caderno 043 — Relaxações de McCormick e certificação por subdivisão em domínios correlacionados](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_043_RELAXACOES_MCCORMICK_SUBDIVISAO_CORRELACIONADOS.md): formula limites inferiores seguros para objetivos bilineares em domínios correlacionados, usando relaxações lineares externas e subdivisão com cobertura auditável.
 
 **Estado:** formalização matemática e exemplo analítico; MCB1–MCB12 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 044 — Branch-and-bound: certificação global
+
+- [Caderno 044 — Branch-and-bound: limites globais, certificado de encerramento e trilha de auditoria](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_044_BRANCH_AND_BOUND_CERTIFICACAO_GLOBAL.md)
+
+Integra limites inferiores das relaxações por região e limites superiores de pontos admissíveis avaliados na função original. Define gap global, poda segura, critérios de certificação/refutação e registro auditável da árvore de subdivisão.
+
+**Estado:** formalização matemática; BB1–BB12 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
