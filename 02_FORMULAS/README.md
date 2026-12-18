@@ -451,3 +451,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 068 — Contrato mínimo de entrada para o verificador LP/Farkas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_068_CONTRATO_ENTRADA_VERIFICADOR_LP_FARKAS.md): define o modelo lógico do envelope, campos obrigatórios/opcionais, convenções de LP primal-dual e Farkas, tipos/dimensões, gramática racional canônica, política de chaves desconhecidas/duplicadas, estados e fixtures válidos/inválidos.
 
 **Estado:** especificação documental versão LPF-INPUT-1.0-draft. Codificação física, canonicalização byte a byte, digest, limites concretos e linguagem/runtime permanecem abertos. Parser, verificador e digest de produção não implementados; testes não executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno Técnico 068 — Contrato mínimo de entrada do verificador LP/Farkas
+
+- [Caderno 068 — Contrato mínimo de entrada do verificador LP/Farkas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_068_CONTRATO_MINIMO_ENTRADA_VERIFICADOR_LP_FARKAS.md): define o contrato lógico para instâncias racionais LP na forma padrão de minimização e certificados de Farkas; especifica envelope, campos, tipos, dimensões, racional canônico, compatibilidade claim/certificate, política de chaves, estados e fixtures válidas/inválidas.
+
+**Estado:** especificação documental proposta. Serialização byte a byte, canonicalização física, algoritmo digest, limites concretos e linguagem/runtime permanecem em aberto. Parser, verificador e digest de produção não implementados; testes não executados. Fórmulas 001–122 e Cadernos 001–067 preservados.
