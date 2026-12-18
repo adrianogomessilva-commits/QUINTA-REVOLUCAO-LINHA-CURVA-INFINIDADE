@@ -24,7 +24,7 @@ Considere um intervalo fechado \(I=[L,U]\), com \(L\leq U\), e margens estritame
 a regra robusta do Caderno 035 é:
 \[
 P_+^{rob}\iff L>\Delta_{+,\max},\qquad
-P_-^{rob}\iff U<-\Delta_{-,\min},
+P_-^{rob}\iff U<-\Delta_{-,\max},
 \]
 \[
 A^{rob}\iff L>-\Delta_{-,\min}\ \land\ U<\Delta_{+,\min},
@@ -63,7 +63,7 @@ As margens, que são magnitudes positivas, transformam-se trocando os papéis:
 \]
 Sob essa transformação, P+ troca para P−, P− troca para P+, A permanece A e U permanece U.
 
-**Demonstração:** a condição \(L>\Delta_{+,\max}\), multiplicada por \(a<0\), inverte o sentido da desigualdade: \(aL<a\Delta_{+,\max}\). Como \(U'=aL\) e a margem negativa transformada tem mínimo \(|a|\Delta_{+,\min}\), obtém-se a condição correspondente de P−. O argumento inverso é análogo. As duas desigualdades de A trocam de lado e continuam simultaneamente necessárias. U, definida como negação das outras três saídas, também é preservada. □
+**Demonstração:** a condição \(L>\Delta_{+,\max}\), multiplicada por \(a<0\), inverte o sentido da desigualdade: \(aL<a\Delta_{+,\max}\). Como \(U'=aL\) e a margem negativa transformada tem máximo \(|a|\Delta_{+,\max}, obtém-se a condição correspondente de P−. O argumento inverso é análogo. As duas desigualdades de A trocam de lado e continuam simultaneamente necessárias. U, definida como negação das outras três saídas, também é preservada. □
 
 Uma transformação negativa não é mera conversão positiva de unidade: exige inverter a orientação e trocar os papéis de \(\Delta_+\) e \(\Delta_-\).
 
