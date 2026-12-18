@@ -942,3 +942,14 @@ Foram propostos dez fixtures adversariais, não executados. A política A/B de d
 **Estado real:** revisão documental, sem implementação, execução de testes, fuzzing, benchmark, comparação diferencial, autenticação/atestação, auditoria independente ou congelamento. O Caderno 098 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas.
 
 **Próxima etapa:** Caderno 100 — errata controlada para os achados A099-01 a A099-10.
+
+
+## Continuidade técnica — Caderno 100
+
+Foi acrescentado o [Caderno Técnico Experimental 100 — Errata controlada para os achados do Caderno 099](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_100_ERRATA_CONTROLADA_ACHADOS_099.md), proposta documental parcial. O texto separa evento END_OF_MESSAGE observado, consistência estrutural, framing validado e origem autenticada; divide validade do prefixo, completude, limite B e veredito; propõe ordenação total por unidade e invariância à fragmentação; diferencia versão, digest, assinatura e rollback do bootstrap; especifica igualdade integral de nomes e tratamento de colisões de hash; define unidades e pontos conceituais dos contadores; separa resultado do pacote, resultado matemático, estado de execução e diagnóstico ambiental; propõe estado lexical incremental; e exige evidência por dimensão de maturidade.
+
+Foram propostos dez fixtures F100-01 a F100-10, não executados. A escolha A/B para duplicatas permanece pendente do autor, com a divergência histórica entre Cadernos 084 e 096 explicitamente preservada.
+
+**Estado real:** proposta documental parcial, não aprovada, não congelada e não implementada. Não houve implementação, execução de testes, fuzzing, benchmark, comparação diferencial, autenticação do bootstrap, auditoria independente ou validação computacional. Permanecem bloqueados: framing concreto; precedência formal e harmonização com Caderno 072; raiz de confiança; escolha A/B; valores/unidades finais de recursos; gramática JSON/Unicode versionada; schema administrativo; governança. Fórmulas 001–122 e Cadernos 001–099 preservados.
+
+**Próxima etapa:** Caderno 101 — revisão adversarial do Caderno 100.
