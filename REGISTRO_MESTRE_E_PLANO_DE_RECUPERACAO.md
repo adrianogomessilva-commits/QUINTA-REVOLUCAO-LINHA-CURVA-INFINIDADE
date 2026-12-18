@@ -966,3 +966,14 @@ Foram propostos dez fixtures adversariais, não executados.
 **Estado real:** revisão documental, sem implementação, execução de testes, fuzzing, benchmark, comparação diferencial, modelo de ameaça formal, autenticação, auditoria independente ou congelamento. O Caderno 100 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas.
 
 **Próxima etapa:** Caderno 102 — errata controlada para os achados A101-01 a A101-10.
+
+
+## Continuidade técnica — Caderno 102
+
+Foi acrescentado o [Caderno Técnico Experimental 102 — Errata controlada para os achados do Caderno 101](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_102_ERRATA_CONTROLADA_ACHADOS_101.md). O documento propõe respostas documentais para A101-01 a A101-10: níveis de evidência de framing e revogação; estados P/C/L e distinção entre orçamento B e tamanho da unidade; identidade, offsets e recuperação; modelo de ameaças; recuperação do status histórico do Caderno 084; contadores e rollback; privacidade e integridade de logs; gramática JSON em camadas; proveniência/cadeia de custódia; e critérios de saída por achado.
+
+Foram propostos dez fixtures, não executados.
+
+**Estado real:** proposta documental, não aprovada, não congelada e não implementada. O status do Caderno 084 permanece indeterminado até evidência conclusiva; não houve implementação, testes, fuzzing, benchmark, validação computacional ou auditoria independente. Fórmulas 001–122 e Cadernos 001–101 preservados.
+
+**Próxima etapa:** Caderno 103 — revisão adversarial do Caderno 102.
