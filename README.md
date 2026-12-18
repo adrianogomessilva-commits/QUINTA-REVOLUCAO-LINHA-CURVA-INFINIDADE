@@ -168,3 +168,10 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 035 — Margens assimétricas e decisão robusta](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_035_MARGENS_ASSIMETRICAS.md): amplia a decisão robusta para limites positivos e negativos distintos, cada qual com sua faixa admissível; formaliza P+, P−, A e U robustos e a relação com os Cadernos 031 e 034.
 
 **Estado:** formalização metodológica e demonstrações algébricas condicionais; testes ASY1–ASY10 não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 036 — Invariância de unidade, orientação e precisão numérica
+
+- [Caderno 036 — Invariância de unidade, orientação e precisão numérica](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_036_INVARIANCIA_UNIDADES_PRECISAO.md): formaliza invariância sob conversão positiva de unidade, troca P+/P− sob inversão de orientação, cancelamento de deslocamento comum em contrastes e proteção conservadora contra conclusões indevidas por arredondamento/quantização.
+
+**Estado:** especificação matemática e demonstrações condicionais; testes INV1–INV10 ainda não executados; sem benchmark, simulação ou validação empírica. Fórmulas 001–122 preservadas.
