@@ -102,3 +102,9 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 022 — Identificabilidade e equivalência observacional entre escalas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_022_IDENTIFICABILIDADE_E_EQUIVALENCIA_OBSERVACIONAL.md): demonstra uma limitação de identificação por reparametrização e propõe testes para distinguir hipóteses observacionalmente equivalentes.
 
 **Estado:** demonstração condicional no modelo especificado; experimentos propostos, ainda não executados.
+
+
+## Testes de identificabilidade e refutação — Caderno 023
+- [Caderno 023 — Testes de identificabilidade e critérios de refutação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_023_TESTES_DE_IDENTIFICABILIDADE_E_CRITERIOS_DE_REFUTACAO.md): critérios para distinguir coincidência observacional, equivalência entre modelos e identificabilidade; inclui nove cenários de teste propostos.
+
+**Estado:** protocolo analítico e exemplos algébricos; simulações ainda não executadas.
