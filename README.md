@@ -230,3 +230,10 @@ Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos
 - [Caderno 043 — Relaxações de McCormick e certificação por subdivisão em domínios correlacionados](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_043_RELAXACOES_MCCORMICK_SUBDIVISAO_CORRELACIONADOS.md): desenvolve limites inferiores seguros para objetivos bilineares em domínios poliedrais correlacionados, com variáveis auxiliares, envoltórias de McCormick e subdivisão conservadora.
 
 **Estado:** formalização matemática e exemplo analítico; MCB1–MCB12 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 044 — Branch-and-bound e certificação global
+
+- [Caderno 044 — Branch-and-bound: limites globais, certificado de encerramento e trilha de auditoria](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_044_BRANCH_AND_BOUND_CERTIFICACAO_GLOBAL.md): consolida limites inferiores por região e incumbentes admissíveis, define gap global, poda segura e cinco estados formais de encerramento.
+
+**Estado:** formalização matemática; BB1–BB12 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
