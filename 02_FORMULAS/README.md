@@ -588,3 +588,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 091 — Revisão adversarial do Caderno 090](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_091_REVISAO_ADVERSARIAL_CADERNO_090.md): registra oito achados sobre a ordem E0a/P0–P3/E0b, separação dos estados de execução, limites da política permissiva de pesquisa, níveis de reprodução histórica, limites normativos, parsing/Unicode/chaves duplicadas, harmonização do catálogo de estados e vinculação dos resultados matemáticos aos claims.
 
 **Estado:** revisão documental adversarial; oito achados (seis P0 e dois P1). Condições matemáticas LP/Farkas comparadas com o Caderno 072 e preservadas. Sem parser, fixtures executados, testes automatizados, fuzzing, benchmark ou validação computacional. O Caderno 090 requer errata controlada. Fórmulas 001–122 e Cadernos 001–090 preservados. Próxima etapa: Caderno 092 — errata controlada.
+
+
+## Caderno Técnico Experimental 092 — Errata controlada para correção dos achados 091
+
+- [Caderno 092 — Errata controlada para correção dos achados 091](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_092_ERRATA_CONTROLADA_CORRECAO_ACHADOS_091.md): propõe a sequência E0a/P0–P3/E0b/P4–P12; mantém estados de execução fora do catálogo 072; delimita eventual política permissiva; separa inspeção histórica, reprodução matemática e reprodução de execução; explicita a unidade de bytes; organiza parsing incremental e duplicatas; preserva as condições matemáticas LP/Farkas.
+
+**Estado:** proposta documental não aprovada, não congelada e não implementada. Valores do perfil, schema de relatório, matriz completa de estados, máquina de estados, fixtures e testes continuam pendentes. Nenhum teste computacional foi executado. Fórmulas 001–122 e Cadernos 001–091 preservados. Próxima etapa: Caderno 093 — revisão adversarial.
