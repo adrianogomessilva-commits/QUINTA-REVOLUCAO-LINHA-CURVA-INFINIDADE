@@ -445,3 +445,10 @@ Foi acrescentado o [Caderno Técnico Experimental 065](04_REVISOES_E_VALIDACOES/
 
 ## Arquitetura de dependências — Caderno 067
 - [Caderno 067 — Grafo de dependências e portões de conformidade do verificador](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_067_GRAFO_DEPENDENCIAS_E_PORTOES_VERIFICADOR.md): organiza os pré-requisitos técnicos em nós N0–N12 e portões G0–G8, com regras para bloquear conclusões quando uma camada anterior falha. É uma especificação arquitetural; não representa implementação nem validação computacional.
+
+
+## Caderno 068 — Contrato mínimo de entrada do verificador LP/Farkas
+
+Foi acrescentado o [Caderno 068](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_068_CONTRATO_ENTRADA_VERIFICADOR_LP_FARKAS.md), que define o modelo lógico do pacote de entrada, campos obrigatórios e opcionais, convenções matemáticas LP primal-dual e Farkas, tipos e dimensões, gramática racional canônica, política para campos desconhecidos/duplicados, estados e exemplos válidos/inválidos.
+
+**Estado:** especificação documental LPF-INPUT-1.0-draft. Serialização física, canonicalização byte a byte, digest, limites concretos de recursos e linguagem/runtime ainda estão deliberadamente em aberto. Parser, verificador e digest de produção não implementados; testes não executados. Fórmulas 001–122 preservadas.
