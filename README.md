@@ -526,3 +526,10 @@ Foi acrescentado o [Caderno 077](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERI
 Foi acrescentado o [Caderno 078](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_078_ERRATA_CONTROLADA_RESOLUCAO_077.md), que propõe fechar as decisões documentais do Caderno 077: bootstrap e seleção exata de schema, matriz dos quatro pares claim/certificate, separação lexical/canonicalidade, integrity com schema fechado, parsing incremental limitado, retirada de REPORT_* do núcleo 0.1.x e registro da dívida de dual_y.
 
 **Status:** proposta documental não aprovada nem congelada. Catálogo statement_version, limites concretos, gramática byte a byte, parser, serialização, digest, implementação e testes permanecem pendentes. Os fixtures D078 são propostos, não executados. Fórmulas 001–122 e Cadernos 001–077 preservados.
+
+
+## Caderno Técnico Experimental 079 — Revisão adversarial do Caderno 078
+
+Foi acrescentado o [Caderno 079](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_079_REVISAO_ADVERSARIAL_CADERNO_078.md), registrando oito achados documentais: catálogo statement_version, ordem de seleção do schema, equações corrompidas, classificação de integrity, matriz de compatibilidade, fixture D078-14 e precedência.
+
+**Status:** revisão documental. O Caderno 078 requer errata controlada e não está fechado. Nenhum fixture foi executado; não há implementação ou validação computacional. Fórmulas 001–122 e Cadernos 001–078 preservados.
