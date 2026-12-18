@@ -728,3 +728,12 @@ Foi acrescentado o [Caderno 074 — Matriz de decisão dos estados, erros e prec
 Foi acrescentado o [Caderno 075 — Revisão adversarial da matriz de decisão 074](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_075_REVISAO_ADVERSARIAL_MATRIZ_074.md). A revisão documental identificou 14 achados sobre precedência de validação, separação entre limites de recursos e incompatibilidades dimensionais, dependência da versão do schema, gramática lexical de racionais, determinismo dos resultados, representação de integrity, detecção de chaves duplicadas, separação entre validade matemática e conformidade do relatório, dependência estrutural de dual_y e rastreabilidade de fixtures. Foram propostos doze novos fixtures e critérios de fechamento.
 
 **Estado real:** revisão adversarial documental, não auditoria independente nem execução de software. Os achados ainda não foram incorporados como errata aprovada. Não houve parser, serializador, canonicalização byte a byte, digest, verificador, execução de fixtures, testes automatizados, fuzzing, benchmark ou validação computacional. O contrato LP/Farkas permanece não aprovado e não congelado. Fórmulas 001–122 preservadas; Cadernos 001–074 mantidos sem substituição.
+
+
+## Continuidade — Caderno Técnico Experimental 076
+
+Foi acrescentado o [Caderno 076 — Errata controlada proposta para consolidação dos Cadernos 074 e 075](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_076_ERRATA_CONTROLADA_CONSOLIDACAO_074_075.md). A proposta organiza a validação em fases P0–P12, define uma regra de primeira falha terminal, separa excesso de recursos de incompatibilidade dimensional, distingue erros malformados de racionais não canônicos, harmoniza os quatro pares claim/certificate e mantém a conclusão matemática limitada ao claim. Também propõe separar o estado do certificado do estado de conformidade do relatório e apresenta 24 fixtures adicionais.
+
+**Autocorreção documental:** durante a revisão do próprio texto, foi corrigida a notação do domínio racional no dual para \\(\\mathbb{Q}^m\\). A correção foi aplicada antes da atualização dos índices e deve ser confirmada na pós-verificação.
+
+**Estado real:** proposta documental, não aprovada nem congelada. Os limites concretos, a gramática byte a byte, canonicalização, parser, serializador, digest, verificador, execução dos fixtures, testes automatizados e revisão independente permanecem pendentes. A camada REPORT_* também depende de aprovação e versionamento. Fórmulas 001–122 permanecem intactas; Cadernos 001–075 preservados.
