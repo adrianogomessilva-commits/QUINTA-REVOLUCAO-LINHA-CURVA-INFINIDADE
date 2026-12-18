@@ -107,3 +107,19 @@ Este Registro Mestre descreve o estado atual e orienta a continuidade. Não subs
 - **Prioridade seguinte:** aumentar repetições, calcular intervalos de incerteza, testar potência sob alternativas conhecidas e avaliar fidelidade dos surrogates em séries não gaussianas, com tendência, sazonalidade, heterocedasticidade e quebras.
 
 Os Cadernos 012–013 são registros experimentais sintéticos. Não substituem validação com dados observacionais e modelos nulos próprios de cada domínio. Nenhum relatório final foi produzido; a pesquisa permanece em aperfeiçoamento progressivo.
+
+
+## 8. Atualização de continuidade — Caderno 014
+
+Foi acrescentado o **Caderno Técnico Experimental 014 — Calibração e potência sob autocorrelação: controle circular versus Pearson**, com 1.500 repetições Monte Carlo em cada um de três cenários, N = 240, φ = 0,80, α = 0,05 e 199 surrogates por teste circular.
+
+Resultados registrados:
+- Séries independentes: Pearson convencional rejeitou 35,80%; deslocamento circular, 5,47%.
+- Relação cruzada simulada com β = 0,50: Pearson, 97,13%; deslocamento circular, 72,60%.
+- Relação cruzada simulada com β = 1,00: Pearson, 100,00%; deslocamento circular, 99,13%.
+
+Foram incluídos intervalos de confiança de Wilson de 95% para as taxas. A leitura principal é conjunta: o Pearson convencional exibiu inflação de rejeições sob o nulo autocorrelacionado; o deslocamento circular ficou próximo do nível nominal neste desenho e apresentou potência crescente conforme a intensidade da relação simulada. Isso não prova validade universal do deslocamento circular nem superioridade geral.
+
+**Próxima prioridade:** variar φ, N e β; testar assimetria, caudas pesadas, heterocedasticidade, tendências, sazonalidade e quebras; comparar phase randomization, IAAFT e bootstrap em blocos com hipóteses nulas explícitas; avaliar defasagens e multiplicidade; e só então avançar para dados observacionais com controles específicos do domínio.
+
+O Caderno 014 é uma simulação sintética. Não constitui validação empírica das Fórmulas 119–122 nem evidência causal. A pesquisa permanece em desenvolvimento.
