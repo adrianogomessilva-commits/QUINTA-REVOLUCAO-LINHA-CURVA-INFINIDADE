@@ -123,3 +123,14 @@ Foram incluídos intervalos de confiança de Wilson de 95% para as taxas. A leit
 **Próxima prioridade:** variar φ, N e β; testar assimetria, caudas pesadas, heterocedasticidade, tendências, sazonalidade e quebras; comparar phase randomization, IAAFT e bootstrap em blocos com hipóteses nulas explícitas; avaliar defasagens e multiplicidade; e só então avançar para dados observacionais com controles específicos do domínio.
 
 O Caderno 014 é uma simulação sintética. Não constitui validação empírica das Fórmulas 119–122 nem evidência causal. A pesquisa permanece em desenvolvimento.
+
+
+## 9. Atualização documental — formalização recuperada das Fórmulas 121–122
+
+Foi criado o documento [Fórmulas 121–122](02_FORMULAS/FORMULAS_121_122.md), organizado a partir do conteúdo de continuidade disponível. O arquivo registra:
+- Fórmula 121: múltiplos episódios P–A–P e vetor de intervalos entre episódios consecutivos;
+- Fórmula 122: vetor de intensidades, média, variância descritiva, desvio-padrão e coeficiente de variação, com condições de comparabilidade e limites de inferência.
+
+**Qualificação histórica:** o documento é uma reconstrução organizada do conteúdo recuperável, não uma transcrição literal certificada dos turnos originais. A regra de enumeração dos episódios da Fórmula 121 continua aberta; a Fórmula 122 exige atenção à dependência entre episódios e à adequação do coeficiente de variação.
+
+O índice secundário de fórmulas foi complementado com os links das Fórmulas 121–122 e do Caderno 014. O README principal já relacionava o Caderno 014; esta atualização corrige a cobertura documental secundária. Nenhuma fórmula anterior foi substituída ou renumerada.
