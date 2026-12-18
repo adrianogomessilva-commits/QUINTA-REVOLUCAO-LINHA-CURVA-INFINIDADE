@@ -182,3 +182,9 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos 034 e 035: para que (U<-Delta_-) valha em toda a faixa de margens, usa-se a maior magnitude admissível ((Delta_{-,max})); a condição de A continua usando as menores margens. O Caderno 036 incorpora essa correção ao tratar a inversão de orientação.
 
 **Estado:** correção algébrica documentada; testes UNC1–UNC8, ASY1–ASY10 e INV1–INV10 ainda não executados. Sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+## Caderno 037 — Incerteza conjunta do intervalo e das margens
+
+- [Caderno 037 — Incerteza conjunta do intervalo e das margens](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_037_INcerteza_CONJUNTA_INTERVALO_MARGENS.md): reúne a incerteza dos limites do intervalo e das margens positiva/negativa; distingue faixas retangulares de conjuntos conjuntos dependentes e formaliza uma decisão universal conservadora.
+
+**Estado:** demonstrações condicionais; testes JOI1–JOI10 ainda não executados; sem simulação, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
