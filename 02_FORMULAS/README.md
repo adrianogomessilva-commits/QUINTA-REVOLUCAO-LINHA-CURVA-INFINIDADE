@@ -662,3 +662,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 101 — Revisão adversarial do Caderno 100](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_101_REVISAO_ADVERSARIAL_CADERNO_100.md): registra dez achados (sete P0 e três P1) sobre critérios de evidência do framing, completude da matriz P/C/L/V, identidade e sequência de chunks, modelo de ameaça do bootstrap, governança da política de duplicatas, contadores, privacidade/integridade dos logs, gramática JSON completa, proveniência e critérios de saída.
 
 **Estado:** revisão documental adversarial; fixtures propostos, não executados. Sem implementação, testes, fuzzing, comparação diferencial, validação computacional ou auditoria independente. O Caderno 100 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 102 — errata controlada.
+
+
+## Caderno Técnico Experimental 102 — Errata controlada para os achados 101
+
+- [Caderno 102 — Errata controlada para os achados do Caderno 101](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_102_ERRATA_CONTROLADA_ACHADOS_101.md): propõe requisitos documentais para evidência e revogação de framing, estados P/C/L, distinção entre B e tamanho da unidade, identidade e recuperação de eventos, modelo de ameaças, governança histórica, contadores, privacidade, gramática JSON, proveniência e critérios de encerramento.
+
+**Estado:** proposta documental, não aprovada, não congelada e não implementada. Dez fixtures propostos, não executados. O status histórico do Caderno 084 permanece indeterminado; decisões normativas, implementação, testes e validação continuam pendentes. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 103 — revisão adversarial.
