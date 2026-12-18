@@ -307,3 +307,12 @@ Deduz o limite inferior local \(L(a,b)\) para o contraexemplo racional do Cadern
 Deduz um limite inferior local fechado para a classe unidimensional \(\alpha<0,\gamma<0\), com termos lineares adicionais. Define incumbente, limite global, gap e critério de certificação por tolerância. Demonstra uma sequência de duas subdivisões que reduz o gap sem fornecer o minimizador ao algoritmo.
 
 **Estado:** deduções algébricas e exemplo racional; ADP1–ADP10 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–050 preservados.
+
+
+## Caderno 052 — Regra híbrida de subdivisão
+
+- [Caderno 052 — Regra híbrida de subdivisão: limite inferior, largura e erro local certificado](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_052_REGRA_HIBRIDA_SUBDIVISAO_CERTIFICACAO.md)
+
+Formaliza a cota local \(E_i=Ah_i^2/4\) para a classe quadrática convexa analisada e uma regra lexicográfica que prioriza o menor limite inferior, usando erro local e largura como desempates. Demonstra monotonicidade do limite global, da incumbente e do gap sob subdivisão válida.
+
+**Estado:** deduções e exemplo racional; HYB1–HYB12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–051 preservados.
