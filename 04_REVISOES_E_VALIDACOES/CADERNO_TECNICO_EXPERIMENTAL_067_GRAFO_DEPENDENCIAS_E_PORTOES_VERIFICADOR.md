@@ -178,3 +178,6 @@ Toda alteração deve indicar o nó afetado, os nós descendentes, os testes imp
 **Continuidade após os Cadernos 068–069:** o Caderno 068 propôs o contrato mínimo de entrada; a auditoria documental do Caderno 069 identificou ambiguidades e inconsistências que impedem declarar o contrato congelado. A próxima etapa é revisar e incorporar erratas controladas ao Caderno 068, reconciliar os documentos de referência e só então definir serialização/canonicalização e digest de produção. Parser e verificador continuam bloqueados.
 
 Este caderno não cria fórmula principal, não modifica as Fórmulas 001–122 e não declara o verificador validado.
+
+
+**Continuidade após o Caderno 070:** quatro pacotes completos de referência foram documentados e conferidos algebricamente no Caderno 070. O contrato 068 continua em rascunho; a implementação permanece bloqueada até o fechamento dos critérios documentais e da matriz claim/certificate. Os exemplos ainda não foram executados por software.
