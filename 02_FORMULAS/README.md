@@ -25,6 +25,7 @@
 | [Caderno 012](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_012_CONTROLES_TEMPORAIS_SURROGATES.md) | Controles temporais por deslocamento circular em séries AR(1) independentes; teste ingênuo versus surrogate | Resultado sintético; validade depende de estacionariedade e invariância a deslocamentos |
 | [Caderno 013](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_013_COMPARACAO_SURROGATES.md) | Calibração de Pearson ingênuo, deslocamento circular, phase randomization e IAAFT em processos AR(1) independentes | Simulação sintética; controles promissores no cenário testado, generalização pendente |
 | [Caderno 014](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_014_CALIBRACAO_E_POTENCIA_CONTROLE_CIRCULAR.md) | Calibração e potência sob autocorrelação; independência e relações cruzadas simuladas | Simulação sintética; resultados condicionados ao processo gerador |
+| [Caderno 015](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_015_SENSIBILIDADE_PERSISTENCIA_INTERVALO_CIRCULAR.md) | Sensibilidade do deslocamento circular à persistência autorregressiva e ao intervalo mínimo excluído | Simulação sintética; regra heurística não recomendada como correção universal |
 | [Caderno 011](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_011_OCEANOGRAFIA_AUTOCORRELACAO_E_SUAVIZACAO.md) | Dados oceânicos históricos e controle nulo; autocorrelação aumenta com suavização, inclusive em ruído branco | Exploração empírica + controle sintético; efeito do filtro demonstrado no cenário testado |
 
 ## Regra de integridade
