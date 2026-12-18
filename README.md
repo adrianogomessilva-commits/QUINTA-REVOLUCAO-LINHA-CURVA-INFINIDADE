@@ -244,3 +244,10 @@ Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos
 - [Caderno 045 — Exemplo racional completo: oráculo bilinear, subdivisão e certificado global](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_045_EXEMPLO_RACIONAL_ORACULO_BILINEAR.md): apresenta instância com domínio correlacionado, limite inicial de McCormick, incumbente admissível, subdivisão em duas caixas e certificado exato do ótimo racional 1/4.
 
 **Estado:** demonstração algébrica exata no documento; OR1–OR10 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 046 — Família de oráculos racionais: curvatura e exatidão
+
+- [Caderno 046 — Família de oráculos racionais: curvatura, posição do mínimo e exatidão da relaxação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_046_FAMILIA_ORACULOS_QUADRATICOS.md): deriva o mínimo exato e o limite de McCormick na raiz para q=cxθ+dx+e sob θ=x; compara curvatura positiva/negativa, mínimos interiores/fronteiriços e uma subdivisão que melhora mas não fecha o gap.
+
+**Estado:** deduções analíticas exatas e seis casos racionais; FAM1–FAM10 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
