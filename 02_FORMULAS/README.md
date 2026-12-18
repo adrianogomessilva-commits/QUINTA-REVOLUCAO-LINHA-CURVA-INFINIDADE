@@ -609,3 +609,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 094 — Errata controlada para correção dos achados 093](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_094_ERRATA_CONTROLADA_CORRECAO_ACHADOS_093.md): propõe perfis separados de bootstrap e semânticos, snapshot lógico imutável, rejeição de BOM inicial, offsets byte a byte, igualdade Unicode exata, governança de perfis e preservação separada da mensagem bruta e do prefixo consumido.
 
 **Estado:** proposta documental não aprovada, não congelada e não implementada. Valores dos perfis, identidade criptográfica, governança, parser, fixtures e testes continuam pendentes. Nenhum teste computacional foi executado. Fórmulas 001–122 e Cadernos 001–093 preservados. Próxima etapa: Caderno 095 — revisão adversarial.
+
+
+## Caderno Técnico Experimental 095 — Revisão adversarial do Caderno 094
+
+- [Caderno 095 — Revisão adversarial do Caderno 094](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_095_REVISAO_ADVERSARIAL_CADERNO_094.md): registra dez achados (oito P0 e dois P1) sobre semântica do limite de bytes e EOF, precedência de BOM, captura consistente do snapshot, detecção de alterações, orçamento do parser, decodificação Unicode/surrogates, duplicatas, governança/âncora de confiança e reprodução histórica. Inclui dezesseis fixtures adversariais propostos.
+
+**Estado:** revisão documental; fixtures não executados. Não houve implementação, testes automatizados, fuzzing, comparação diferencial, validação computacional ou auditoria independente. O Caderno 094 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 096 — errata controlada.
