@@ -437,3 +437,7 @@ Define protocolo para gerar casos estruturais, de fronteira, degenerados, advers
 Define fichas versionadas de afirmações, tipos de evidência, estados de maturidade, relações tipadas de suporte/contradição/dependência, matriz e grafo de rastreabilidade, análise de impacto, tratamento de evidências conflitantes e indicadores documentais. Distingue demonstração matemática de validação computacional e empírica.
 
 **Estado:** protocolo documental. Nenhuma matriz integral ou grafo completo foi construído; não houve auditoria retroativa geral. Fórmulas 001–122 e Cadernos 001–064 preservados.
+
+
+## Caderno Técnico 066
+- [Caderno 066 — Aplicação piloto da rastreabilidade aos contratos LP primal-dual e Farkas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_066_APLICACAO_RASTREABILIDADE_CONTRATOS_LP_FARKAS.md): matriz piloto A066-01 a A066-10, conferência algébrica manual das fixtures LP/Farkas e requisitos de verificação T066-01 a T066-10. Especificação documental; testes automatizados, implementação e validação independente não executados.
