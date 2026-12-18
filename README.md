@@ -108,3 +108,9 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 023 — Testes de identificabilidade e critérios de refutação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_023_TESTES_DE_IDENTIFICABILIDADE_E_CRITERIOS_DE_REFUTACAO.md): critérios para distinguir coincidência observacional, equivalência entre modelos e identificabilidade; inclui nove cenários de teste propostos.
 
 **Estado:** protocolo analítico e exemplos algébricos; simulações ainda não executadas.
+
+
+## Benchmark sintético e oráculo analítico — Caderno 024
+- [Caderno 024 — Benchmark sintético e oráculo analítico para identificabilidade](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_024_BENCHMARK_SINTETICO_E_ORACULO_ANALITICO.md): nove cenários de teste com resultados esperados, incluindo reparametrização, âncoras, indicadores, intervenção e mudanças de escala.
+
+**Estado:** especificação analítica; simulações ainda não executadas.
