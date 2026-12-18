@@ -559,3 +559,7 @@ O [Caderno Técnico Experimental 083](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_E
 ## Continuidade técnica — Caderno 084
 
 O [Caderno Técnico Experimental 084](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_084_ERRATA_CONTROLADA_CORRECAO_ACHADOS_083.md) responde aos seis achados do Caderno 083. A decisão central é que P1 valida a sintaxe JSON integral e P3 interrompe apenas a validação semântica específica de schema desconhecido. Também propõe gramática lexical, unidades de recursos, taxonomia P10 e proibição global de chaves duplicadas. É proposta documental ainda não aprovada, com limites numéricos de recursos pendentes e sem testes executados. Próxima etapa: Caderno 085 — revisão adversarial.
+
+## Continuidade técnica — Caderno 085
+
+O [Caderno Técnico Experimental 085](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_085_REVISAO_ADVERSARIAL_CADERNO_084.md) revisa adversarialmente o Caderno 084 e registra sete achados sobre gramática de identificadores, Unicode, arquitetura de parsing streaming, perfil de recursos e diagnóstico de limites. A revisão é documental, sem testes computacionais. Próxima etapa: Caderno 086 — errata controlada.
