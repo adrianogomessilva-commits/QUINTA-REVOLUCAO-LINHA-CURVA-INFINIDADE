@@ -373,3 +373,12 @@ Na revisão do exemplo elíptico, foi corrigido o último valor do limite inicia
 Foi acrescentado o [Caderno 057 — Certificados matemáticos verificáveis independentemente do solver](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_057_CERTIFICADOS_INDEPENDENTES_SOLVER.md). O caderno separa instância, candidato, certificado e verificador; demonstra a desigualdade fraca primal-dual para programação linear em forma padrão; apresenta um exemplo racional com ótimo certificado; formaliza a verificação racional de viabilidade e um certificado de inviabilidade pelo lema de Farkas; e conecta esses certificados às consultas de suporte dos Cadernos 055–056. Também define rastreabilidade, estados de saída e limites da confiança mínima.
 
 **Estado:** VER1–VER12 propostos, não executados. Não houve implementação, execução de solver, benchmark ou validação computacional. Fórmulas 001–122 e Cadernos 001–056 preservados; nenhuma fórmula principal criada ou renumerada.
+
+
+## Caderno 058 — Formato canônico e verificador de certificados
+
+- [Caderno 058 — Formato canônico de certificados racionais e especificação de um verificador de referência](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_058_FORMATO_CERTIFICADOS_VERIFICADOR_REFERENCIA.md)
+
+Especifica um contrato conceitual de dados para certificados racionais, incluindo representação canônica de frações, estrutura de instância LP, verificação primal-dual exata, convenção explícita para Farkas, estados de saída e ameaças de entrada. O exemplo JSON é ilustrativo e contém marcador de digest, não hash válido.
+
+**Estado:** FMT1–FMT12 especificados, não executados; parser/verificador não implementado; sem testes automatizados, benchmark ou validação computacional. Fórmulas 001–122 e Cadernos 001–057 preservados.
