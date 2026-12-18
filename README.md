@@ -237,3 +237,10 @@ Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos
 - [Caderno 044 — Branch-and-bound: limites globais, certificado de encerramento e trilha de auditoria](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_044_BRANCH_AND_BOUND_CERTIFICACAO_GLOBAL.md): consolida limites inferiores por região e incumbentes admissíveis, define gap global, poda segura e cinco estados formais de encerramento.
 
 **Estado:** formalização matemática; BB1–BB12 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 045 — Exemplo racional completo de certificação bilinear
+
+- [Caderno 045 — Exemplo racional completo: oráculo bilinear, subdivisão e certificado global](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_045_EXEMPLO_RACIONAL_ORACULO_BILINEAR.md): apresenta instância com domínio correlacionado, limite inicial de McCormick, incumbente admissível, subdivisão em duas caixas e certificado exato do ótimo racional 1/4.
+
+**Estado:** demonstração algébrica exata no documento; OR1–OR10 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
