@@ -851,3 +851,11 @@ Foi acrescentado o [Caderno 089 — Revisão adversarial do Caderno 088](04_REVI
 **Estado real:** revisão documental, sem parser, fixtures, testes automatizados, fuzzing, benchmark ou validação computacional. O Caderno 088 requer errata controlada e não deve ser congelado.
 
 **Próxima etapa:** Caderno 090 — errata controlada para A089-01 a A089-06.
+
+## 11. Continuidade — Caderno Técnico Experimental 090
+
+Foi acrescentado o [Caderno 090 — Errata controlada para correção dos achados 089](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_090_ERRATA_CONTROLADA_CORRECAO_ACHADOS_089.md). A proposta separa E0a, que verifica apenas prontidão local, de E0b, que confronta perfil e schema depois de P1/P2; impede alegação de integridade criptográfica antes de mecanismo aprovado; distingue estado de execução, veredito do pacote e resultado matemático; define NEW_EXECUTION e HISTORICAL_REPLAY para perfis retirados; separa limites normativos determinísticos de proteções locais dependentes da máquina; e propõe ordem de validação intraevento.
+
+**Estado real:** errata documental proposta, não aprovada, não congelada e não implementada. Permanecem pendentes decisão formal de política, registro de perfis, mecanismo de identidade, limites numéricos, máquina de estados completa, fixtures, parser, testes e validação computacional.
+
+**Próxima etapa:** Caderno 091 — revisão adversarial do Caderno 090.
