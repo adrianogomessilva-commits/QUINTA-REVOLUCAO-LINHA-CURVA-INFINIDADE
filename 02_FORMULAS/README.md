@@ -9,6 +9,7 @@
 | Fórmulas 001–112 | Blocos da sequência anterior | A organizar a partir do resumo e dos registros originais |
 | Glossário geral completo | Símbolos e operadores de toda a sequência | Pendente de reconstrução fiel e validação |
 | [Fórmulas 119–120](FORMULAS_119_120.md) | Perfil multiescalar da relação entre duas características e reaparecimento com comparação de intensidade/direção/configuração | Proposta formalizada; validação empírica pendente |
+| [Fórmulas 121–122](FORMULAS_121_122.md) | Múltiplos episódios P–A–P, intervalos entre episódios e variabilidade das intensidades | Registro de continuidade reconstruído; conferência com originais e validação por domínio pendentes |
 | [Comparação científica e plano de validação 119–120](../04_REVISOES_E_VALIDACOES/COMPARACAO_CIENTIFICA_E_PLANO_DE_VALIDACAO_119_120.md) | Scale-space, redes multicamadas, invariância de medida, MAUP, V&V/UQ e protocolo de comparação | Revisão preliminar; não sistemática |
 | [Programa interdisciplinar](../04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md) | Matriz interdisciplinar, cálculos sintéticos, Fórmula 122 e protocolo progressivo | Plano de pesquisa |
 | [Caderno 001](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md) | Teste sintético de associação multiescalar, inversão de sinal, P–A–P, ruído e controle nulo | Teste reproduzível |
@@ -23,6 +24,7 @@
 | [Caderno 010](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_010_CONSENSO_E_ERRO_SISTEMATICO.md) | Consenso de 1, 3, 5 e 7 avaliadores; erros individuais e compartilhados; Fleiss' kappa versus acurácia | Resultado sintético; consenso não elimina erro comum |
 | [Caderno 012](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_012_CONTROLES_TEMPORAIS_SURROGATES.md) | Controles temporais por deslocamento circular em séries AR(1) independentes; teste ingênuo versus surrogate | Resultado sintético; validade depende de estacionariedade e invariância a deslocamentos |
 | [Caderno 013](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_013_COMPARACAO_SURROGATES.md) | Calibração de Pearson ingênuo, deslocamento circular, phase randomization e IAAFT em processos AR(1) independentes | Simulação sintética; controles promissores no cenário testado, generalização pendente |
+| [Caderno 014](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_014_CALIBRACAO_E_POTENCIA_CONTROLE_CIRCULAR.md) | Calibração e potência sob autocorrelação; independência e relações cruzadas simuladas | Simulação sintética; resultados condicionados ao processo gerador |
 | [Caderno 011](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_011_OCEANOGRAFIA_AUTOCORRELACAO_E_SUAVIZACAO.md) | Dados oceânicos históricos e controle nulo; autocorrelação aumenta com suavização, inclusive em ruído branco | Exploração empírica + controle sintético; efeito do filtro demonstrado no cenário testado |
 
 ## Regra de integridade
