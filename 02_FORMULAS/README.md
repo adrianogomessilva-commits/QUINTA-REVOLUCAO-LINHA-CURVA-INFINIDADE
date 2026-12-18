@@ -49,3 +49,9 @@ A auditoria não acrescenta fórmula numerada. Identifica lacunas documentais de
 - [Caderno 019 — Regra operacional dos estados P/A/U/NA e trilha de decisão multiescalar](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_019_REGRA_OPERACIONAL_ESTADOS_E_DECISAO.md)
 
 Especifica condições mínimas para atribuir presença, ausência dentro do protocolo, indeterminação e não aplicabilidade; define requisitos para ordenação de escalas, comparabilidade e registro auditável. Não altera as fórmulas nem apresenta nova validação empírica.
+
+
+## Taxonomia e comparabilidade das escalas — Caderno 020
+- [Caderno 020 — Taxonomia, ordenação e comparabilidade das escalas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_020_TAXONOMIA_E_ORDENACAO_DAS_ESCALAS.md)
+
+Define descritor mínimo de escala e distingue ordem, distância e comparabilidade; admite ordem parcial e escalas incomparáveis. Especificação metodológica, sem novos cálculos ou validação empírica.
