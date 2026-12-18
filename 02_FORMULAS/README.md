@@ -575,3 +575,9 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 089 — Revisão adversarial do Caderno 088](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_089_REVISAO_ADVERSARIAL_CADERNO_088.md): registra seis achados sobre circularidade da compatibilidade de schema em E0; dependência de mecanismo de integridade do perfil ainda não definido; confusão potencial entre estado ambiental e veredito do pacote; reprodução de perfis retirados; unidade não portável de operações de comparação; e precedência entre falhas demonstráveis no mesmo evento.
 
 **Estado:** revisão documental adversarial; nenhum teste computacional executado. O Caderno 088 requer errata controlada. Fórmulas 001–122 e Cadernos 001–088 preservados.
+
+## Caderno 090 — Errata controlada para correção dos achados 089
+
+- [Caderno 090 — Errata controlada para correção dos achados 089](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_090_ERRATA_CONTROLADA_CORRECAO_ACHADOS_089.md): separa E0a (prontidão local) de E0b (compatibilidade após identificação do bootstrap); distingue integridade administrativa de criptográfica; separa status de execução, veredito do pacote e resultado matemático; define modos NEW_EXECUTION e HISTORICAL_REPLAY; separa limites normativos determinísticos de proteções locais; e propõe ordem de validação intraevento.
+
+**Estado:** errata documental proposta, não aprovada, não congelada e não implementada. Registro de perfis, mecanismo de identidade, valores de limites, tabela completa do parser, fixtures e testes continuam pendentes. Fórmulas 001–122 e Cadernos 001–089 preservados.
