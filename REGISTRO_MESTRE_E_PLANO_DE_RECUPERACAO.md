@@ -793,3 +793,10 @@ A conta escalar A=[1], b=[1], c=[0], z=[1], y=[1] foi conferida manualmente: pri
 - **Caderno 082:** [Errata controlada para correção dos achados 081](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_082_ERRATA_CONTROLADA_CORRECAO_ACHADOS_081.md). Trata documentalmente A081-01 a A081-08: orçamento incremental antes de conversão racional; separação entre limites declarados (P8), contagem observada em fluxo (P9) e materialização/invariantes (P10); bootstrap em `$.schema_id` e `$.schema_version`; parada em P3 para schema desconhecido sem percorrer payload; distinção MALFORMED/UNSUPPORTED_SCOPE; reclassificação de D080-01 como exemplo algébrico ilustrativo; matriz de estados positivos e afirmações autorizadas por claim; precedência determinística entre erro sintático e limite.
 - **Estado:** errata documental proposta, ainda não aprovada/congelada; nenhuma implementação, fixture executado ou teste computacional. A conferência algébrica é ilustrativa.
 - **Próxima etapa:** Caderno 083 — revisão adversarial do Caderno 082.
+
+## 4. Continuidade — Caderno Técnico 083
+
+- **Caderno 083:** [Revisão adversarial do Caderno 082](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_083_REVISAO_ADVERSARIAL_CADERNO_082.md). Registra seis achados: A083-01 parsing integral versus alegação de parada em P3; A083-02 classificação determinística do bootstrap; A083-03 gramática lexical dos identificadores; A083-04 unidades e pontos de medição dos limites; A083-05 taxonomia de falhas em P10; A083-06 política para chaves JSON duplicadas.
+- **Prioridade:** P0 para A083-01, A083-02, A083-04 e A083-06; P1 para A083-03 e A083-05.
+- **Estado:** revisão documental; sem parser, fixtures, testes, fuzzing ou validação computacional. O contrato não está pronto para congelamento.
+- **Próxima etapa:** Caderno 084 — errata controlada para A083-01 a A083-06.
