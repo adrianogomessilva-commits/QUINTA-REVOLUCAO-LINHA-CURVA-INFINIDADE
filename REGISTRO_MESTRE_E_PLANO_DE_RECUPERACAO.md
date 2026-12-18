@@ -416,3 +416,14 @@ O caderno define quatro funções de decisão e demonstra que, quando o conjunto
 Também especifica limites externos certificados, subdivisão/branch-and-bound, cobertura do domínio, regiões não resolvidas e o estado “não certificado”. Diferencia perfil de regiões de probabilidades ou percentagens, que exigiriam medida justificada. Foram propostos os testes CONT1–CONT12.
 
 **Estado:** formalização matemática condicional e exemplos analíticos; CONT1–CONT12 não executados; sem implementação, otimização numérica, aritmética intervalar, branch-and-bound executado, benchmark, simulação ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 040
+
+Foi acrescentado o [Caderno 040 — Certificação poliedral por programação linear](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_040_CERTIFICACAO_POLIEDRAL_LP.md), especializando o Caderno 039 para domínios poliedrais compactos e funções de decisão afins.
+
+O domínio é representado por desigualdades e igualdades lineares. Quatro funções afins transformam as condições robustas P+, P− e A em problemas de minimização linear. O caderno demonstra um certificado dual de limite inferior: multiplicadores duais factíveis fornecem um limite verificável e, se estritamente positivo, certificam a desigualdade em todo o conjunto admissível.
+
+Também documenta a necessidade de verificar não vacuidade, limitação, validade das restrições, dependências, unidades e precisão numérica. Um exemplo racional foi resolvido analiticamente. Foram propostos LP1–LP12 para testes futuros.
+
+**Estado:** formalização e exemplo analítico; LP1–LP12 não executados; nenhum solver chamado, sem benchmark, aritmética intervalar executada, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
