@@ -621,3 +621,10 @@ Foi acrescentado o [Caderno Técnico Experimental 093](04_REVISOES_E_VALIDACOES/
 Foi acrescentado o [Caderno Técnico Experimental 094](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_094_ERRATA_CONTROLADA_CORRECAO_ACHADOS_093.md), errata controlada documental proposta para os oito achados do Caderno 093. O documento separa perfis de bootstrap e semânticos, fixa snapshot lógico, propõe regra de BOM, esclarece fronteiras de bytes e Unicode e registra requisitos de governança e reprodução histórica.
 
 **Estado:** proposta não aprovada, não congelada e não implementada. Valores, governança, integridade, parser e testes continuam pendentes. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 095.
+
+
+## Continuidade técnica — Caderno 095
+
+Foi acrescentado o [Caderno Técnico Experimental 095](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_095_REVISAO_ADVERSARIAL_CADERNO_094.md), revisão adversarial documental do Caderno 094. Foram registrados dez achados (oito P0 e dois P1) sobre limite de bytes/EOF, BOM, captura consistente do snapshot, dependências mutáveis, limites do parser, Unicode/surrogates, duplicatas, governança/âncora de confiança e reprodução histórica. Também foram propostos dezesseis fixtures adversariais, ainda não executados.
+
+**Estado:** revisão documental, sem implementação, testes automatizados, fuzzing, comparação diferencial ou validação computacional. O Caderno 094 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 096 — errata controlada.
