@@ -438,3 +438,14 @@ O procedimento parte de um poliedro não vazio e limitado, seleciona combinaçõ
 A enumeração é proposta como oráculo independente para conferir problemas de programação linear pequenos, não como substituta universal de solvers: o número de combinações pode crescer combinatoriamente. Foram tratados posto, igualdades redundantes, degenerescência, dimensão reduzida, fronteiras e trilha de auditoria.
 
 **Estado:** formalização matemática e exemplo racional resolvido analiticamente; algoritmo ainda não implementado nem executado; VTX1–VTX12 propostos, não executados; sem solver, benchmark, simulação ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 042
+
+Foi acrescentado o [Caderno 042 — Incerteza paramétrica poliedral e oráculo bilinear](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_042_INCERTEZA_PARAMETRICA_POLIEDRAL.md).
+
+O caderno amplia os Cadernos 040–041 para coeficientes incertos. Para uma função bilinear-afim e um domínio que seja exatamente o produto cartesiano de dois poliedros compactos não vazios, demonstra que o mínimo global coincide com o menor valor entre todos os pares de vértices. Isso permite um oráculo exato por enumeração de pares, desde que as listas de vértices e a aritmética sejam completas e exatas.
+
+A hipótese de independência cartesiana é essencial. Um contraexemplo com conjunto correlacionado mostra que enumerar apenas os vértices do domínio conjunto pode perder o mínimo interior. O documento delimita essa falha e não transfere indevidamente o teorema para domínios arbitrários.
+
+**Estado:** formalização matemática e exemplos analíticos; PAR1–PAR12 propostos, não executados; sem implementação, solver, benchmark, simulação, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
