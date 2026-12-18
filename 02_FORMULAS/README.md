@@ -17,6 +17,8 @@
 | [Caderno 004](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_004_DIAGNOSTICOS_DE_ESTACIONARIEDADE.md) | ADF, KPSS e Zivot–Andrews; tendência, persistência e quebra estrutural | Diagnóstico exploratório; integração não conclusiva |
 | [Caderno 005](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_005_TENDENCIA_CICLO_E_METODOS.md) | Decomposição tendência/ciclo, diferenças, filtro HP e método preditivo | Comparação descritiva; filtros têm limitações |
 | [Caderno 006](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_006_EPISODIOS_CANONICOS_E_ESTABILIDADE.md) | Definição operacional de episódios, sobreposição, seleção de intervalos e variância da Fórmula 122 | Testes sintéticos; regra ainda em avaliação |
+| [Caderno 007](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_007_VERIFICACAO_EXAUSTIVA_EPISODIOS.md) | Verificação exaustiva da seleção de intervalos: 1.398.100 sequências e comparação com busca combinatória | Propriedade combinatória confirmada para a regra testada |
+| [Caderno 008](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_008_DEPENDENCIA_E_INCERTEZA_FORMULA_122.md) | Simulação AR(1), tamanho efetivo de amostra e cobertura de intervalos sob dependência | Resultado sintético; alerta para inferência com episódios dependentes |
 
 ## Regra de integridade
 Não chamar uma reconstrução baseada em resumo de transcrição literal. Quando o registro original for recuperado, conferir e ampliar sem apagar o histórico ou alterar silenciosamente fórmulas anteriores.
