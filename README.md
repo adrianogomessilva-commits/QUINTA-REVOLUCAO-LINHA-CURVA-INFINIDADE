@@ -492,3 +492,10 @@ A revisão adversarial da errata LP/Farkas 072 foi registrada no [Caderno Técni
 A matriz de decisão do verificador LP/Farkas foi registrada no [Caderno Técnico Experimental 074](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_074_MATRIZ_DECISAO_ESTADOS_ERROS_PRECEDENCIA.md). Ela organiza fases de validação, estados, precedência, limites das conclusões matemáticas e casos de teste propostos.
 
 **Status:** proposta documental ainda não aprovada nem congelada. Não há implementação, execução dos fixtures ou validação computacional declarada. Fórmulas 001–122 preservadas.
+
+
+## Atualização de pesquisa — Caderno 075
+
+A revisão adversarial da matriz 074 foi registrada no [Caderno Técnico Experimental 075](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_075_REVISAO_ADVERSARIAL_MATRIZ_074.md). Foram identificados 14 pontos de ambiguidade ou risco na especificação, com propostas para separar limites de recursos de erros dimensionais, ordenar validações dependentes da versão, distinguir erros lexicais de racionais não canônicos, definir resultados determinísticos, tratar chaves duplicadas e separar validade matemática da conformidade dos relatórios. Também foram propostos doze fixtures adicionais.
+
+**Status:** revisão documental adversarial; não é auditoria independente nem teste de software. Os achados ainda não foram incorporados como errata aprovada. Parser, serializador, digest, verificador e testes permanecem pendentes. O contrato continua não aprovado e não congelado. Fórmulas 001–122 e Cadernos 001–074 preservados.
