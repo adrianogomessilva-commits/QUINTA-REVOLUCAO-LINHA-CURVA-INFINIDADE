@@ -498,3 +498,10 @@ Na expressão por partes do limite inferior da relaxação na raiz, para \(c>0\)
 Foi acrescentado o [Caderno 047 — Domínio correlacionado afim não diagonal: oráculo racional e certificação por subdivisão](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_047_DOMINIO_AFFINE_NAO_DIAGONAL.md). O domínio estudado satisfaz \(\theta=x/2+1/4\), com \(-1\le x\le1\), e a função \(q=x\theta-x/4\) reduz-se exatamente a \(x^2/2\), cujo mínimo é zero. A relaxação inicial fornece limite inferior \(-1/2\). Após subdividir em \([-1,0]\) e \([0,1]\), os limites inferiores locais são ambos zero; o ponto admissível \((0,1/4)\) também fornece valor zero. A cobertura das duas regiões e a igualdade entre limite global, ótimo e incumbente fecham o gap nesta instância.
 
 **Estado:** demonstração algébrica racional; AFF1–AFF10 propostos, não executados automaticamente; sem implementação, solver, benchmark, simulação, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–046 preservados.
+
+
+## Atualização — Caderno Técnico Experimental 047
+
+Foi acrescentado o [Caderno 047 — Domínio correlacionado afim: oráculo quadrático e relaxação de McCormick](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_047_DOMINIO_CORRELACIONADO_AFINIDADE.md). O estudo generaliza a correlação diagonal \(\theta=x\) para \(\theta=\alpha x+\beta\), reduz a função bilinear-afim a uma quadrática e deriva um oráculo analítico para o mínimo no intervalo. A instância racional \(\theta=x/2+1/4\), \(q=x\theta\), tem mínimo original \(-1/32\), limite da raiz \(-1/2\), limites dos dois filhos \(-1/8\) e \(1/8\), incumbente \(-1/32\) e gap de relaxação global \(3/32\). A subdivisão melhora o limite, mas não fecha o gap do procedimento de branch-and-bound.
+
+**Estado:** deduções algébricas e exemplo racional no documento; AFF1–AFF10 propostos, não executados automaticamente; sem implementação, solver, benchmark, simulação, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–046 preservados.
