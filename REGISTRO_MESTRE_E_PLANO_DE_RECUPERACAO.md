@@ -898,3 +898,14 @@ Foram propostos dezesseis fixtures adversariais para limites B=0/B=1, EOF, exces
 **Estado real:** revisão documental. Não houve implementação, execução de fixtures, testes automatizados, fuzzing, benchmark, comparação diferencial, validação computacional ou auditoria independente. O Caderno 094 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas permanecem preservadas.
 
 **Próxima etapa:** Caderno 096 — errata controlada para os achados A095-01 a A095-10.
+
+
+## Continuidade técnica — Caderno 096
+
+Foi acrescentado o [Caderno Técnico Experimental 096 — Errata controlada para os achados do Caderno 095](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_096_ERRATA_CONTROLADA_ACHADOS_095.md). A proposta responde aos dez achados A095: define B como quantidade máxima de octetos aceitos; adota regra conservadora quando EOF não pode ser comprovado sem framing confiável; esclarece BOM e UTF-8 incompleto; separa snapshot lógico, materialização e evidência de identidade; limita a promessa de detecção de mudanças; exige perfil genérico com limites explícitos; define decodificação Unicode estrita e duplicatas por objeto; mantém governança/âncora de confiança como bloqueadores; distingue níveis de reprodução; e cria escala de maturidade documental/técnica.
+
+Foram propostos dez fixtures adicionais F096-01 a F096-10. Os dezesseis fixtures do Caderno 095 também permanecem não executados.
+
+**Estado real:** errata documental proposta, não aprovada, não congelada e não implementada. Framing normativo, valores de recursos, máquina de estados completa, mecanismo de snapshot, confiança/governança, schema/canonicalização de relatório, testes e comparação independente permanecem pendentes. Não houve execução computacional, auditoria independente ou validação de interoperabilidade. Fórmulas 001–122, Cadernos 001–095 e condições matemáticas LP/Farkas preservados.
+
+**Próxima etapa:** Caderno 097 — revisão adversarial do Caderno 096.
