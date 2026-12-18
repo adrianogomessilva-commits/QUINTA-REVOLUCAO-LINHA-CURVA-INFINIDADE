@@ -709,3 +709,9 @@ Foi publicado o [Caderno 072 — Errata controlada proposta para consolidação 
 **Autocorreção preservada:** LP_PRIMAL_ONLY, sugerido no A069-01, não foi adotado como requisito atual; o Caderno 070 reclassificou o tema como escolha de minimalidade, e o Caderno 071 manteve LP_PRIMAL_DUAL para PRIMAL_FEASIBILITY, limitando a conclusão ao primal. A errata 072 preserva essa decisão e deixa LP_PRIMAL_ONLY como possibilidade futura versionada.
 
 **Estado real:** proposta documental não aprovada e não congelada. Não houve parser, serializador, digest, implementação, testes automatizados, fuzzing, benchmark ou revisão independente. Continuam abertos serialização/canonicalização, digest, limites de recursos, parser com detecção de chaves duplicadas, runtime, metadados do produtor e política operacional de autenticação. Fórmulas 001–122 permanecem intactas.
+
+## Continuidade — Caderno Técnico Experimental 073
+
+Foi acrescentado o [Caderno 073 — Revisão adversarial da errata LP/Farkas 072](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_073_REVISAO_ADVERSARIAL_ERRATA_LP_FARKAS.md). A revisão documental registrou 13 achados, reexaminou as convenções primal-dual e Farkas e identificou bloqueios para congelamento: limites operacionais concretos, gramática lexical completa, serialização/canonicalização, precedência determinística, taxonomia de estados, cobertura de fronteiras e semântica dos resultados.
+
+**Estado:** análise documental; sem parser, serializador, digest, verificador, testes automatizados, fuzzing, benchmark ou revisão independente. A errata 072 permanece proposta, não aprovada nem congelada. Fórmulas 001–122 preservadas.
