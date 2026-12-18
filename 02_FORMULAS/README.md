@@ -73,3 +73,9 @@ Apresenta uma proposição condicional de não identificabilidade por reparametr
 - [Caderno 023 — Testes de identificabilidade e critérios de refutação](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_023_TESTES_DE_IDENTIFICABILIDADE_E_CRITERIOS_DE_REFUTACAO.md)
 
 Distingue coincidência amostral, equivalência distributiva, equivalência restrita e equivalência estrutural; define critérios de refutação, matriz de decisão e nove cenários sintéticos. Exemplos algébricos verificáveis; testes computacionais ainda não executados.
+
+
+## Benchmark sintético e oráculo analítico — Caderno 024
+- [Caderno 024 — Benchmark sintético e oráculo analítico para identificabilidade](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_024_BENCHMARK_SINTETICO_E_ORACULO_ANALITICO.md)
+
+Especifica cenários S1–S9 e seus resultados esperados, separando reparametrização de hipóteses físicas concorrentes. S1 tem equivalência algébrica demonstrada; S2 depende de âncora externa fixa; simulações ainda não executadas.
