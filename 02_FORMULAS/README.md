@@ -61,3 +61,9 @@ Define descritor mínimo de escala e distingue ordem, distância e comparabilida
 - [Caderno 021 — Identidade da característica e manifestação multiescalar](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_021_IDENTIDADE_CARACTERISTICA_E_MANIFESTACAO_MULTIESCALAR.md)
 
 Distingue característica-alvo, manifestação observável e indicador; propõe hipóteses para continuidade, mudança, artefato de medição e indeterminação. Especificação conceitual, sem validação empírica.
+
+
+## Identificabilidade e equivalência observacional — Caderno 022
+- [Caderno 022 — Identificabilidade e equivalência observacional entre escalas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_022_IDENTIFICABILIDADE_E_EQUIVALENCIA_OBSERVACIONAL.md)
+
+Apresenta uma proposição condicional de não identificabilidade por reparametrização, define equivalência observacional e propõe testes com âncoras, indicadores múltiplos e intervenções. Demonstração matemática no esquema adotado; sem validação empírica.
