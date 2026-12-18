@@ -175,3 +175,8 @@ Não usar tolerância numérica arbitrária para alterar silenciosamente as desi
 **Próxima etapa:** quando o ambiente de execução estiver disponível, implementar testes determinísticos com fronteiras, conversões de unidade, inversão de sinal, arredondamento dirigido e verificação de ida e volta; depois comparar com referência de aritmética exata/racional nos casos viáveis.
 
 As Fórmulas 001–122 permanecem preservadas. Este caderno não cria fórmula numerada nova e não apresenta suas propriedades como validação empírica.
+
+
+## Nota de consistência com os Cadernos 034 e 035
+
+Durante a revisão desta propriedade de inversão de orientação, foi identificada e corrigida nos Cadernos 034 e 035 a condição de P− robusto: para que (U<-Delta_-) valha em toda a faixa, usa-se (Delta_{-,max}), e não (Delta_{-,min}). A presente formulação de invariância utiliza a condição corrigida. A condição de A continua usando os mínimos das margens, pois sua região admissível mais estreita é a mais exigente.
