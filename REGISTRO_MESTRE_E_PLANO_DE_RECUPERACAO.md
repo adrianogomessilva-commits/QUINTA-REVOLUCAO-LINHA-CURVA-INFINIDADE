@@ -568,3 +568,10 @@ Foi acrescentado o [Caderno 055 — Conjuntos convexos não poliedrais: oráculo
 Foi acrescentado o [Caderno 056 — Certificação numérica intervalar: propagação de erros em oráculos, limites e gap global](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_056_CERTIFICACAO_NUMERICA_INTERVALAR.md). O caderno estabelece um contrato para oráculos com intervalos certificados, propaga os extremos nas três consultas locais, exige limites certificados para o coeficiente de curvatura e constrói incumbentes somente com pares admissíveis verificados. Define o gap \(G_{\mathrm{cert}}=\overline U_S-\underline L_{\mathcal I}\) e determina que gap negativo ou ausência de certificado bloqueia o encerramento.
 
 **Estado:** formalização condicional e exemplo aritmético; INT1–INT12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–055 preservados, sem criação ou renumeração de fórmula principal.
+
+
+## Atualização — Caderno Técnico Experimental 057
+
+Foi acrescentado o [Caderno 057 — Certificados matemáticos verificáveis independentemente do solver](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_057_CERTIFICADOS_INDEPENDENTES_SOLVER.md). Para programação linear na forma padrão de minimização, o caderno formaliza o par primal-dual e demonstra que candidatos primal e dual viáveis fornecem limites opostos para o ótimo; quando os objetivos coincidem, há certificado de otimalidade verificável sem repetir a busca do solver. Inclui exemplo racional simples, regras para aritmética exata, requisitos de rastreabilidade e limites da extensão a conjuntos convexos não poliedrais. Também distingue certificado de viabilidade, certificado de inviabilidade e mera tolerância numérica.
+
+**Estado:** demonstrações algébricas e exemplo racional; VER1–VER12 propostos, não executados. Não foi implementado solver ou verificador independente, nem executados testes automatizados, benchmark ou simulação. Nenhuma fórmula principal criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–056 preservados.
