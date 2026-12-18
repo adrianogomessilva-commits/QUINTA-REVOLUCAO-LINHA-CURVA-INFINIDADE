@@ -17,10 +17,10 @@ O material histórico recuperável nem sempre corresponde à transcrição liter
 ## 2. Cobertura documental atualmente recuperável
 
 - **001–112:** há resumo de continuidade com títulos, princípios, blocos conceituais e descrições de estruturas. Não equivale necessariamente às fórmulas literais originais nem a glossários integrais.
-- **113–118:** estão organizadas em `02_FORMULAS/FORMULAS_113_118_REGISTRO_RECUPERADO.md), como registro de continuidade recuperado. Ainda exigem conferência com os textos originais e complementação símbolo por símbolo.
+- **113–118:** estão organizadas em `02_FORMULAS/FORMULAS_113_118_REGISTRO_RECUPERADO.md`, como registro de continuidade recuperado. Ainda exigem conferência com os textos originais e complementação símbolo por símbolo.
 - **119–120:** estão formalizadas em `02_FORMULAS/FORMULAS_119_120.md`, com glossário, condições de comparabilidade e limites. São propostas metodológicas ainda sem validação empírica independente.
-- **121:** proposta de identificação de múltiplos reaparecimentos de uma mesma relação, com sequência de episódios P–A–P e vetor de intervalos entre episódios. A regra de enumeração/agrupamento dos episódios permanece questão aberta. Ainda precisa de documento individual e glossário completo revisado.
-- **122:** proposta de estabilidade e variabilidade da intensidade entre reaparecimentos, com vetor de intensidades, média, variância, desvio-padrão e coeficiente de variação. Consta no programa interdisciplinar; ainda precisa de documento individual, revisão das condições estatísticas e comparação entre variância descritiva (divisor n) e estimativa amostral (divisor n−1).
+- **121:** proposta de identificação de múltiplos reaparecimentos de uma mesma relação, com sequência de episódios P–A–P e vetor de intervalos entre episódios. A regra de enumeração/agrupamento dos episódios permanece questão aberta. O Caderno Técnico 006 compara enumeração permissiva, episódios contínuos e seleção estrita não sobreposta; essa regra operacional ainda não foi aprovada como definitiva.
+- **122:** proposta de estabilidade e variabilidade da intensidade entre reaparecimentos, com vetor de intensidades, média, variância, desvio-padrão e coeficiente de variação. O Caderno Técnico 006 distingue variância descritiva (divisor n) e estimativa amostral (divisor n−1), alerta que n=1 não permite concluir estabilidade e restringe o uso do CV a escalas com interpretação de razão. A fórmula ainda precisa de documento individual e validação por domínio.
 
 ## 3. Fórmulas e questões técnicas prioritárias
 
@@ -60,6 +60,7 @@ Links:
 - [Caderno 003](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_003_DADOS_MACROECONOMICOS_ESCALAS_TEMPORAIS.md)
 - [Caderno 004](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_004_DIAGNOSTICOS_DE_ESTACIONARIEDADE.md)
 - [Caderno 005](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_005_TENDENCIA_CICLO_E_METODOS.md)
+- [Caderno 006](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_006_EPISODIOS_CANONICOS_E_ESTABILIDADE.md)
 
 ## 5. Princípios de rigor
 
