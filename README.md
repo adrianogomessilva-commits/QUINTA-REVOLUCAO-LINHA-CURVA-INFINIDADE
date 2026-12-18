@@ -441,3 +441,7 @@ Foi acrescentado o [Caderno Técnico Experimental 065](04_REVISOES_E_VALIDACOES/
 
 ## Rastreabilidade aplicada — Caderno 066
 - [Caderno 066 — Matriz piloto para contratos LP primal-dual e Farkas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_066_APLICACAO_RASTREABILIDADE_CONTRATOS_LP_FARKAS.md): primeira aplicação prática da matriz de afirmações/evidências do Caderno 065 aos contratos matemáticos dos Cadernos 057–063. As contas dos fixtures foram conferidas manualmente; implementação e testes automatizados ainda não foram executados.
+
+
+## Arquitetura de dependências — Caderno 067
+- [Caderno 067 — Grafo de dependências e portões de conformidade do verificador](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_067_GRAFO_DEPENDENCIAS_E_PORTOES_VERIFICADOR.md): organiza os pré-requisitos técnicos em nós N0–N12 e portões G0–G8, com regras para bloquear conclusões quando uma camada anterior falha. É uma especificação arquitetural; não representa implementação nem validação computacional.
