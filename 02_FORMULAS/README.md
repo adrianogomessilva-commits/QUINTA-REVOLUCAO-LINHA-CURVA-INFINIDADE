@@ -200,3 +200,12 @@ Estende a avaliação universal a domínios contínuos. Sob domínio compacto e 
 Especializa o oráculo contínuo a conjuntos poliedrais compactos e funções afins. Reduz P+, P− e A a quatro mínimos de funções afins e apresenta um certificado dual de limite inferior verificável. Explicita as hipóteses de não vacuidade, limitação, domínio válido e precisão exata/controlada.
 
 **Estado:** formalização matemática e exemplo racional resolvido analiticamente; LP1–LP12 propostos, não executados; nenhum solver, benchmark ou validação empírica executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno 041 — Enumeração exata de vértices e oráculo poliedral
+
+- [Caderno 041 — Enumeração exata de vértices e oráculo poliedral](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_041_ENUMERACAO_EXATA_VERTICES.md)
+
+Apresenta um procedimento exaustivo para recuperar vértices de poliedros racionais compactos, inclusive com igualdades redundantes e degenerescência, e demonstra que o mínimo de uma função afim é atingido em algum vértice. Propõe usar a enumeração como oráculo exato de referência para conferir programação linear e certificados duais em instâncias pequenas.
+
+**Estado:** formalização matemática e exemplo racional analítico; algoritmo especificado, não implementado nem executado; VTX1–VTX12 propostos, não executados; sem benchmark ou validação empírica. Fórmulas 001–122 preservadas.
