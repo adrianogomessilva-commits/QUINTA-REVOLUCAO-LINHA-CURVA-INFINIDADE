@@ -297,3 +297,12 @@ Investiga a troca de sinal do coeficiente \(\gamma\): \(\gamma>0\) seleciona a e
 Formaliza o limite local \(L(a,b)=-f(m)-(b-a)^2/8\) para a instância racional do Caderno 049. Compara partições uniformes e assimétrica, com gap zero quando o minimizador é alinhado a uma fronteira.
 
 **Estado:** deduções e cálculos analíticos; SUB1–SUB10 propostos, não executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno 051 — Oráculo local e subdivisão sem ótimo prévio
+
+- [Caderno 051 — Oráculo local exato e subdivisão guiada pelo limite, sem conhecer previamente o ótimo](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_051_ORACULO_LOCAL_SUBDIVISAO_SEM_OTIMO_PREVIO.md)
+
+Formaliza \(L(a,b)=\min\{q(a),q(b),q(m)-Ah^2/4\}\), sob \(\alpha<0,\gamma<0\), relação afim, domínio compacto e limites exatos. Define a regra de subdivisão da região com menor limite local e o certificado \(U_S-L_{\mathcal I}\le\varepsilon\).
+
+**Estado:** deduções e cálculos racionais; ADP1–ADP10 propostos, não executados. Fórmulas 001–122 preservadas.
