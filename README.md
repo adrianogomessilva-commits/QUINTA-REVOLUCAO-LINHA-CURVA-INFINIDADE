@@ -432,3 +432,8 @@ Define protocolo de comparação diferencial entre verificadores, independência
 Foi acrescentado o [Caderno Técnico Experimental 064](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_064_GERACAO_CASOS_COBERTURA_CONTRAEXEMPLOS.md). O documento define um protocolo para procurar falhas e contraexemplos nas próprias propostas, organizar casos estruturais, fronteiriços, degenerados e adversariais, medir cobertura de forma explícita, selecionar oráculos, aplicar testes metamórficos justificados, minimizar falhas e criar regressões.
 
 **Estado:** protocolo documental; geradores, testes automatizados, métricas de cobertura e minimizador ainda não implementados ou executados. Nenhuma fórmula principal nova; Fórmulas 001–122 e Cadernos 001–063 preservados.
+## Caderno 065 — Rastreabilidade entre afirmações e evidências
+
+Foi acrescentado o [Caderno Técnico Experimental 065](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_065_RASTREABILIDADE_AFIRMACOES_EVIDENCIAS.md). O documento organiza a relação entre afirmações, premissas, demonstrações, dados, código, testes e evidências contrárias. Também define estados de maturidade, dependências e análise de impacto de revisões.
+
+**Estado:** protocolo documental; matriz integral, grafo de dependências e auditoria retroativa geral ainda não realizados. Nenhuma fórmula principal nova; Fórmulas 001–122 e Cadernos 001–064 preservados.
