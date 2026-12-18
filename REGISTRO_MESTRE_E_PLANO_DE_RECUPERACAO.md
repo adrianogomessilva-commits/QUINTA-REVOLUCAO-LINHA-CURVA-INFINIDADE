@@ -10,7 +10,7 @@
 
 ## 1. Integridade do histórico
 
-A sequência é cumulativa. Preservar os registros **001–118** e os desenvolvimentos posteriores, sem apagar, substituir ou renumerar silenciosamente. Qualquer ajuste deve aparecer como nova versão, adendo ou revisão identificada.
+A sequência é cumulativa. Preservar os registros **001–122** e os desenvolvimentos posteriores, sem apagar, substituir ou renumerar silenciosamente. Qualquer ajuste deve aparecer como nova versão, adendo ou revisão identificada.
 
 O material histórico recuperável nem sempre corresponde à transcrição literal de todos os turnos originais. Uma reconstrução baseada em resumo deve continuar marcada como reconstrução e nunca receber o rótulo de transcrição integral sem conferência.
 
@@ -90,7 +90,7 @@ Links:
 4. Em toda análise transformada, incluir controles nulos/negativos submetidos à mesma transformação, para medir padrões que o procedimento pode criar por si só.
 5. Continuar a comparar regras de agrupamento de episódios e avaliar se o maior número de episódios é realmente o objetivo adequado em cada domínio.
 6. Formalizar a Fórmula 122 em documento individual, incluindo comparabilidade, dispersão descritiva, autocorrelação e inferência.
-7. Recuperar os registros literais antigos e revisar a sequência 001–118 sem reconstruir conteúdo ausente por adivinhação.
+7. Recuperar os registros literais antigos e revisar a sequência 001–122 sem reconstruir conteúdo ausente por adivinhação.
 8. Ampliar o programa empírico a outros domínios somente depois de definir pergunta, escalas, dados, métodos de referência e critérios de sucesso.
 
 ## 7. Estado atual
@@ -300,3 +300,14 @@ Inclui exemplo discreto calculado (TV = 0,5; erro ótimo = 0,25 sob as hipótese
 **Limites:** formalização matemática baseada em resultados estabelecidos e exemplo aritmético; testes P1–P8 não executados; nenhuma simulação, validação empírica ou revisão bibliográfica sistemática realizada. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
 
 **Próxima prioridade:** implementar oráculos discretos para TV, erro ótimo, monotonicidade sob amostras independentes e desigualdade de processamento; depois testar estimação em amostras finitas e cenários dependentes, registrando os limites de cada procedimento.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 030
+
+Foi acrescentado o [Caderno 030 — Diferença estrutural, ruído de medição e equivalência prática](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_030_DIFERENCA_ESTRUTURAL_RUIDO_EQUIVALENCIA.md).
+
+O caderno investiga como distinguir diferenças atribuíveis ao fenômeno daquelas que podem decorrer de escala, instrumento, ambiente, calibração, ruído ou amostragem. Formaliza uma representação do mecanismo de observação, introduz um critério conservador de separação sobre conjuntos de perturbações plausíveis e reforça que equivalência prática exige uma margem definida e justificada antes da análise.
+
+A integração com P/A/U/NA foi explicitada: não significância isolada não autoriza A; equivalência requer procedimento adequado e precisão suficiente; resultados inconclusivos permanecem U. Foram propostos dez testes (E1–E10), incluindo calibração, repetição, âncora externa, equivalência, potência, mudança de domínio e replicação independente.
+
+**Limites:** formalização metodológica baseada em conceitos científicos estabelecidos; E1–E10 não executados; sem simulação, validação empírica ou revisão bibliográfica sistemática. O caderno não reivindica ineditismo dos métodos convencionais e não valida empiricamente a Linha/Curva da Infinitidade. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
