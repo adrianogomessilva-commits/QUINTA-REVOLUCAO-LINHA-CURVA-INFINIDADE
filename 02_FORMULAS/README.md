@@ -111,3 +111,12 @@ Diferencia preservação relativa a uma tarefa, transformação reversível, per
 - [Caderno 029 — Distinguibilidade probabilística e amostras finitas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_029_DISTINGUIBILIDADE_PROBABILISTICA_E_AMOSTRAS_FINITAS.md) | Formalização baseada em variação total, erro ótimo binário sob priors/custos iguais, amostras independentes e desigualdade de processamento. Testes P1–P8 e validação empírica pendentes.
 
 **Integridade:** nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Diferença estrutural, ruído de medição e equivalência prática — Caderno 030
+
+- [Caderno 030 — Diferença estrutural, ruído de medição e equivalência prática](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_030_DIFERENCA_ESTRUTURAL_RUIDO_EQUIVALENCIA.md)
+
+O caderno distingue diferença observada de diferença estrutural; explicita o papel de escala, instrumento, ambiente e perturbações; apresenta um critério conservador de separação sobre conjuntos plausíveis; e reforça que equivalência prática exige margem previamente justificada. Integra esses elementos à classificação P/A/U/NA e propõe dez testes discriminantes.
+
+**Estado:** formalização metodológica; E1–E10 não executados; sem simulação, validação empírica ou revisão bibliográfica sistemática. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
