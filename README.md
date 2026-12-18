@@ -120,3 +120,9 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 025 — Preservação do conhecimento entre escalas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_025_PRESERVACAO_CONHECIMENTO_ENTRE_ESCALAS.md): estrutura de avaliação da informação preservada por escala em relação a tarefas explícitas, com testes mínimos e limitações.
 
 **Estado:** proposta operacional em desenvolvimento; sem validação empírica.
+
+
+## Caderno 026 — Oráculos analíticos para preservação do conhecimento
+- [Caderno 026 — Oráculos analíticos para preservação do conhecimento](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_026_ORACULOS_ANALITICOS_PRESERVACAO.md): cinco casos analíticos com riscos ideais conhecidos para testar a preservação de conhecimento por tarefa.
+
+**Estado:** resultados matemáticos deduzidos; sem simulação computacional ou validação empírica.
