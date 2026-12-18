@@ -460,3 +460,14 @@ O novo caderno introduz variáveis auxiliares para os produtos bilineares e as q
 O documento também distingue limites inferiores, pontos admissíveis avaliados na função original, certificados, testemunhas de refutação e encerramento sem certificado. Foram propostos MCB1–MCB12.
 
 **Estado:** formalização e exemplo analítico; MCB1–MCB12 não executados; sem implementação, solver, benchmark, simulação, aritmética intervalar executada, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–042 preservados.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 044
+
+Foi acrescentado o [Caderno 044 — Branch-and-bound: limites globais, certificado de encerramento e trilha de auditoria](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_044_BRANCH_AND_BOUND_CERTIFICACAO_GLOBAL.md), em continuidade aos Cadernos 043 e anteriores.
+
+O caderno consolida limites inferiores locais das relaxações e valores incumbentes obtidos por avaliação da função original em pontos admissíveis. Quando a cobertura do domínio e a validade de todos os limites são preservadas, estabelece o enquadramento L_global ≤ q* ≤ U_inc e define a diferença G = U_inc − L_global. Formaliza poda segura, critérios de positividade e refutação, distinção entre tolerância de otimização e margem substantiva, e cinco estados de encerramento: certificado de desigualdade, certificado de aproximação ótima, testemunha de refutação, inconclusivo e inviabilidade global certificada.
+
+Também especifica uma trilha mínima de auditoria e uma pontuação heurística de subdivisão, explicitamente não tratada como certificado. Foram propostos BB1–BB12.
+
+**Estado:** formalização matemática; BB1–BB12 não executados; sem implementação, solver, benchmark, simulação, aritmética intervalar executada, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–043 preservados.
