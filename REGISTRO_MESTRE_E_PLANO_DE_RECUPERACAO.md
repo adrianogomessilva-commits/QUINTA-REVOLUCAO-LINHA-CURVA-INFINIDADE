@@ -333,3 +333,14 @@ O caderno transforma a regra de três zonas em doze casos analíticos de referê
 Também foram especificadas propriedades de consistência, pseudocódigo de referência, validações de entrada, uma possível extensão futura para margens assimétricas e sete testes REF1–REF7.
 
 **Limites:** os casos são exemplos matemáticos artificiais; implementação e testes REF1–REF7 não foram executados; não houve simulação, revisão bibliográfica sistemática ou validação empírica. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 033
+
+Foi acrescentado o [Caderno 033 — Demonstração da partição lógica da regra de três zonas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_033_DEMONSTRACAO_PARTICAO_REGRA_TRES_ZONAS.md).
+
+O caderno demonstra, sob as condições de entrada L≤U e Δ>0, que P+, P−, A e U são classificações mutuamente exclusivas e exaustivas: todo intervalo válido recebe exatamente uma delas. Também demonstra a simetria por inversão do sinal: P+ e P− trocam de direção, enquanto A e U permanecem.
+
+A demonstração trata explicitamente das fronteiras, dos intervalos degenerados e da separação entre domínio matemático válido e erros de entrada. Foram propostos sete testes lógicos LOG1–LOG7.
+
+**Limites:** trata-se de demonstração algébrica da consistência interna da regra; testes de software LOG1–LOG7 não foram executados; não houve simulação, avaliação de cobertura estatística ou validação empírica. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
