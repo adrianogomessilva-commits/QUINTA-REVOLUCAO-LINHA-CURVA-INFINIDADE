@@ -84,3 +84,9 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 019 — Regra operacional dos estados P/A/U/NA e trilha de decisão multiescalar](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_019_REGRA_OPERACIONAL_ESTADOS_E_DECISAO.md): ficha de análise, fluxo de classificação P/A/U/NA, ordenação de escalas, comparabilidade e testes de consistência propostos.
 
 **Estado:** especificação metodológica; não contém nova simulação nem validação empírica.
+
+
+## Taxonomia e comparabilidade das escalas — Caderno 020
+- [Caderno 020 — Taxonomia, ordenação e comparabilidade das escalas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_020_TAXONOMIA_E_ORDENACAO_DAS_ESCALAS.md): descreve dimensões, resolução, extensão, agregação, ordem parcial e critérios de comparabilidade entre escalas.
+
+**Estado:** especificação metodológica; exemplos ilustrativos, sem novos cálculos ou validação empírica.
