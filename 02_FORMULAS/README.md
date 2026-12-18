@@ -531,7 +531,7 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 **Estado:** revisão documental; achados ainda não corrigidos. O Caderno 078 não deve ser tratado como contrato fechado. Não houve implementação nem execução de fixtures. Fórmulas 001–122 e Cadernos 001–078 preservados.
 
 
-## Caderno 080 — Errata controlada para correção dos achados 079
+## Caderno Técnico Experimental 080 — Errata controlada para correção dos achados 079
 
 - [Caderno 080 — Errata controlada para correção dos achados 079](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_080_ERRATA_CONTROLADA_CORRECAO_ACHADOS_079.md): corrige documentalmente os oito achados do Caderno 079; inclui matriz completa com statement_version, ordem P0–P12, tabela única de precedência, classificação de integrity, notação primal/dual/Farkas corrigida e fixture D080-01.
 
