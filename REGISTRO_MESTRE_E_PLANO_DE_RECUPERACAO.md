@@ -721,3 +721,10 @@ Foi acrescentado o [Caderno 073 — Revisão adversarial da errata LP/Farkas 072
 Foi acrescentado o [Caderno 074 — Matriz de decisão dos estados, erros e precedência do verificador LP/Farkas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_074_MATRIZ_DECISAO_ESTADOS_ERROS_PRECEDENCIA.md). O documento propõe fases determinísticas P0–P11, critérios para os estados de saída, distinção entre incompatibilidade do pacote e limitação da implementação, textos autorizados para cada conclusão, política estrita de campos e 20 fixtures adicionais.
 
 **Estado:** proposta documental; não aprovada nem congelada. Limites numéricos por perfil, gramática byte a byte, canonicalização, parser, digest, verificador, testes e revisão independente permanecem pendentes. Os fixtures são esperados propostos, não executados. Fórmulas 001–122 preservadas.
+
+
+## Continuidade — Caderno Técnico Experimental 075
+
+Foi acrescentado o [Caderno 075 — Revisão adversarial da matriz de decisão 074](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_075_REVISAO_ADVERSARIAL_MATRIZ_074.md). A revisão documental identificou 14 achados sobre precedência de validação, separação entre limites de recursos e incompatibilidades dimensionais, dependência da versão do schema, gramática lexical de racionais, determinismo dos resultados, representação de integrity, detecção de chaves duplicadas, separação entre validade matemática e conformidade do relatório, dependência estrutural de dual_y e rastreabilidade de fixtures. Foram propostos doze novos fixtures e critérios de fechamento.
+
+**Estado real:** revisão adversarial documental, não auditoria independente nem execução de software. Os achados ainda não foram incorporados como errata aprovada. Não houve parser, serializador, canonicalização byte a byte, digest, verificador, execução de fixtures, testes automatizados, fuzzing, benchmark ou validação computacional. O contrato LP/Farkas permanece não aprovado e não congelado. Fórmulas 001–122 preservadas; Cadernos 001–074 mantidos sem substituição.
