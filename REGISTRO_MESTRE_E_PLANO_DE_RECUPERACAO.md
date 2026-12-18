@@ -615,3 +615,10 @@ Foi acrescentado o [Caderno 060 — Aritmética racional exata e obrigações do
 Foi acrescentado o [Caderno 061 — Especificação integrada dos certificados racionais](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_061_ESPECIFICACAO_INTEGRADA_CERTIFICADOS_RACIONAIS.md). O documento consolida os contratos dos Cadernos 058–060 em uma arquitetura única: gramática racional externa, representação interna, pacote de certificado, canonicalização e digest ainda a fixar, verificação primal-dual e Farkas, ordem de validação, precedência dos estados, limites de recursos e matriz de rastreabilidade. Também estabelece etapas e critérios objetivos de aceitação/refutação para uma futura implementação independente.
 
 **Estado:** integração documental concluída. Não houve implementação de parser, serializador canônico, digest, núcleo racional ou verificador; RAT1–RAT12, FMT1–FMT12 e PROT1–PROT16 continuam não executados. Sem benchmark, comparação independente ou validação computacional. Fórmulas 001–122 e Cadernos 001–060 preservados; nenhuma fórmula principal criada, alterada ou renumerada.
+
+
+## Atualização — Caderno Técnico Experimental 062
+
+Foi acrescentado o [Caderno 062 — Arquitetura lógica do verificador independente](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_062_ARQUITETURA_LOGICA_VERIFICADOR_INDEPENDENTE.md). O documento define a separação entre produtor e verificador, módulos de recepção, parsing, versão, canonicalidade, integridade, dimensões, núcleo racional, verificação matemática, classificação e auditoria. Registra fronteiras de confiança, classes de falha, requisitos de segurança, estratégia de testes e decisões ainda abertas.
+
+**Estado:** arquitetura documental; não houve implementação, execução de testes, fuzzing, benchmark, build reproduzível ou revisão independente. Fórmulas 001–122 e Cadernos 001–061 preservados; nenhuma fórmula principal criada, alterada ou renumerada.
