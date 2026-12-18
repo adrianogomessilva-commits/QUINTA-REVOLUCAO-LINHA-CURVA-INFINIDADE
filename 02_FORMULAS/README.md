@@ -581,3 +581,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 090 — Errata controlada para correção dos achados 089](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_090_ERRATA_CONTROLADA_CORRECAO_ACHADOS_089.md): separa E0a (prontidão local) de E0b (compatibilidade após identificação do bootstrap); distingue integridade administrativa de criptográfica; separa status de execução, veredito do pacote e resultado matemático; define modos NEW_EXECUTION e HISTORICAL_REPLAY; separa limites normativos determinísticos de proteções locais; e propõe ordem de validação intraevento.
 
 **Estado:** errata documental proposta, não aprovada, não congelada e não implementada. Registro de perfis, mecanismo de identidade, valores de limites, tabela completa do parser, fixtures e testes continuam pendentes. Fórmulas 001–122 e Cadernos 001–089 preservados.
+
+
+## Caderno Técnico Experimental 091 — Revisão adversarial do Caderno 090
+
+- [Caderno 091 — Revisão adversarial do Caderno 090](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_091_REVISAO_ADVERSARIAL_CADERNO_090.md): registra oito achados sobre a ordem E0a/P0–P3/E0b, separação dos estados de execução, limites da política permissiva de pesquisa, níveis de reprodução histórica, limites normativos, parsing/Unicode/chaves duplicadas, harmonização do catálogo de estados e vinculação dos resultados matemáticos aos claims.
+
+**Estado:** revisão documental adversarial; oito achados (seis P0 e dois P1). Condições matemáticas LP/Farkas comparadas com o Caderno 072 e preservadas. Sem parser, fixtures executados, testes automatizados, fuzzing, benchmark ou validação computacional. O Caderno 090 requer errata controlada. Fórmulas 001–122 e Cadernos 001–090 preservados. Próxima etapa: Caderno 092 — errata controlada.
