@@ -1,5 +1,5 @@
 # GENIALIDADE — QUINTA REVOLUÇÃO
-## Linha/Curva da Infinidade
+## Linha/Curva da Infinitude
 
 **Criador, autor e proponente:** Adriano Gomes da Silva  
 **Apoio à pesquisa, organização e formalização:** ChatGPT (GPT-6)  
@@ -7,7 +7,7 @@
 **Status:** em desenvolvimento; conceitos e fórmulas não são apresentados como leis científicas validadas.
 
 ## Propósito
-Este repositório público documenta a investigação denominada **Linha/Curva da Infinidade**, desenvolvida no contexto da GENIALIDADE e da Quinta Revolução. É um espaço de estudo, teste, aprendizagem, exploração e formalização — não um produto comercial nem uma promessa de ferramenta lucrativa.
+Este repositório público documenta a investigação denominada **Linha/Curva da Infinitude**, desenvolvida no contexto da GENIALIDADE e da Quinta Revolução. É um espaço de estudo, teste, aprendizagem, exploração e formalização — não um produto comercial nem uma promessa de ferramenta lucrativa.
 
 A proposta investiga uma estrutura conceitual que relaciona referências, pontos, condições, distâncias, estados, transformações e relações entre escalas. A construção do autor deve ser registrada com fidelidade, sem forçá-la prematuramente a categorias convencionais.
 
@@ -23,15 +23,15 @@ A proposta investiga uma estrutura conceitual que relaciona referências, pontos
 - Preservar dúvidas, limites, divergências e questões ainda abertas.
 
 ## Estrutura de trabalho
-- **Fundamentos conceituais:** origem e definições da Linha/Curva da Infinidade.
+- **Fundamentos conceituais:** origem e definições da Linha/Curva da Infinitude.
 - **Fórmulas:** registros numerados, explicação integral dos símbolos, interpretação e limitações.
 - **Glossário:** símbolos, operadores e termos usados.
 - **Exemplos e aplicações:** exemplos exploratórios claramente identificados.
 - **Revisões e validações:** correções versionadas, testes e comparação com conhecimento convencional.
 - **Próximas investigações:** questões abertas e etapas futuras.
 
-## Estado inicial do arquivo
-A sequência de investigação chegou ao registro **118** nas conversas de desenvolvimento. Este repositório começa como arquivo organizado e será preenchido progressivamente. O resumo de continuidade disponível contém descrições detalhadas de fórmulas e princípios, mas não garante a transcrição literal de todos os registros e glossários originais. Portanto, nenhum conteúdo resumido será rotulado como transcrição integral sem conferência.
+## Estado do histórico
+A sequência original 001–118 está em processo de recuperação e consolidação documental. Os desenvolvimentos posteriores incluem as Fórmulas 119–122, que vêm sendo formalizadas e comparadas com métodos científicos existentes. O material recuperável das fórmulas antigas nem sempre equivale à transcrição literal dos turnos originais; reconstruções a partir de resumos devem permanecer identificadas como tais.
 
 ## Autoria e responsabilidade
 As ideias, propostas e direção da pesquisa são atribuídas a **Adriano Gomes da Silva**. GPT-6 é apoio para pesquisa, organização, análise e formalização; não é apresentado como criador da ideia.
@@ -39,12 +39,12 @@ As ideias, propostas e direção da pesquisa são atribuídas a **Adriano Gomes 
 ## Aviso
 Material exploratório e educacional. A publicação aberta permite leitura e reutilização pública conforme as condições aplicáveis do GitHub; não inclua senhas, tokens, dados pessoais ou conteúdo privado.
 
-## Avanço mais recente — Fórmulas 119–120
+## Desenvolvimento das Fórmulas 119–120
 - [Fórmulas 119–120](02_FORMULAS/FORMULAS_119_120.md): perfil multiescalar da relação entre duas características e comparação de sua intensidade, orientação e configuração quando reaparece.
 - [Comparação científica e plano de validação](04_REVISOES_E_VALIDACOES/COMPARACAO_CIENTIFICA_E_PLANO_DE_VALIDACAO_119_120.md): comparação preliminar com métodos existentes, benefícios, riscos e proposta de testes em diferentes domínios.
 
 **Estado:** as fórmulas foram formalizadas como propostas metodológicas; ainda não foram validadas empiricamente. A análise de literatura é preliminar, não uma revisão sistemática nem uma afirmação de ineditismo.
 
-
 ## Programa interdisciplinar e cálculos
-- [Programa interdisciplinar de comparação, cálculos e validação](04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md): matriz de campos científicos, métodos relacionados, cálculos sintéticos, Fórmula 122 e protocolo de validação. Os exemplos são sintéticos; não são resultados empíricos.
+- [Programa interdisciplinar de comparação, cálculos e validação](04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md): matriz de campos científicos, métodos relacionados, cálculos sintéticos, Fórmula 122 e protocolo de validação. Os exemplos iniciais são sintéticos; não são resultados empíricos.
+- [Caderno Técnico Experimental 001 — Associação multiescalar e mudança de direção](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md): primeiro teste controlado com suavização gaussiana, inversão de sinal, P–A–P orientado, análise de ruído e controle nulo. O caderno registra resultados sintéticos e limitações, não uma comprovação empírica.
