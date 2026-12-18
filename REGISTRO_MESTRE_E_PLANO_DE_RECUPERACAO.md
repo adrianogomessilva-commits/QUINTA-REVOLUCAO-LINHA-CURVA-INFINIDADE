@@ -744,3 +744,10 @@ Foi acrescentado o [Caderno 076 — Errata controlada proposta para consolidaç�
 Foi acrescentado o [Caderno Técnico Experimental 077](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_077_REVISAO_ADVERSARIAL_CONSOLIDACAO_076.md), revisão documental adversarial do Caderno 076. Foram registrados oito achados: bootstrap/seleção de schema; catálogo fechado de compatibilidade claim/certificate; separação formal entre reconhecimento lexical e canonicalidade; parsing dimensional limitado sem alocação prematura; schema integral de integrity; oráculo incompleto do D076-13; contrato insuficiente da camada REPORT_*; e dívida de compatibilidade de dual_y em PRIMAL_FEASIBILITY.
 
 A revisão não encontrou motivo para alterar as condições matemáticas declaradas para primal, dual ou Farkas. Os achados são bloqueios documentais, não bugs observados em software. Não houve implementação, execução de fixtures, testes automatizados, fuzzing, benchmark ou revisão independente. O contrato LP/Farkas permanece não aprovado e não congelado. Fórmulas 001–122 e Cadernos 001–076 permanecem preservados; nenhuma fórmula principal foi criada ou renumerada.
+
+
+## Atualização de continuidade — Caderno 078
+
+Foi acrescentado o **Caderno Técnico Experimental 078 — Errata controlada para resolução dos achados 077**. A proposta define bootstrap e seleção exata de schema; matriz fechada dos quatro pares claim/certificate; distinção entre reconhecimento lexical e canonicalidade de racionais; parsing limitado com precedência de recursos; schema exato de integrity; retirada de REPORT_* do núcleo matemático 0.1.x; e preservação de dual_y como requisito estrutural herdado, não como necessidade matemática de PRIMAL_FEASIBILITY.
+
+**Estado:** proposta documental não aprovada, não congelada e não implementada. Limites operacionais, serialização byte a byte, digest, payloads integrais de fixtures, parser, verificador, testes e revisão independente permanecem pendentes. Fórmulas 001–122 e Cadernos 001–077 preservados; nenhuma fórmula principal foi criada, alterada ou renumerada.
