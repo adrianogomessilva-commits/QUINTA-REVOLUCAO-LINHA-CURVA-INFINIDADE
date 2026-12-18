@@ -806,3 +806,10 @@ A conta escalar A=[1], b=[1], c=[0], z=[1], y=[1] foi conferida manualmente: pri
 - **Caderno 084:** [Errata controlada para correção dos achados 083](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_084_ERRATA_CONTROLADA_CORRECAO_ACHADOS_083.md). Responde A083-01 a A083-06. Decide que P1 valida sintaticamente o JSON completo e que P3 interrompe somente a validação semântica específica de schema não suportado; fixa classificação determinística do bootstrap; propõe gramática lexical ASCII; define unidades e pontos de medição dos recursos; reserva REJECTED_DIMENSION_MISMATCH a divergências comprovadas em P9 e REJECTED_MALFORMED a invariantes estruturais inválidos em P10; proíbe globalmente chaves duplicadas.
 - **Estado:** errata documental proposta, ainda não aprovada/congelada. Os valores máximos do perfil de recursos, a tabela normativa de tokens e o método de medição de memória continuam pendentes. Sem implementação ou testes computacionais.
 - **Próxima etapa:** Caderno 085 — revisão adversarial do Caderno 084.
+
+## 6. Continuidade — Caderno Técnico 085
+
+- **Caderno 085:** [Revisão adversarial do Caderno 084](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_085_REVISAO_ADVERSARIAL_CADERNO_084.md). Registra sete achados: hífen terminal em schema_id; gramática de target incompleta; surrogate Unicode isolado; arquitetura de parser streaming versus árvore em memória; ausência de identificador/versionamento do perfil de recursos; diagnóstico de limite versus erro em parsing incremental; equivalência exata de chaves após decodificação.
+- **Prioridade:** P0 para A085-03 a A085-06; P1 para A085-01, A085-02 e A085-07.
+- **Estado:** revisão documental, sem testes computacionais; contrato não pronto para congelamento ou implementação interoperável.
+- **Próxima etapa:** Caderno 086 — errata controlada para A085-01 a A085-07.
