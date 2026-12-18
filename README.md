@@ -90,3 +90,9 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 020 — Taxonomia, ordenação e comparabilidade das escalas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_020_TAXONOMIA_E_ORDENACAO_DAS_ESCALAS.md): descreve dimensões, resolução, extensão, agregação, ordem parcial e critérios de comparabilidade entre escalas.
 
 **Estado:** especificação metodológica; exemplos ilustrativos, sem novos cálculos ou validação empírica.
+
+
+## Identidade e manifestação multiescalar — Caderno 021
+- [Caderno 021 — Identidade da característica e manifestação multiescalar](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_021_IDENTIDADE_CARACTERISTICA_E_MANIFESTACAO_MULTIESCALAR.md): distingue identidade, manifestação e indicador, com hipóteses e protocolo para investigar continuidade, mudança e artefatos de medição.
+
+**Estado:** estrutura conceitual e protocolo proposto; sem validação empírica.
