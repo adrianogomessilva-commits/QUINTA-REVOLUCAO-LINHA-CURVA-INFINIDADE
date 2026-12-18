@@ -161,3 +161,10 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 034 — Decisão robusta quando a margem de equivalência é incerta](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_034_DECISAO_ROBUSTA_MARGEM_INCERTA.md): amplia a regra de três zonas para uma faixa justificada de margens simétricas; exige que P+, P− ou A permaneça válida em toda a faixa e classifica como U quando a conclusão depende da margem escolhida.
 
 **Estado:** formalização metodológica e demonstrações algébricas condicionais; testes UNC1–UNC8 não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 035 — Margens assimétricas e decisão robusta
+
+- [Caderno 035 — Margens assimétricas e decisão robusta](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_035_MARGENS_ASSIMETRICAS.md): amplia a decisão robusta para limites positivos e negativos distintos, cada qual com sua faixa admissível; formaliza P+, P−, A e U robustos e a relação com os Cadernos 031 e 034.
+
+**Estado:** formalização metodológica e demonstrações algébricas condicionais; testes ASY1–ASY10 não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
