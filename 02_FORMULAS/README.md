@@ -144,3 +144,12 @@ Especifica uma regra de três zonas para contrastes previamente definidos: difer
 Estende a regra dos Cadernos 031–033 para uma faixa previamente justificada de margens simétricas admissíveis. P+, P− ou A só são mantidos quando a mesma conclusão vale para toda a faixa; caso contrário, a decisão robusta é U. Demonstra condicionalmente as condições de robustez, exclusividade, exaustividade e redução ao caso de margem fixa.
 
 **Estado:** formalização metodológica e demonstrações algébricas condicionais; UNC1–UNC8 propostos, não executados; sem simulação ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Caderno 035 — Margens assimétricas e decisão robusta
+
+- [Caderno 035 — Margens assimétricas e decisão robusta](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_035_MARGENS_ASSIMETRICAS.md)
+
+Amplia a decisão robusta para margens positiva e negativa distintas, cada uma com sua própria faixa admissível. Formaliza as condições para P+, P−, A e U robustos, demonstra condicionalmente exclusividade e exaustividade e relaciona a extensão aos Cadernos 031 e 034.
+
+**Estado:** formalização metodológica e demonstrações algébricas condicionais; ASY1–ASY10 propostos, não executados; sem simulação ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
