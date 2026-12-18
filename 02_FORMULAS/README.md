@@ -342,3 +342,12 @@ Para \(p=(A,D,C)\) em poliedro compacto \(\mathcal P\), \(A\ge A_->0\), o mínim
 Para conjunto compacto convexo \(\mathcal K\), a função suporte \(\sigma_{\mathcal K}\) permite obter os mínimos lineares nos parâmetros sem enumeração de vértices. O limite local robusto é expresso por três consultas de suporte, e a cota de erro é \(A_{\max}h_i^2/4\).
 
 **Estado:** deduções condicionais e exemplo elíptico analítico; CVX1–CVX12 propostos, não executados.
+
+
+## Caderno 056 — Certificação numérica intervalar
+
+- [Caderno 056 — Certificação numérica intervalar: propagação de erros em oráculos, limites e gap global](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_056_CERTIFICACAO_NUMERICA_INTERVALAR.md)
+
+Para cada consulta local, intervalos certificados \([\underline v_{i,j},\overline v_{i,j}]\) produzem o intervalo do mínimo local por \([\min_j\underline v_{i,j},\min_j\overline v_{i,j}]\). O gap usa limite inferior global certificado e incumbente superior obtida de pares admissíveis certificados. Gap negativo bloqueia a certificação.
+
+**Estado:** formalização condicional; INT1–INT12 propostos, não executados.
