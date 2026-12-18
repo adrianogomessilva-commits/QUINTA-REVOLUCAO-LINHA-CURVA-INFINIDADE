@@ -218,3 +218,10 @@ Apresenta um procedimento exaustivo para recuperar vértices de poliedros racion
 Estuda funções afins em x cujos coeficientes dependem afimmente de parâmetros incertos θ. Demonstra que, sob domínio exatamente igual ao produto cartesiano de dois poliedros compactos, o mínimo bilinear-afim é atingido em algum par de vértices. Apresenta contraexemplo que impede transferir o resultado diretamente a conjuntos correlacionados.
 
 **Estado:** teorema e exemplos analíticos; PAR1–PAR12 propostos, não executados; sem implementação, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 043 — Relaxações de McCormick e certificação por subdivisão
+
+- [Caderno 043 — Relaxações de McCormick e certificação por subdivisão em domínios correlacionados](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_043_RELAXACOES_MCCORMICK_SUBDIVISAO_CORRELACIONADOS.md): formula limites inferiores seguros para objetivos bilineares em domínios correlacionados, usando relaxações lineares externas e subdivisão com cobertura auditável.
+
+**Estado:** formalização matemática e exemplo analítico; MCB1–MCB12 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
