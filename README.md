@@ -679,3 +679,9 @@ Foi acrescentado o [Caderno Técnico Experimental 101](04_REVISOES_E_VALIDACOES/
 Foi acrescentado o [Caderno Técnico Experimental 102](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_102_ERRATA_CONTROLADA_ACHADOS_101.md), errata documental controlada para os dez achados do Caderno 101. O documento organiza requisitos para níveis de evidência de framing, estados P/C/L e separação do orçamento B, identidade e recuperação de eventos, modelo de ameaças, governança do Caderno 084, semântica de contadores, privacidade de registros, gramática JSON em camadas, proveniência e critérios de saída. Dez fixtures foram propostos, ainda não executados.
 
 **Estado:** proposta documental, não aprovada, não congelada e não implementada. O status histórico do Caderno 084 permanece indeterminado; a decisão A/B, o protocolo, o modelo de ameaças concreto, a implementação e os testes continuam pendentes. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 103 — revisão adversarial do Caderno 102.
+
+## Continuidade técnica — Caderno 103
+
+Foi acrescentado o [Caderno Técnico Experimental 103](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_103_REVISAO_ADVERSARIAL_CADERNO_102.md), revisão adversarial documental do Caderno 102. Foram registrados dez achados (oito P0 e dois P1) sobre critérios verificáveis de framing e revogação, semântica P/C/L, replay e reinício, modelo de ameaças, recuperação histórica do Caderno 084, transações de contadores, privacidade dos logs, gramática JSON, cadeia de custódia e máquina de estados de encerramento.
+
+**Estado:** revisão documental; dez casos adversariais propostos, não executados. Sem implementação, testes, fuzzing, benchmark, validação computacional ou auditoria independente. O Caderno 102 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 104 — errata controlada dos achados A103-01 a A103-10.
