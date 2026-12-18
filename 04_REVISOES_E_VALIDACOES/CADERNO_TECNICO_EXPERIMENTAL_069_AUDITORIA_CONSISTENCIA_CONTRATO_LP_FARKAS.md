@@ -264,3 +264,8 @@ Nenhuma exclusão de arquivo deve ser feita sem confirmar que não há conteúdo
 ## Nota de revisão posterior — Caderno 070
 
 A classificação inicial de A069-01 foi refinada no Caderno 070. A ausência de um certificado primal-only dedicado não constitui, por si só, contradição lógica: o contrato 068 pode exigir o tipo LP_PRIMAL_DUAL, contendo primal_z e dual_y, enquanto o claim PRIMAL_FEASIBILITY autoriza concluir somente a viabilidade primal. O ponto passa a ser uma decisão de minimalidade/eficiência do certificado. Esta nota não apaga o registro original do achado; documenta sua reavaliação posterior. Ver [Caderno 070](CADERNO_TECNICO_EXPERIMENTAL_070_PACOTES_REFERENCIA_LP_FARKAS_E_REVISAO_ACHADOS.md).
+
+
+## Reconciliação posterior — Caderno 072
+
+O Caderno 072 consolida as propostas desta auditoria e registra a evolução do A069-01: LP_PRIMAL_ONLY permanece opção futura, não requisito atual, conforme reavaliação do Caderno 070 e matriz do 071. As propostas de target, statement_version, integrity, gramática racional, extensions e precedência foram reunidas em uma errata candidata. Ver [Caderno 072](CADERNO_TECNICO_EXPERIMENTAL_072_ERRATA_CONTROLADA_CONTRATO_LP_FARKAS.md). A errata não foi aprovada nem congelada; os pontos abertos permanecem explícitos.
