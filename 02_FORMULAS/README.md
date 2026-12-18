@@ -1,0 +1,14 @@
+# Índice documental — Linha/Curva da Infinidade
+
+| Documento | Conteúdo | Estado |
+|---|---|---|
+| [README.md](../README.md) | Visão geral, autoria, propósito e princípios | Criado |
+| [Registro Mestre e Plano de Recuperação](../REGISTRO_MESTRE_E_PLANO_DE_RECUPERACAO.md) | Estado do arquivo, integridade histórica, pauta 119–120 | Criado |
+| [Fundamentos Conceituais](../01_FUNDAMENTOS_CONCEITUAIS.md) | Linha conceitual, notações iniciais, distinções e questões abertas | Criado |
+| [Fórmulas 113–118](FORMULAS_113_118_REGISTRO_RECUPERADO.md) | Fórmulas e glossário mínimo recuperável | Criado; precisa conferência com originais |
+| Fórmulas 001–112 | Blocos da sequência anterior | A organizar a partir do resumo e dos registros originais |
+| Glossário geral completo | Símbolos e operadores de toda a sequência | Pendente de reconstrução fiel e validação |
+| Fórmulas 119–120 | Relação entre características ao longo das escalas | Pauta registrada; ainda não formalizadas |
+
+## Regra de integridade
+Não chamar uma reconstrução baseada em resumo de transcrição literal. Quando o registro original for recuperado, conferir e ampliar sem apagar o histórico ou alterar silenciosamente fórmulas anteriores.
