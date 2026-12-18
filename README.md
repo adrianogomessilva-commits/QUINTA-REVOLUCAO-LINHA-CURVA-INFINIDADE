@@ -216,3 +216,10 @@ Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos
 - [Caderno 041 — Enumeração exata de vértices e oráculo poliedral](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_041_ENUMERACAO_EXATA_VERTICES.md): especifica enumeração exaustiva de vértices em poliedros racionais compactos e usa o teorema do mínimo afim nos vértices como oráculo exato para conferir programação linear em instâncias pequenas.
 
 **Estado:** formalização e exemplo racional analítico; algoritmo não implementado nem executado; testes VTX1–VTX12 ainda não executados; sem benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 042 — Incerteza paramétrica poliedral e oráculo bilinear
+
+- [Caderno 042 — Incerteza paramétrica poliedral e oráculo bilinear](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_042_INCERTEZA_PARAMETRICA_POLIEDRAL.md): demonstra mínimo em pares de vértices para objetivos bilinear-afins sobre produto cartesiano de poliedros compactos e documenta a limitação em domínios correlacionados.
+
+**Estado:** formalização e exemplos analíticos; testes PAR1–PAR12 ainda não executados; sem implementação, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
