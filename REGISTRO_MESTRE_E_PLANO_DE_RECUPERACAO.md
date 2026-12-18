@@ -377,3 +377,12 @@ O caderno formaliza a invariância da classificação P+/P−/A/U sob conversão
 Foram propostos dez testes INV1–INV10, cobrindo conversão de unidades, inversão de sinal, deslocamento comum e distinto, fronteiras estritas, expansão conservadora, quantização, margens incertas e conversão de ida e volta.
 
 **Limites:** INV1–INV10 não foram executados; não houve benchmark de ponto flutuante, simulação, aplicação a dados reais ou revisão bibliográfica sistemática. As demonstrações são condicionais e não validam empiricamente a Linha/Curva da Infinitude. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Correção matemática transversal — Cadernos 034, 035 e 036
+
+Na revisão de consistência realizada durante o desenvolvimento do Caderno 036, foi identificada uma inversão de extremo na condição de P− robusto dos Cadernos 034 e 035. Como a regra local é (U<-Delta_-), a condição precisa valer para a maior magnitude negativa admissível: (U<-Delta_{-,max}). No caso simétrico do Caderno 034, usa-se (U<-Delta_{max}). A menor margem negativa continua sendo usada na condição de A, pois define a região de equivalência mais estreita.
+
+Foram corrigidos os enunciados, demonstrações, argumentos de exclusividade, testes correspondentes e exemplo do Caderno 035; no Caderno 034, foram corrigidos a condição, a demonstração e os testes UNC3/UNC7. O Caderno 036 foi alinhado à condição corrigida para que a inversão de orientação troque P+ e P− de modo matematicamente consistente.
+
+Esta atualização é uma correção metodológica documentada, não uma validação empírica. Os testes UNC1–UNC8, ASY1–ASY10 e INV1–INV10 permanecem não executados. Fórmulas 001–122 preservadas.
