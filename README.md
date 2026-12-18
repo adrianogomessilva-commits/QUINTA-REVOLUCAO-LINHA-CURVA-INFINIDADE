@@ -593,3 +593,10 @@ O [Caderno Técnico Experimental 089](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_E
 O [Caderno Técnico Experimental 090](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_090_ERRATA_CONTROLADA_CORRECAO_ACHADOS_089.md) apresenta errata controlada proposta para os seis achados do Caderno 089: separa prontidão local E0a e compatibilidade E0b após o bootstrap; diferencia integridade administrativa e criptográfica; separa estado de execução, veredito do pacote e resultado matemático; distingue nova execução e reprodução histórica de perfil retirado; separa limites determinísticos de proteções locais; e propõe precedência intraevento.
 
 **Estado:** proposta documental não aprovada, não congelada e não implementada. Registro de perfis, identidade de conteúdo, limites, tabela completa do parser, fixtures e testes permanecem pendentes. Fórmulas 001–122 e Cadernos 001–089 preservados. Próxima etapa: Caderno 091 — revisão adversarial.
+
+
+## Continuidade técnica — Caderno 091
+
+Foi acrescentado o [Caderno Técnico Experimental 091](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_091_REVISAO_ADVERSARIAL_CADERNO_090.md), revisão adversarial documental do Caderno 090. Foram registrados oito achados sobre ordem de fases, separação dos estados de execução, limites da política permissiva de pesquisa, reprodução histórica, limites normativos, parsing/Unicode/chaves duplicadas, catálogo de estados e vinculação matemática dos claims.
+
+**Estado:** seis achados P0 e dois P1; revisão documental, sem implementação ou testes computacionais. As condições matemáticas LP/Farkas do Caderno 072 foram preservadas. O Caderno 090 requer errata controlada. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 092.
