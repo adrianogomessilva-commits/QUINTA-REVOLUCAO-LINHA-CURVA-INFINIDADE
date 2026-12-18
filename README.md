@@ -409,3 +409,12 @@ Define o núcleo de racionais exatos para o futuro verificador: representação 
 Integra os contratos dos Cadernos 058–060: representação racional, pacote de certificado, verificação LP/Farkas, ordem normativa de validação, estados de saída, limites de recursos e plano de conformidade.
 
 **Estado:** especificação documental. Parser, serialização canônica, digest real, núcleo racional e verificador ainda não implementados; RAT1–RAT12, FMT1–FMT12 e PROT1–PROT16 não executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno 062 — Arquitetura lógica do verificador independente
+
+- [Caderno 062 — Arquitetura lógica do verificador independente](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_062_ARQUITETURA_LOGICA_VERIFICADOR_INDEPENDENTE.md)
+
+Organiza a separação entre produtor e verificador, módulos de validação, fronteiras de confiança, classes de falhas, segurança e plano de testes independentes.
+
+**Estado:** arquitetura especificada, ainda não implementada nem testada. Fórmulas 001–122 preservadas.
