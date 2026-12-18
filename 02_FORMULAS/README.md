@@ -279,3 +279,12 @@ Generaliza \(\theta=x\) para \(\theta=\alpha x+\beta\), deriva o oráculo quadr�
 Demonstra a exatidão da relaxação inferior para o mínimo de \(x\theta\) sob relação afim decrescente em uma dimensão e a representação exata quando a coordenada correlacionada é constante. Restringe expressamente a conclusão ao produto puro e aos limites exatos.
 
 **Estado:** deduções analíticas; testes NEG1–NEG5, ZERO1–ZERO2, ASYM1, SIGN1 e SCOPE1 propostos, não executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno 049 — Sinal do coeficiente bilinear
+
+- [Caderno 049 — Sinal do coeficiente bilinear: orientação da relaxação e perda de exatidão](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_049_SINAL_COEFICIENTE_BILINEAR.md)
+
+Investiga a troca de sinal do coeficiente \(\gamma\): \(\gamma>0\) seleciona a envoltória inferior; \(\gamma<0\), a superior; \(\gamma=0\) elimina o termo bilinear. Inclui teorema restrito e contraexemplo racional com gap \(35/32\).
+
+**Estado:** deduções analíticas; GAM1–GAM10 propostos, não executados. Fórmulas 001–122 preservadas.
