@@ -334,3 +334,12 @@ Estende a certificação à classe \(q_A(x)=Ax^2+Dx+C\), com \(A\in[A_-,A_+]\), 
 Modela conjuntamente \(p=(A,D,C)\) em um poliedro compacto \(\mathcal P\), com \(A\ge A_->0\). Demonstra a redução do mínimo conjunto aos vértices do poliedro, deriva o oráculo local robusto e a cota \(A_{\max}h_i^2/4\), além de definir incumbente e gap certificados. Inclui exemplo racional de dependência entre parâmetros.
 
 **Estado:** deduções condicionais e exemplo racional; POL1–POL12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica.
+
+
+## Caderno 055 — Conjuntos convexos não poliedrais
+
+- [Caderno 055 — Conjuntos convexos não poliedrais: oráculo de suporte e limites locais certificados](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_055_CONJUNTOS_CONVEXOS_ORACULO_SUPORTE.md)
+
+Estende a análise a conjuntos compactos convexos de parâmetros, inclusive com fronteira curva. Usa a função suporte para construir limites locais sem enumerar vértices e deriva a cota \(A_{\max}h_i^2/4\). Inclui exemplo analítico de elipse, com cálculos exatos revisados.
+
+**Estado:** deduções condicionais e exemplo analítico; CVX1–CVX12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica.
