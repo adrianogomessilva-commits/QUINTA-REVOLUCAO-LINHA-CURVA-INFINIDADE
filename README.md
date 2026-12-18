@@ -175,3 +175,10 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 036 — Invariância de unidade, orientação e precisão numérica](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_036_INVARIANCIA_UNIDADES_PRECISAO.md): formaliza invariância sob conversão positiva de unidade, troca P+/P− sob inversão de orientação, cancelamento de deslocamento comum em contrastes e proteção conservadora contra conclusões indevidas por arredondamento/quantização.
 
 **Estado:** especificação matemática e demonstrações condicionais; testes INV1–INV10 ainda não executados; sem benchmark, simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Nota de consistência matemática — Cadernos 034–036
+
+Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos 034 e 035: para que (U<-Delta_-) valha em toda a faixa de margens, usa-se a maior magnitude admissível ((Delta_{-,max})); a condição de A continua usando as menores margens. O Caderno 036 incorpora essa correção ao tratar a inversão de orientação.
+
+**Estado:** correção algébrica documentada; testes UNC1–UNC8, ASY1–ASY10 e INV1–INV10 ainda não executados. Sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
