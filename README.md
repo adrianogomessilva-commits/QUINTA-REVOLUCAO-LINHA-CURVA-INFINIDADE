@@ -262,3 +262,12 @@ Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos
 ## Nota de correção — Caderno 046
 
 A expressão geral do limite de McCormick na raiz para \(c>0\) e \(|d|\le2c\) foi corrigida de \(e-1\) para \(e-c\). Os seis exemplos tabulados usam \(c=\pm1\) e não mudam. A correção restaura a consistência para valores gerais de c.
+
+
+## Caderno 047 — Domínio correlacionado afim
+
+- [Caderno 047 — Domínio correlacionado afim: oráculo quadrático e relaxação de McCormick](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_047_DOMINIO_CORRELACIONADO_AFINIDADE.md)
+
+Generaliza a relação diagonal para \(\theta=\alpha x+\beta\), reduz a função bilinear-afim a uma quadrática e apresenta um exemplo racional não diagonal. Compara o mínimo original, o limite de McCormick na raiz, os limites após subdivisão e o gap global.
+
+**Estado:** deduções analíticas e exemplo racional; AFF1–AFF10 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–046 preservados.
