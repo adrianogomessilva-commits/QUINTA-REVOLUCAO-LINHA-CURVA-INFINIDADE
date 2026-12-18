@@ -239,3 +239,14 @@ O benchmark estabelece oráculos analíticos para nove cenários: equivalência 
 Correção conceitual importante: uma reparametrização de coordenadas latentes não deve ser tratada como duas identidades físicas concorrentes. Para que uma âncora quebre a equivalência, sua unidade e calibração precisam ser externas, fixas e justificadas; se a âncora também for transformada, a equivalência pode permanecer.
 
 **Limite:** igualdade algébrica de S1 demonstrada; condições de S2 explicitadas; S3–S9 ainda requerem especificação completa e execução. Nenhuma simulação ou validação empírica foi realizada. Nenhuma fórmula numerada foi criada, alterada ou renumerada.
+
+
+## 20. Preservação do conhecimento entre escalas — Caderno 025
+
+Foi criado o [Caderno 025 — Preservação do conhecimento entre escalas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_025_PRESERVACAO_CONHECIMENTO_ENTRE_ESCALAS.md).
+
+A investigação define preservação em relação a uma tarefa explícita: identificar, estimar, classificar, prever ou distinguir hipóteses. Propõe comparar o risco esperado de uma tarefa por escala e um ganho relativo sobre uma estratégia-base, desde que população, tarefa, perda e protocolo sejam comparáveis. A diferença entre escalas representa mudança de desempenho na tarefa, não porcentagem de identidade preservada.
+
+Foram especificados seis testes mínimos: transformação bijetiva, agregação com perda, mudança de unidade, ruído de medição, indicador insensível e dependência em relação à tarefa. A discussão compara a proposta com desigualdade de processamento de dados, estatística suficiente, teoria da decisão, teoria da informação e teoria de medição.
+
+**Limites:** proposta operacional em desenvolvimento; exemplo numérico apenas aritmético; nenhuma simulação ou validação empírica executada; originalidade não demonstrada; nenhuma fórmula numerada criada, alterada ou renumerada.
