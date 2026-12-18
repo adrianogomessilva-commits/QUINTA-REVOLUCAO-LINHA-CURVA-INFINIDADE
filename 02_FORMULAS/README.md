@@ -13,7 +13,8 @@
 | [Programa interdisciplinar](../04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md) | Matriz interdisciplinar, cálculos sintéticos, Fórmula 122 e protocolo progressivo | Plano de pesquisa |
 | [Caderno Técnico Experimental 001](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md) | Teste controlado de associação multiescalar, inversão de sinal, P–A–P, ruído e controle nulo | Teste sintético reproduzível |
 | [Caderno Técnico Experimental 002](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_002_SENSIBILIDADE_E_EPISODIOS.md) | Sensibilidade a limiares e densidade de escalas; enumeração de triplos e multiplicidade | Teste sintético reproduzível; questões formais em aberto |
-| [Caderno Técnico Experimental 003](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_003_DADOS_MACROECONOMICOS_ESCALAS_TEMPORAIS.md) | Dados históricos reais: desemprego e inflação em escalas temporais; suavização, agregação e diferenças | Exploração empírica descritiva; inferência pendente |
+| [Caderno Técnico Experimental 003](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_003_DADOS_MACROECONOMICOS_ESCALAS_TEMPORAIS.md) | Dados históricos reais: desemprego e inflação em escalas temporais; suavização, agregação e diferenças | Exploração empírica descritiva |
+| [Caderno Técnico Experimental 004](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_004_DIAGNOSTICOS_DE_ESTACIONARIEDADE.md) | Testes ADF, KPSS e Zivot–Andrews; sensibilidade a tendência, persistência e quebra estrutural | Diagnóstico exploratório; integração não conclusiva |
 
 ## Regra de integridade
 Não chamar uma reconstrução baseada em resumo de transcrição literal. Quando o registro original for recuperado, conferir e ampliar sem apagar o histórico ou alterar silenciosamente fórmulas anteriores.
