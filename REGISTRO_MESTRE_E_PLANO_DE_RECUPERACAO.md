@@ -608,3 +608,10 @@ Foi acrescentado o [Caderno 059 — Protocolo de conformidade para o verificador
 Foi acrescentado o [Caderno 060 — Aritmética racional exata e obrigações do núcleo numérico](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_060_ARITMETICA_RACIONAL_EXATA.md). O documento especifica o núcleo racional exato necessário ao futuro verificador: invariantes da representação, normalização, operações aritméticas, comparação, crescimento de inteiros, limites de recursos, casos de referência e propriedades algébricas a testar. Também estabelece que a camada LP deve reutilizar uma única interface aritmética, sem criar cálculos numéricos paralelos.
 
 **Estado:** especificação; RAT1–RAT12 e testes baseados em propriedades não executados. Não houve implementação, comparação independente, benchmark ou validação computacional. Nenhuma fórmula principal criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–059 preservados.
+
+
+## Atualização — Caderno Técnico Experimental 061
+
+Foi acrescentado o [Caderno 061 — Especificação integrada dos certificados racionais](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_061_ESPECIFICACAO_INTEGRADA_CERTIFICADOS_RACIONAIS.md). O documento consolida os contratos dos Cadernos 058–060 em uma arquitetura única: gramática racional externa, representação interna, pacote de certificado, canonicalização e digest ainda a fixar, verificação primal-dual e Farkas, ordem de validação, precedência dos estados, limites de recursos e matriz de rastreabilidade. Também estabelece etapas e critérios objetivos de aceitação/refutação para uma futura implementação independente.
+
+**Estado:** integração documental concluída. Não houve implementação de parser, serializador canônico, digest, núcleo racional ou verificador; RAT1–RAT12, FMT1–FMT12 e PROT1–PROT16 continuam não executados. Sem benchmark, comparação independente ou validação computacional. Fórmulas 001–122 e Cadernos 001–060 preservados; nenhuma fórmula principal criada, alterada ou renumerada.
