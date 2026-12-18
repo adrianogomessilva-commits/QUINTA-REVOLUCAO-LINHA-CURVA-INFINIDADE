@@ -464,3 +464,9 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 070 — Pacotes completos de referência LP/Farkas e revisão dos achados documentais](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_070_PACOTES_REFERENCIA_LP_FARKAS_E_REVISAO_ACHADOS.md): apresenta quatro pacotes integrais (PRIMAL_FEASIBILITY, PRIMAL_DUAL_BOUND, OPTIMALITY e INFEASIBILITY_FARKAS), conferência algébrica manual, mutações negativas e revisão crítica do achado A069-01.
 
 **Estado:** fixtures documentais completas e contas conferidas manualmente; não executadas em parser ou verificador. O contrato 068 ainda não está congelado. Fórmulas 001–122 preservadas.
+
+
+## Caderno Técnico 071 — Matriz de compatibilidade claim/certificate/resultado
+- [Caderno 071 — Matriz normativa de compatibilidade entre afirmação, certificado, campos e resultado](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_071_MATRIZ_COMPATIBILIDADE_CLAIM_CERTIFICATE_RESULTADO.md): fecha a matriz proposta para os quatro claims LP/Farkas, campos exigidos, verificações, resultados permitidos, limites de conclusão e doze vetores de teste.
+
+**Estado:** especificação documental; vetores T071-01 a T071-12 não executados. A matriz depende de aprovação e errata do Caderno 068. Fórmulas 001–122 preservadas.
