@@ -430,3 +430,10 @@ Define protocolo de teste diferencial, critérios de independência, concordânc
 Define protocolo para gerar casos estruturais, de fronteira, degenerados, adversariais e aleatórios; medir cobertura por requisitos/classes/fronteiras/propriedades; usar oráculos analíticos e independentes; aplicar testes metamórficos justificados; minimizar contraexemplos; e registrar regressões e estados PASS/FAIL/BLOCKED/INDETERMINATE/NOT_APPLICABLE/INVALID_TEST.
 
 **Estado:** protocolo documental. Geradores, testes automatizados, cobertura medida, minimizador e comparações não foram implementados ou executados. Nenhuma fórmula principal nova; Fórmulas 001–122 e Cadernos 001–063 preservados.
+## Caderno 065 — Rastreabilidade entre afirmações, hipóteses, demonstrações, testes e evidências
+
+- [Caderno 065 — Rastreabilidade entre afirmações, hipóteses, demonstrações, testes e evidências](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_065_RASTREABILIDADE_AFIRMACOES_EVIDENCIAS.md)
+
+Define fichas versionadas de afirmações, tipos de evidência, estados de maturidade, relações tipadas de suporte/contradição/dependência, matriz e grafo de rastreabilidade, análise de impacto, tratamento de evidências conflitantes e indicadores documentais. Distingue demonstração matemática de validação computacional e empírica.
+
+**Estado:** protocolo documental. Nenhuma matriz integral ou grafo completo foi construído; não houve auditoria retroativa geral. Fórmulas 001–122 e Cadernos 001–064 preservados.
