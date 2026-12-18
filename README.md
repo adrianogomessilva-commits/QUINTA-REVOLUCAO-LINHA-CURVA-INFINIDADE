@@ -506,3 +506,10 @@ A revisão adversarial da matriz 074 foi registrada no [Caderno Técnico Experim
 Foi acrescentado o [Caderno Técnico Experimental 076](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_076_ERRATA_CONTROLADA_CONSOLIDACAO_074_075.md), uma proposta de errata controlada para consolidar os Cadernos 074 e 075. O documento organiza a validação em fases P0–P12, separa limites operacionais de erros dimensionais, define critérios mais precisos para estados lexicais e matemáticos, preserva os limites dos quatro claims LP/Farkas e propõe uma camada separada para avaliar se relatórios extrapolam o alcance dos certificados. Foram especificados 24 fixtures adicionais.
 
 **Status:** proposta documental não aprovada nem congelada; não representa implementação ou validação computacional. Limites concretos, gramática byte a byte, canonicalização, parser, digest, verificador, execução de testes e revisão independente continuam pendentes. Fórmulas 001–122 e Cadernos 001–075 preservados.
+
+
+## Caderno Técnico Experimental 077 — Revisão adversarial da consolidação 076
+
+Foi acrescentado o [Caderno 077](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_077_REVISAO_ADVERSARIAL_CONSOLIDACAO_076.md), com oito achados documentais sobre schema/versionamento, compatibilidade claim/certificate, gramática racional, limites e dimensões, integrity, fixtures e camada de relatório. As condições matemáticas primal/dual/Farkas foram mantidas.
+
+**Estado:** revisão documental, sem implementação ou execução de testes. O contrato permanece não aprovado e não congelado. Fórmulas 001–122 e Cadernos 001–076 preservados.
