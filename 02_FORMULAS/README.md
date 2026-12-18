@@ -324,3 +324,12 @@ Define \(E_i=Ah_i^2/4\) como cota de erro local na classe quadrática convexa es
 Para \(q_A(x)=Ax^2+Dx+C\), \(A\in[A_-,A_+]\), \(A_->0\), D e C fixos, deriva \(\underline L_i=\min_{A\in[A_-,A_+]}L_i(A)\), calculável avaliando os extremos de A, e \(0\le q_{i,\mathrm{rob}}^*-\underline L_i\le A_+h_i^2/4\). A garantia é para \(\min_A\min_x q_A(x)\), não para \(\min_x\max_A q_A(x)\).
 
 **Estado:** deduções condicionais; CUR1–CUR12 propostos, não executados.
+
+
+## Caderno 054 — Parâmetros correlacionados e limites poliedrais
+
+- [Caderno 054 — Parâmetros correlacionados: conjunto poliedral e limites locais certificados](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_054_PARAMETROS_CORRELACIONADOS_POLITOPO.md)
+
+Para \(p=(A,D,C)\) em poliedro compacto \(\mathcal P\), \(A\ge A_->0\), o mínimo conjunto de \(q_p(x)=Ax^2+Dx+C\) pode ser reduzido aos vértices de \(\mathcal P\). O limite local robusto também é obtido minimizando os três termos lineares nos vértices. A cota local é \(A_{\max}h_i^2/4\).
+
+**Estado:** deduções condicionais; POL1–POL12 propostos, não executados.
