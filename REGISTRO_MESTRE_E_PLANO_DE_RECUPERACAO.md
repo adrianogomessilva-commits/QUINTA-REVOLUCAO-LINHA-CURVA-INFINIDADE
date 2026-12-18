@@ -394,3 +394,14 @@ Foi formalizada uma regra que considera simultaneamente os conjuntos admissívei
 O caderno apresenta demonstrações condicionais de exclusividade, exaustividade e monotonicidade conservadora: ampliar o conjunto de incerteza não pode criar uma conclusão P/A robusta. Relaciona a extensão aos Cadernos 031–036.
 
 **Estado:** JOI1–JOI10 propostos, não executados; sem simulação, benchmark ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 038
+
+Foi acrescentado o [Caderno 038 — Oráculo finito e perfil das configurações admissíveis](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_038_ORACULO_FINITO_PERFIL_CONFIGURACOES.md), como especialização operacional finita do Caderno 037.
+
+O oráculo enumera cada configuração admissível e aplica a regra local P+/P−/A/U. A conclusão robusta P+, P− ou A exige que a mesma classe ocorra em todas as configurações; caso contrário, a saída robusta é U. Para evitar que U esconda heterogeneidade, o caderno acrescenta um perfil de contagens e frações descritivas por classe, sem interpretá-las como probabilidades quando não existe desenho probabilístico que sustente essa leitura.
+
+Foram apresentados dois contraexemplos analíticos em que o teste baseado apenas nos extremos das projeções falha em reconhecer P+ ou A robustos, porque combina extremos que não pertencem ao conjunto conjunto admissível. O caderno inclui pseudocódigo, propriedades de partição e monotonicidade, complexidade linear O(N), protocolo de integridade e testes FIN1–FIN12.
+
+**Estado:** formalização e exemplos analíticos; FIN1–FIN12 não executados; sem implementação, benchmark, simulação, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
