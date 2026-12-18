@@ -601,3 +601,10 @@ Foi acrescentado o [Caderno 058 — Formato canônico de certificados racionais 
 Foi acrescentado o [Caderno 059 — Protocolo de conformidade para o verificador racional independente](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_059_PROTOCOLO_CONFORMIDADE_VERIFICADOR_RACIONAL.md). O documento transforma a especificação conceitual do Caderno 058 em um protocolo organizado por camadas: sintaxe, versão, racionais canônicos, dimensões, viabilidade primal, viabilidade dual, gap, Farkas, limites de recursos e escopo suportado. Também fixa fixtures algébricas para ótimo exato, gap positivo, inviabilidade e certificados inválidos, além de testes adversariais e ordem recomendada do verificador.
 
 **Estado:** resultados das fixtures deduzidos algebricamente no documento; PROT1–PROT16 propostos, não executados. Não houve implementação, execução de testes, geração de digest real, benchmark, comparação de implementações ou validação computacional. Nenhuma fórmula principal criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–058 preservados.
+
+
+## Atualização — Caderno Técnico Experimental 060
+
+Foi acrescentado o [Caderno 060 — Aritmética racional exata e obrigações do núcleo numérico](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_060_ARITMETICA_RACIONAL_EXATA.md). O documento especifica o núcleo racional exato necessário ao futuro verificador: invariantes da representação, normalização, operações aritméticas, comparação, crescimento de inteiros, limites de recursos, casos de referência e propriedades algébricas a testar. Também estabelece que a camada LP deve reutilizar uma única interface aritmética, sem criar cálculos numéricos paralelos.
+
+**Estado:** especificação; RAT1–RAT12 e testes baseados em propriedades não executados. Não houve implementação, comparação independente, benchmark ou validação computacional. Nenhuma fórmula principal criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–059 preservados.
