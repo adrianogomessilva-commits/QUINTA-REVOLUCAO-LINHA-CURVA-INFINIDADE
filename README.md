@@ -44,3 +44,7 @@ Material exploratório e educacional. A publicação aberta permite leitura e re
 - [Comparação científica e plano de validação](04_REVISOES_E_VALIDACOES/COMPARACAO_CIENTIFICA_E_PLANO_DE_VALIDACAO_119_120.md): comparação preliminar com métodos existentes, benefícios, riscos e proposta de testes em diferentes domínios.
 
 **Estado:** as fórmulas foram formalizadas como propostas metodológicas; ainda não foram validadas empiricamente. A análise de literatura é preliminar, não uma revisão sistemática nem uma afirmação de ineditismo.
+
+
+## Programa interdisciplinar e cálculos
+- [Programa interdisciplinar de comparação, cálculos e validação](04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md): matriz de campos científicos, métodos relacionados, cálculos sintéticos, Fórmula 122 e protocolo de validação. Os exemplos são sintéticos; não são resultados empíricos.
