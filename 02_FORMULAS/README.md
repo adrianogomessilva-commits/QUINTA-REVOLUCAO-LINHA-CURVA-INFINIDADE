@@ -153,3 +153,12 @@ Estende a regra dos Cadernos 031–033 para uma faixa previamente justificada de
 Amplia a decisão robusta para margens positiva e negativa distintas, cada uma com sua própria faixa admissível. Formaliza as condições para P+, P−, A e U robustos, demonstra condicionalmente exclusividade e exaustividade e relaciona a extensão aos Cadernos 031 e 034.
 
 **Estado:** formalização metodológica e demonstrações algébricas condicionais; ASY1–ASY10 propostos, não executados; sem simulação ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Caderno 036 — Invariância de unidade, orientação e precisão numérica
+
+- [Caderno 036 — Invariância de unidade, orientação e precisão numérica](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_036_INVARIANCIA_UNIDADES_PRECISAO.md)
+
+Estuda a invariância da classificação sob conversão positiva coerente, a troca P+/P− sob inversão de orientação, o cancelamento de deslocamento comum em contrastes e o tratamento conservador de arredondamento/quantização por expansão do intervalo.
+
+**Estado:** especificação matemática e demonstrações condicionais; INV1–INV10 propostos, não executados; sem benchmark, simulação ou validação empírica. Fórmulas 001–122 preservadas.
