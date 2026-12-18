@@ -823,3 +823,13 @@ A reconferência documental preserva os quatro pares claim/certificate e as cond
 **Estado real:** errata documental proposta, não aprovada, não congelada e não implementada. O perfil concreto, seus valores máximos e método de medição continuam pendentes. Nenhum parser, fixture, teste automatizado, fuzzing, benchmark, auditoria independente ou validação computacional foi executado. Fórmulas 001–122 e Cadernos 001–085 permanecem preservados.
 
 **Próxima etapa:** Caderno 087 — revisão adversarial do Caderno 086.
+
+## 8. Revisão adversarial — Caderno Técnico Experimental 087
+
+Foi acrescentado o [Caderno 087 — Revisão adversarial do Caderno 086](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_087_REVISAO_ADVERSARIAL_CADERNO_086.md). A revisão registra seis achados: (A087-01) exemplo x.0a contradiz a gramática de schema_id; (A087-02) identidade do perfil de recursos não está vinculada a conteúdo reproduzível; (A087-03) orçamento de memória/custo da detecção de chaves duplicadas não está fechado; (A087-04) offset e primeira evidência carecem de semântica operacional única; (A087-05) regex auxiliar não tem equivalência testada com a gramática; (A087-06) incompatibilidade do perfil local precisa ser harmonizada com a taxonomia e a precedência existentes.
+
+**Prioridade:** P0 para A087-02 a A087-04 e A087-06; P1 para A087-01 e A087-05.
+
+**Estado real:** revisão documental, sem execução de parser, fixtures, testes automatizados, fuzzing, benchmark ou validação computacional. O Caderno 086 requer errata controlada e não deve ser congelado.
+
+**Próxima etapa:** Caderno 088 — errata controlada para A087-01 a A087-06.
