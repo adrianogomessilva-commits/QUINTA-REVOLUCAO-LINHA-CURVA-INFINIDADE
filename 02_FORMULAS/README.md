@@ -120,3 +120,12 @@ Diferencia preservação relativa a uma tarefa, transformação reversível, per
 O caderno distingue diferença observada de diferença estrutural; explicita o papel de escala, instrumento, ambiente e perturbações; apresenta um critério conservador de separação sobre conjuntos plausíveis; e reforça que equivalência prática exige margem previamente justificada. Integra esses elementos à classificação P/A/U/NA e propõe dez testes discriminantes.
 
 **Estado:** formalização metodológica; E1–E10 não executados; sem simulação, validação empírica ou revisão bibliográfica sistemática. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Caderno 031 — Regra de decisão entre diferença relevante, equivalência prática e indeterminação
+
+- [Caderno 031 — Regra de decisão entre diferença relevante, equivalência prática e indeterminação](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_031_REGRA_DECISAO_DIFERENCA_EQUIVALENCIA_INDETERMINACAO.md)
+
+Especifica uma regra de três zonas para contrastes previamente definidos: diferença relevante além da margem, equivalência prática dentro da margem e indeterminação quando o intervalo não permite nenhuma das duas conclusões. Distingue esses rótulos locais da classificação geral P/A/U/NA e inclui requisitos de potência, dependência, multiplicidade e análise sequencial.
+
+**Estado:** especificação estatística; DIF1–DIF10 não executados; sem simulação ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
