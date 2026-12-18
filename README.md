@@ -114,3 +114,9 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 024 — Benchmark sintético e oráculo analítico para identificabilidade](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_024_BENCHMARK_SINTETICO_E_ORACULO_ANALITICO.md): nove cenários de teste com resultados esperados, incluindo reparametrização, âncoras, indicadores, intervenção e mudanças de escala.
 
 **Estado:** especificação analítica; simulações ainda não executadas.
+
+
+## Caderno 025 — Preservação do conhecimento entre escalas
+- [Caderno 025 — Preservação do conhecimento entre escalas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_025_PRESERVACAO_CONHECIMENTO_ENTRE_ESCALAS.md): estrutura de avaliação da informação preservada por escala em relação a tarefas explícitas, com testes mínimos e limitações.
+
+**Estado:** proposta operacional em desenvolvimento; sem validação empírica.
