@@ -182,3 +182,12 @@ Integra a incerteza dos limites do intervalo e das duas margens; distingue faixa
 Especializa a avaliação universal do Caderno 037 a conjuntos finitos explicitamente enumerados. Define um oráculo local P+/P−/A/U, a decisão robusta por unanimidade e o perfil de contagens/frações das configurações. Apresenta contraexemplos analíticos em que as projeções dos extremos são conservadoras por ignorarem dependências, além de pseudocódigo e análise de complexidade O(N).
 
 **Estado:** formalização matemática e exemplos analíticos; FIN1–FIN12 propostos, não executados; sem implementação, benchmark, simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 039 — Oráculo contínuo e certificação de conjuntos admissíveis
+
+- [Caderno 039 — Oráculo contínuo e certificação de conjuntos admissíveis](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_039_ORACULO_CONTINUO_CERTIFICACAO.md)
+
+Estende a avaliação universal a domínios contínuos. Sob domínio compacto e funções contínuas, demonstra condições exatas por extremos globais para P+, P− e A. Distingue esses resultados de domínios não compactos e de limites numéricos externos; especifica subdivisão/branch-and-bound conservador, perfil de regiões e tratamento de casos não certificados.
+
+**Estado:** formalização condicional e exemplos analíticos; CONT1–CONT12 propostos, não executados; sem implementação, otimização numérica, aritmética intervalar, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
