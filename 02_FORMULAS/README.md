@@ -476,3 +476,9 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 072 — Errata controlada proposta para consolidação do contrato LP/Farkas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_072_ERRATA_CONTROLADA_CONTRATO_LP_FARKAS.md): consolida a matriz dos Cadernos 068–071, fixa proposta de target, statement_version, campos, integrity, gramática racional, extensões e precedência.
 
 **Estado:** proposta documental ainda não aprovada nem congelada. Serialização, digest, limites de recursos, parser, implementação e testes permanecem pendentes. Fórmulas 001–122 preservadas.
+
+## Caderno 073 — Revisão adversarial da errata LP/Farkas
+
+- [Caderno 073 — Revisão adversarial da errata LP/Farkas 072](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_073_REVISAO_ADVERSARIAL_ERRATA_LP_FARKAS.md): revisão documental que registra 13 achados sobre dependência estrutural de dual_y, limites de recursos, tipagem lexical, canonicalização, precedência, taxonomia de estados, fronteiras matemáticas, proveniência e casos degenerados.
+
+**Estado:** revisão documental; nenhum achado foi confirmado por execução de software. O contrato 068/072 permanece não aprovado e não congelado; parser, digest, testes e verificador não implementados. Fórmulas 001–122 preservadas.
