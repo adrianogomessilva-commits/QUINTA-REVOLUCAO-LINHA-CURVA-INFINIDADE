@@ -387,3 +387,12 @@ Define frações canônicas como cadeias, estrutura de pacote, conferência exat
 Converte a especificação do Caderno 058 em protocolo por camadas. Congela fixtures algébricas para ótimo LP exato, gap positivo, inviabilidade por Farkas e certificados primal/dual inválidos; fixa gramática racional canônica, matriz de conformidade, testes adversariais e ordem de verificação.
 
 **Estado:** especificação e resultados esperados deduzidos algebricamente; PROT1–PROT16 propostos, não executados. Sem parser, verificador, hash implementado, benchmark ou validação computacional. Fórmulas 001–122 preservadas.
+
+
+## Caderno 060 — Aritmética racional exata
+
+- [Caderno 060 — Aritmética racional exata e obrigações do núcleo numérico](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_060_ARITMETICA_RACIONAL_EXATA.md)
+
+Especifica representação interna canônica, normalização, adição, subtração, multiplicação, divisão, comparação exata, controle de crescimento de inteiros e integração com o verificador LP. Inclui doze casos algébricos de referência e propriedades que a implementação deverá testar.
+
+**Estado:** especificação e resultados esperados deduzidos algebricamente; RAT1–RAT12 e testes de propriedades não executados. Sem código, benchmark ou validação computacional. Fórmulas 001–122 preservadas.
