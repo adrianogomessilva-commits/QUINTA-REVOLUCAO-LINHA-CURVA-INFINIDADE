@@ -133,3 +133,10 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 030](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_030_DIFERENCA_ESTRUTURAL_RUIDO_EQUIVALENCIA.md): separa diferença observada de diferença estrutural, explicita perturbações de medição, equivalência prática e critérios P/A/U/NA.
 
 **Estado:** formalização metodológica; testes E1–E10 ainda não executados; sem validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 031 — Regra de decisão entre diferença relevante, equivalência prática e indeterminação
+
+- [Caderno 031](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_031_REGRA_DECISAO_DIFERENCA_EQUIVALENCIA_INDETERMINACAO.md): regra de três zonas para diferença relevante, equivalência prática e indeterminação, com cuidados de potência, dependência, multiplicidade e análise sequencial.
+
+**Estado:** especificação metodológica; testes DIF1–DIF10 ainda não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
