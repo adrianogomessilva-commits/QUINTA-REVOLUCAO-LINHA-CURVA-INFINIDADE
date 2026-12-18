@@ -931,3 +931,14 @@ Foram propostos doze fixtures F098-01 a F098-12, não executados. A escolha da p
 **Estado real:** proposta documental não aprovada, não congelada e não implementada. Transporte/framing concreto, núcleo bootstrap, valores e unidades de recursos, escolha A/B, tabela completa de precedência, identidade do runtime, gramática JSON versionada e governança permanecem pendentes. Não houve implementação, execução de testes, fuzzing, comparação diferencial, validação computacional ou auditoria independente. Fórmulas 001–122, Cadernos 001–097 e condições matemáticas LP/Farkas preservados.
 
 **Próxima etapa:** Caderno 099 — revisão adversarial do Caderno 098.
+
+
+## Continuidade técnica — Caderno 099
+
+Foi acrescentado o [Caderno Técnico Experimental 099 — Revisão adversarial do Caderno 098](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_099_REVISAO_ADVERSARIAL_CADERNO_098.md). A revisão documental registra dez achados (sete P0 e três P1): (A099-01) END_OF_MESSAGE sem prova de completude definida; (A099-02) precedência entre comprimento maior que B e erro sintático parcial; (A099-03) ordenação/atomicidade de eventos e chunks; (A099-04) identidade e autenticidade do bootstrap; (A099-05) igualdade de chaves e colisões de hash; (A099-06) pontos normativos de contagem dos recursos; (A099-07) esgotamento local sem regra administrativa reproduzível; (A099-08) gramática e estado lexical incremental; (A099-09) evidência e transições do vetor de maturidade; e (A099-10) linguagem que pode sugerir resolução integral.
+
+Foram propostos dez fixtures adversariais, não executados. A política A/B de duplicatas permanece pendente de decisão explícita do autor.
+
+**Estado real:** revisão documental, sem implementação, execução de testes, fuzzing, benchmark, comparação diferencial, autenticação/atestação, auditoria independente ou congelamento. O Caderno 098 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas.
+
+**Próxima etapa:** Caderno 100 — errata controlada para os achados A099-01 a A099-10.
