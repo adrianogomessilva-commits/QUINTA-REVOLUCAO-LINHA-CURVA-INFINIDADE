@@ -88,7 +88,7 @@ Para \(c>0\), minimizar \(cz+dx+e\) usa esse limite inferior. O limite da relaxa
 \[
 L_{\mathrm{raiz}}=
 \begin{cases}
-e-1,& |d|\le2c,\\[4pt]
+e-c,& |d|\le2c,\\[4pt]
 e+c-d,& d>2c,\\[4pt]
 e+c+d,& d<-2c.
 \end{cases}
