@@ -813,3 +813,13 @@ A conta escalar A=[1], b=[1], c=[0], z=[1], y=[1] foi conferida manualmente: pri
 - **Prioridade:** P0 para A085-03 a A085-06; P1 para A085-01, A085-02 e A085-07.
 - **Estado:** revisão documental, sem testes computacionais; contrato não pronto para congelamento ou implementação interoperável.
 - **Próxima etapa:** Caderno 086 — errata controlada para A085-01 a A085-07.
+
+## 7. Continuidade — Caderno Técnico Experimental 086
+
+Foi acrescentado o [Caderno 086 — Errata controlada para correção dos achados 085](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_086_ERRATA_CONTROLADA_CORRECAO_ACHADOS_085.md), em resposta documental a A085-01 a A085-07. A proposta fecha melhor a gramática lexical de schema_id e target; exige strings JSON decodificadas como sequências de valores escalares Unicode; especifica parser genérico streaming com stack limitada, detecção de chaves duplicadas por objeto e sem árvore completa obrigatória; fixa igualdade exata de chaves após decodificação, sem normalização Unicode; propõe perfil de recursos local, identificável e versionado, selecionado deterministicamente pelo verificador; e define diagnóstico de limites com offset, estado lexical, contador, máximo e primeira evidência.
+
+A reconferência documental preserva os quatro pares claim/certificate e as condições matemáticas primal, dual e Farkas do Caderno 072. Não houve alteração de fórmulas ou condições matemáticas.
+
+**Estado real:** errata documental proposta, não aprovada, não congelada e não implementada. O perfil concreto, seus valores máximos e método de medição continuam pendentes. Nenhum parser, fixture, teste automatizado, fuzzing, benchmark, auditoria independente ou validação computacional foi executado. Fórmulas 001–122 e Cadernos 001–085 permanecem preservados.
+
+**Próxima etapa:** Caderno 087 — revisão adversarial do Caderno 086.
