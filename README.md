@@ -575,3 +575,9 @@ O [Caderno Técnico Experimental 086](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_E
 O [Caderno Técnico Experimental 087](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_087_REVISAO_ADVERSARIAL_CADERNO_086.md) revisa adversarialmente o Caderno 086 e registra seis achados sobre exemplo lexical contraditório, identidade reproduzível do perfil de recursos, orçamento de memória e custo da detecção de chaves duplicadas, offsets e primeira evidência, regex auxiliar e classificação de perfil incompatível.
 
 **Estado:** revisão documental, sem testes computacionais. O Caderno 086 requer errata controlada. Fórmulas 001–122 e Cadernos 001–086 preservados. Próxima etapa: Caderno 088 — errata controlada.
+
+## Continuidade técnica — Caderno 088
+
+O [Caderno Técnico Experimental 088](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_088_ERRATA_CONTROLADA_CORRECAO_ACHADOS_087.md) apresenta errata controlada proposta para os seis achados do Caderno 087: corrige o exemplo schema_id; define regras de registro imutável/versionado dos perfis; amplia os requisitos de orçamento da detecção de chaves duplicadas; fixa convenções de offsets e eventos lógicos; retira regex auxiliar da referência normativa; e propõe E0 para classificar perfil local incompatível sem atribuir falha matemática ao pacote.
+
+**Estado:** proposta documental não aprovada, não congelada e não implementada. Registro concreto, identificação de conteúdo, limites numéricos, fixtures e testes permanecem pendentes. Fórmulas 001–122 e Cadernos 001–087 preservados. Próxima etapa: Caderno 089 — revisão adversarial.
