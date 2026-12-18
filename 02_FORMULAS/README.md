@@ -602,3 +602,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 093 — Revisão adversarial do Caderno 092](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_093_REVISAO_ADVERSARIAL_CADERNO_092.md): registra oito achados sobre limites de bootstrap anteriores a E0b, snapshot imutável de configuração, BOM UTF-8, precedência byte a byte, igualdade Unicode, buffers de recepção, governança de perfis e preservação do fluxo histórico.
 
 **Estado:** revisão documental adversarial; cinco achados P0 e três P1. Condições matemáticas e catálogo do Caderno 072 preservados. Sem implementação, parser, fixtures executados, testes, fuzzing, benchmark ou validação computacional. O Caderno 092 requer errata controlada. Fórmulas 001–122 e Cadernos 001–092 preservados. Próxima etapa: Caderno 094 — errata controlada.
+
+
+## Caderno Técnico Experimental 094 — Errata controlada para correção dos achados 093
+
+- [Caderno 094 — Errata controlada para correção dos achados 093](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_094_ERRATA_CONTROLADA_CORRECAO_ACHADOS_093.md): propõe perfis separados de bootstrap e semânticos, snapshot lógico imutável, rejeição de BOM inicial, offsets byte a byte, igualdade Unicode exata, governança de perfis e preservação separada da mensagem bruta e do prefixo consumido.
+
+**Estado:** proposta documental não aprovada, não congelada e não implementada. Valores dos perfis, identidade criptográfica, governança, parser, fixtures e testes continuam pendentes. Nenhum teste computacional foi executado. Fórmulas 001–122 e Cadernos 001–093 preservados. Próxima etapa: Caderno 095 — revisão adversarial.
