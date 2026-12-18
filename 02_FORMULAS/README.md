@@ -315,3 +315,12 @@ Formaliza \(L(a,b)=\min\{q(a),q(b),q(m)-Ah^2/4\}\), sob \(\alpha<0,\gamma<0\), r
 Define \(E_i=Ah_i^2/4\) como cota de erro local na classe quadrática convexa especificada. A seleção híbrida prioriza o menor \(L_i\) e usa \(E_i\) e \(h_i\) como desempates. Sob cobertura e limites válidos, o limite global não diminui, a incumbente não aumenta e o gap não cresce.
 
 **Estado:** deduções analíticas; HYB1–HYB12 propostos, não executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno 053 — Curvatura incerta e cota robusta
+
+- [Caderno 053 — Curvatura incerta: cota local robusta e separação das fontes de incerteza](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_053_CURVATURA_INCERTA_COTA_ROBUSTA.md)
+
+Para \(q_A(x)=Ax^2+Dx+C\), \(A\in[A_-,A_+]\), \(A_->0\), D e C fixos, deriva \(\underline L_i=\min_{A\in[A_-,A_+]}L_i(A)\), calculável avaliando os extremos de A, e \(0\le q_{i,\mathrm{rob}}^*-\underline L_i\le A_+h_i^2/4\). A garantia é para \(\min_A\min_x q_A(x)\), não para \(\min_x\max_A q_A(x)\).
+
+**Estado:** deduções condicionais; CUR1–CUR12 propostos, não executados.
