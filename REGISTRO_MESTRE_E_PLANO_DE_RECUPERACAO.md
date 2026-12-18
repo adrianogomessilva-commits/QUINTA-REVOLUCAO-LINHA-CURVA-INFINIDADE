@@ -201,3 +201,12 @@ Foi acrescentado o [Caderno 020 — Taxonomia, ordenação e comparabilidade das
 O documento estabelece um descritor mínimo para cada escala e separa três conceitos: ordem, distância e comparabilidade. Reconhece que algumas escalas podem formar apenas uma ordem parcial ou permanecer incomparáveis; portanto, não se deve forçar uma sequência total para preencher os índices das Fórmulas 119–121. Também especifica requisitos de comparabilidade das intensidades para as Fórmulas 120 e 122.
 
 **Limite:** especificação conceitual e metodológica; exemplos ilustrativos, sem novos cálculos, testes executados ou validação empírica. Nenhuma fórmula foi criada, alterada ou renumerada.
+
+
+## 16. Identidade da característica e manifestação multiescalar — Caderno 021
+
+Foi acrescentado o [Caderno 021 — Identidade da característica e manifestação multiescalar](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_021_IDENTIDADE_CARACTERISTICA_E_MANIFESTACAO_MULTIESCALAR.md).
+
+O documento separa identidade conceitual, manifestação observável, indicador, método, contexto e incerteza. Apresenta quatro hipóteses investigáveis: identidade estável com manifestações distintas; mudança de identidade; artefato de medição; e indeterminação. Introduz um esquema exploratório de observação e um mapeamento entre indicadores, com glossário e limites explícitos. Relaciona esses critérios às Fórmulas 119–122.
+
+**Limite:** estrutura conceitual e protocolo proposto; nenhum conjunto sintético foi gerado e nenhum teste ou validação empírica foi executado. Nenhuma fórmula numerada foi criada, alterada ou renumerada.
