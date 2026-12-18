@@ -38,3 +38,9 @@ As ideias, propostas e direção da pesquisa são atribuídas a **Adriano Gomes 
 
 ## Aviso
 Material exploratório e educacional. A publicação aberta permite leitura e reutilização pública conforme as condições aplicáveis do GitHub; não inclua senhas, tokens, dados pessoais ou conteúdo privado.
+
+## Avanço mais recente — Fórmulas 119–120
+- [Fórmulas 119–120](02_FORMULAS/FORMULAS_119_120.md): perfil multiescalar da relação entre duas características e comparação de sua intensidade, orientação e configuração quando reaparece.
+- [Comparação científica e plano de validação](04_REVISOES_E_VALIDACOES/COMPARACAO_CIENTIFICA_E_PLANO_DE_VALIDACAO_119_120.md): comparação preliminar com métodos existentes, benefícios, riscos e proposta de testes em diferentes domínios.
+
+**Estado:** as fórmulas foram formalizadas como propostas metodológicas; ainda não foram validadas empiricamente. A análise de literatura é preliminar, não uma revisão sistemática nem uma afirmação de ineditismo.
