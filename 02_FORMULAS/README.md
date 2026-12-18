@@ -191,3 +191,12 @@ Especializa a avaliação universal do Caderno 037 a conjuntos finitos explicita
 Estende a avaliação universal a domínios contínuos. Sob domínio compacto e funções contínuas, demonstra condições exatas por extremos globais para P+, P− e A. Distingue esses resultados de domínios não compactos e de limites numéricos externos; especifica subdivisão/branch-and-bound conservador, perfil de regiões e tratamento de casos não certificados.
 
 **Estado:** formalização condicional e exemplos analíticos; CONT1–CONT12 propostos, não executados; sem implementação, otimização numérica, aritmética intervalar, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 040 — Certificação poliedral por programação linear
+
+- [Caderno 040 — Certificação poliedral por programação linear](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_040_CERTIFICACAO_POLIEDRAL_LP.md)
+
+Especializa o oráculo contínuo a conjuntos poliedrais compactos e funções afins. Reduz P+, P− e A a quatro mínimos de funções afins e apresenta um certificado dual de limite inferior verificável. Explicita as hipóteses de não vacuidade, limitação, domínio válido e precisão exata/controlada.
+
+**Estado:** formalização matemática e exemplo racional resolvido analiticamente; LP1–LP12 propostos, não executados; nenhum solver, benchmark ou validação empírica executados. Fórmulas 001–122 preservadas.
