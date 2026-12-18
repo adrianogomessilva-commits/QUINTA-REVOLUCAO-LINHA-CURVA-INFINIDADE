@@ -352,3 +352,12 @@ Estende a análise a conjuntos compactos convexos de parâmetros, inclusive com 
 Define como propagar intervalos certificados nas consultas locais, no limite de curvatura, nas incumbentes e no gap global. Distingue limites duais, candidatos viáveis, aproximações numéricas e certificados verificáveis. Inclui regra para bloquear encerramento quando o gap é negativo ou quando falta algum certificado.
 
 **Estado:** formalização condicional e exemplo aritmético; INT1–INT12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica.
+
+
+## Caderno 057 — Certificados matemáticos independentes do solver
+
+- [Caderno 057 — Certificados matemáticos verificáveis independentemente do solver](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_057_CERTIFICADOS_INDEPENDENTES_SOLVER.md)
+
+Formaliza certificados primal-duais para programação linear, demonstra a dualidade fraca e a certificação de ótimo por igualdade dos objetivos. Inclui exemplo racional verificável à mão, regras de aritmética exata e conexão com as consultas lineares dos Cadernos 055–056. Delimita a extensão a conjuntos convexos não poliedrais: certificados cônicos exigem tratamento próprio.
+
+**Estado:** demonstrações algébricas e exemplo racional; VER1–VER12 propostos, não executados; sem implementação de solver/verificador, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–056 preservados.
