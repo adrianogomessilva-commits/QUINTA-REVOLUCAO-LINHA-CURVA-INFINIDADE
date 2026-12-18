@@ -800,3 +800,9 @@ A conta escalar A=[1], b=[1], c=[0], z=[1], y=[1] foi conferida manualmente: pri
 - **Prioridade:** P0 para A083-01, A083-02, A083-04 e A083-06; P1 para A083-03 e A083-05.
 - **Estado:** revisão documental; sem parser, fixtures, testes, fuzzing ou validação computacional. O contrato não está pronto para congelamento.
 - **Próxima etapa:** Caderno 084 — errata controlada para A083-01 a A083-06.
+
+## 5. Continuidade — Caderno Técnico 084
+
+- **Caderno 084:** [Errata controlada para correção dos achados 083](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_084_ERRATA_CONTROLADA_CORRECAO_ACHADOS_083.md). Responde A083-01 a A083-06. Decide que P1 valida sintaticamente o JSON completo e que P3 interrompe somente a validação semântica específica de schema não suportado; fixa classificação determinística do bootstrap; propõe gramática lexical ASCII; define unidades e pontos de medição dos recursos; reserva REJECTED_DIMENSION_MISMATCH a divergências comprovadas em P9 e REJECTED_MALFORMED a invariantes estruturais inválidos em P10; proíbe globalmente chaves duplicadas.
+- **Estado:** errata documental proposta, ainda não aprovada/congelada. Os valores máximos do perfil de recursos, a tabela normativa de tokens e o método de medição de memória continuam pendentes. Sem implementação ou testes computacionais.
+- **Próxima etapa:** Caderno 085 — revisão adversarial do Caderno 084.
