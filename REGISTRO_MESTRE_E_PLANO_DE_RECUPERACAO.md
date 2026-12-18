@@ -715,3 +715,9 @@ Foi publicado o [Caderno 072 — Errata controlada proposta para consolidação 
 Foi acrescentado o [Caderno 073 — Revisão adversarial da errata LP/Farkas 072](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_073_REVISAO_ADVERSARIAL_ERRATA_LP_FARKAS.md). A revisão documental registrou 13 achados, reexaminou as convenções primal-dual e Farkas e identificou bloqueios para congelamento: limites operacionais concretos, gramática lexical completa, serialização/canonicalização, precedência determinística, taxonomia de estados, cobertura de fronteiras e semântica dos resultados.
 
 **Estado:** análise documental; sem parser, serializador, digest, verificador, testes automatizados, fuzzing, benchmark ou revisão independente. A errata 072 permanece proposta, não aprovada nem congelada. Fórmulas 001–122 preservadas.
+
+## Continuidade — Caderno Técnico Experimental 074
+
+Foi acrescentado o [Caderno 074 — Matriz de decisão dos estados, erros e precedência do verificador LP/Farkas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_074_MATRIZ_DECISAO_ESTADOS_ERROS_PRECEDENCIA.md). O documento propõe fases determinísticas P0–P11, critérios para os estados de saída, distinção entre incompatibilidade do pacote e limitação da implementação, textos autorizados para cada conclusão, política estrita de campos e 20 fixtures adicionais.
+
+**Estado:** proposta documental; não aprovada nem congelada. Limites numéricos por perfil, gramática byte a byte, canonicalização, parser, digest, verificador, testes e revisão independente permanecem pendentes. Os fixtures são esperados propostos, não executados. Fórmulas 001–122 preservadas.
