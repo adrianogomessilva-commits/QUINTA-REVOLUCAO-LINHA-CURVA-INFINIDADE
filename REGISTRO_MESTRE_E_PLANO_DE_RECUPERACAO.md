@@ -767,3 +767,12 @@ Foi acrescentado o [Caderno 079](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERI
 O Caderno 079 não corrige silenciosamente o Caderno 078. As correções deverão ocorrer por errata controlada posterior. As condições matemáticas primal, dual, limite e Farkas não foram alteradas nesta revisão.
 
 **Estado:** revisão documental, sem implementação, execução de fixtures, testes automatizados ou validação computacional. Fórmulas 001–122 e Cadernos 001–078 preservados.
+
+
+## Continuidade — Caderno Técnico Experimental 080
+
+Foi acrescentado o [Caderno 080](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_080_ERRATA_CONTROLADA_CORRECAO_ACHADOS_079.md), proposta de errata controlada para responder aos oito achados A079-01 a A079-08. O documento reproduz o catálogo statement_version já registrado no Caderno 072, completa a matriz positiva, corrige a ordem de bootstrap e seleção de schema (P0–P12), estabelece uma tabela única de primeira falha terminal, separa integrity malformado de valores/mecanismos não suportados, corrige a representação textual das condições primal/dual/limite/Farkas e especifica D080-01 com primal viável e dual_y estruturalmente válido, porém matematicamente inviável para o claim primal.
+
+**Estado real:** revisão e correção documental; conferência algébrica simples do exemplo D080-01. D080-01 a D080-10 não foram executados. Não houve implementação, parser, serializador, digest, testes automatizados, fuzzing, benchmark, revisão independente ou validação computacional. A proposta não está aprovada nem congelada. Fórmulas 001–122 e Cadernos 001–079 permanecem preservados; nenhuma fórmula principal foi criada ou renumerada.
+
+**Próxima etapa:** revisão adversarial do Caderno 080, a ser registrada no Caderno 081.
