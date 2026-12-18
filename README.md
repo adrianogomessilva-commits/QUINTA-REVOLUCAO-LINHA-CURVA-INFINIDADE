@@ -607,3 +607,10 @@ Foi acrescentado o [Caderno Técnico Experimental 091](04_REVISOES_E_VALIDACOES/
 Foi acrescentado o [Caderno Técnico Experimental 092](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_092_ERRATA_CONTROLADA_CORRECAO_ACHADOS_091.md), errata controlada documental proposta para os oito achados do Caderno 091. O documento esclarece a sequência de fases, separa estados administrativos do catálogo matemático, delimita a eventual política de pesquisa, distingue níveis de reprodução histórica, especifica a unidade de bytes e organiza a máquina de parsing/duplicatas, sem alterar as condições matemáticas LP/Farkas.
 
 **Estado:** proposta não aprovada, não congelada e não implementada. Valores de recursos, relatório, matriz completa, máquina de estados e testes permanecem pendentes. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 093.
+
+
+## Continuidade técnica — Caderno 093
+
+Foi acrescentado o [Caderno Técnico Experimental 093](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_093_REVISAO_ADVERSARIAL_CADERNO_092.md), revisão adversarial documental do Caderno 092. Foram registrados oito achados sobre bootstrap, configuração imutável, BOM, limites de bytes, Unicode, buffers, governança de perfis e reprodução histórica.
+
+**Estado:** cinco achados P0 e três P1; sem implementação ou testes computacionais. O catálogo matemático e as condições LP/Farkas do Caderno 072 permanecem preservados. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 094.
