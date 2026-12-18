@@ -94,28 +94,14 @@ Para cada sequência:
 
 ## 5. Resultado
 
-<box>
-  <title size="2xl" color="success" tabularNums>1.398.100</title>
-  <text color="secondary" weight="medium">sequências testadas</text>
-  <grid columns={2} gap={3}>
-    <grid-item>
-      <title size="xl" tabularNums>0</title>
-      <caption>Divergências entre guloso e busca exaustiva</caption>
-    </grid-item>
-    <grid-item>
-      <title size="xl" tabularNums>213.600</title>
-      <caption>Candidatos contínuos gerados ao longo dos testes</caption>
-    </grid-item>
-    <grid-item>
-      <title size="xl" tabularNums>201.994</title>
-      <caption>Intervalos selecionados, somados entre as sequências</caption>
-    </grid-item>
-    <grid-item>
-      <title size="xl" tabularNums>6.126</title>
-      <caption>Sequências em que foram selecionados pelo menos dois episódios</caption>
-    </grid-item>
-  </grid>
-</box>
+### 1.398.100 sequências testadas
+
+<grid columns={2} gap={3}>
+    **0** — Divergências entre guloso e busca exaustiva
+    **213.600** — Candidatos contínuos gerados ao longo dos testes
+    **201.994** — Intervalos selecionados, somados entre as sequências
+    **6.126** — Sequências em que foram selecionados pelo menos dois episódios
+
 
 | Comprimento m | Sequências examinadas | Candidatos gerados | Episódios selecionados | Sequências com 2+ candidatos | Sequências com 2+ selecionados |
 |---:|---:|---:|---:|---:|---:|
