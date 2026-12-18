@@ -97,3 +97,10 @@ Apresenta cinco oráculos exatos: observação perfeita, transformação bijetiv
 - [Caderno 027 — Preservação, transformação, perda e indeterminação](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_027_PRESERVACAO_TRANSFORMACAO_PERDA_INDETERMINACAO.md)
 
 Diferencia preservação relativa a uma tarefa, transformação reversível, perda relativa à tarefa e indeterminação; apresenta matriz de diagnóstico, ficha mínima, oito testes propostos e critérios de falha. Especificação metodológica; testes ainda não executados, sem simulação ou validação empírica. Nenhuma fórmula numerada foi criada ou alterada.
+
+
+
+## Caderno 028 — Distinguibilidade e recuperação entre escalas
+- [Caderno 028 — Distinguibilidade e recuperação de características entre escalas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_028_DISTINGUIBILIDADE_ENTRE_ESCALAS.md) | Formalização matemática preliminar: indistinguibilidade como relação de equivalência; comparação de escalas por refinamento de partições; observação conjunta; critério necessário e suficiente para recuperação exata de uma tarefa; exemplos de escalas incomparáveis. Proposições demonstradas sob modelo determinístico; testes computacionais e validação empírica pendentes.
+
+**Integridade:** nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
