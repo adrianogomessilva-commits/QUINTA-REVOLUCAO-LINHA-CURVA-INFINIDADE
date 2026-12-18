@@ -873,3 +873,10 @@ O [Caderno Técnico Experimental 091](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_E
 O [Caderno Técnico Experimental 092](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_092_ERRATA_CONTROLADA_CORRECAO_ACHADOS_091.md) apresenta errata controlada proposta para os oito achados do Caderno 091. Explicita a sequência E0a/P0–P3/E0b/P4–P12; mantém estados de execução fora do catálogo matemático 072; estabelece limites de uso para eventual modo permissivo sem decidir pelo autor; distingue inspeção documental, reprodução matemática e reprodução de execução; define a unidade e a fronteira de contagem dos bytes; organiza parsing incremental, Unicode e duplicatas; e preserva integralmente a matriz matemática LP/Farkas.
 
 **Estado:** proposta documental não aprovada, não congelada e não implementada. Valores de recursos, schema de relatório, matriz completa de estados, máquina de estados do parser, fixtures e testes permanecem pendentes. Nenhum teste computacional foi executado. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 093 — revisão adversarial.
+
+
+## Continuidade técnica — Caderno 093
+
+O [Caderno Técnico Experimental 093](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_093_REVISAO_ADVERSARIAL_CADERNO_092.md) revisa adversarialmente o Caderno 092 e registra oito achados: perfil mínimo de bootstrap antes de E0b; snapshot imutável da configuração; regra para BOM UTF-8; precedência e offsets independentes de buffers; semântica de igualdade Unicode; contagem de bytes oferecidos/aceitos; governança dos perfis; e preservação do fluxo histórico original.
+
+**Estado:** revisão documental, com cinco achados P0 e três P1. Nenhuma condição matemática ou estado do Caderno 072 foi alterado. Não houve implementação, testes ou validação computacional. O Caderno 092 requer errata controlada. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 094 — errata controlada.
