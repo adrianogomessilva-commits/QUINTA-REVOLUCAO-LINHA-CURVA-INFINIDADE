@@ -644,3 +644,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 099 — Revisão adversarial do Caderno 098](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_099_REVISAO_ADVERSARIAL_CADERNO_098.md): registra dez achados (sete P0 e três P1) sobre prova de término da mensagem, precedência entre limite e erro parcial, ordenação de eventos/chunks, identidade do bootstrap, igualdade de chaves e colisões de hash, contadores de recursos, limites locais, Unicode incremental e evidência de maturidade.
 
 **Estado:** revisão documental adversarial; fixtures propostos, não executados. Sem implementação, testes, fuzzing, comparação diferencial, validação computacional ou auditoria independente. O Caderno 098 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 100 — errata controlada.
+
+
+## Caderno Técnico Experimental 100 — Errata controlada para os achados 099
+
+- [Caderno 100 — Errata controlada para os achados do Caderno 099](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_100_ERRATA_CONTROLADA_ACHADOS_099.md): distingue evento de término observado, framing validado e origem autenticada; separa validade do prefixo, completude, orçamento B e veredito; propõe sequência ordenada de eventos e invariância à fragmentação; diferencia versão, digest, assinatura e rollback; especifica comparação integral de nomes; organiza contadores; separa limites locais de resultados do pacote; e define evidências de maturidade.
+
+**Estado:** proposta documental parcial, não aprovada, não congelada e não implementada. Protocolo de framing, precedência formal no Caderno 072, raiz de confiança, decisão A/B de duplicatas, valores de recursos, gramática versionada e governança permanecem pendentes. Dez fixtures propostos, não executados. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 101 — revisão adversarial.
