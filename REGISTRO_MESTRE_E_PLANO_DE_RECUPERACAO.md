@@ -953,3 +953,14 @@ Foram propostos dez fixtures F100-01 a F100-10, não executados. A escolha A/B p
 **Estado real:** proposta documental parcial, não aprovada, não congelada e não implementada. Não houve implementação, execução de testes, fuzzing, benchmark, comparação diferencial, autenticação do bootstrap, auditoria independente ou validação computacional. Permanecem bloqueados: framing concreto; precedência formal e harmonização com Caderno 072; raiz de confiança; escolha A/B; valores/unidades finais de recursos; gramática JSON/Unicode versionada; schema administrativo; governança. Fórmulas 001–122 e Cadernos 001–099 preservados.
 
 **Próxima etapa:** Caderno 101 — revisão adversarial do Caderno 100.
+
+
+## Continuidade técnica — Caderno 101
+
+Foi acrescentado o [Caderno Técnico Experimental 101 — Revisão adversarial do Caderno 100](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_101_REVISAO_ADVERSARIAL_CADERNO_100.md). A revisão documental registra dez achados (sete P0 e três P1): (A101-01) níveis de evidência de framing sem critérios objetivos; (A101-02) matriz P/C/L/V incompleta e ambígua; (A101-03) sequência de eventos sem contrato de offsets, identidade e recuperação; (A101-04) bootstrap sem modelo de ameaça; (A101-05) governança/status histórico da regra global de duplicatas do Caderno 084 não confirmado; (A101-06) contadores sem semântica precisa de fechamento e rollback; (A101-07) relatório sem política de privacidade/integridade; (A101-08) máquina lexical sem gramática JSON estrutural completa; (A101-09) proveniência e independência sem critérios verificáveis; e (A101-10) critérios de saída por achado ausentes.
+
+Foram propostos dez fixtures adversariais, não executados.
+
+**Estado real:** revisão documental, sem implementação, execução de testes, fuzzing, benchmark, comparação diferencial, modelo de ameaça formal, autenticação, auditoria independente ou congelamento. O Caderno 100 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas.
+
+**Próxima etapa:** Caderno 102 — errata controlada para os achados A101-01 a A101-10.
