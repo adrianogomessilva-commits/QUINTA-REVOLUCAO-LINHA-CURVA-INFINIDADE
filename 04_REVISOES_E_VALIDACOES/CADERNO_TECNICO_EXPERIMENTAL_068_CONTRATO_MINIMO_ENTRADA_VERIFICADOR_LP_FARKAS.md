@@ -309,3 +309,8 @@ Não avançar à implementação enquanto houver ambiguidade material no contrat
 O Caderno 071 apresenta uma matriz proposta de compatibilidade entre claim, certificate_type, campos, verificações e resultados. A matriz preserva os quatro claims e os dois tipos de certificado desta versão. Para PRIMAL_FEASIBILITY, mantém LP_PRIMAL_DUAL por compatibilidade com o esquema atual, mas limita a conclusão a Az=b e z≥0; dual_y é estruturalmente exigido, porém não é usado para inferir viabilidade dual ou otimalidade. Para OPTIMALITY, gap positivo resulta em rejeição matemática do claim, sem rebaixamento automático. Combinações não listadas são rejeitadas.
 
 Este complemento não altera silenciosamente o contrato normativo original. Os critérios do Caderno 071 aguardam aprovação e incorporação por errata versionada. Até lá, o Caderno 068 permanece rascunho documental, não congelado para implementação. Ver [Caderno 071](CADERNO_TECNICO_EXPERIMENTAL_071_MATRIZ_COMPATIBILIDADE_CLAIM_CERTIFICATE_RESULTADO.md).
+
+
+## Errata controlada proposta — Caderno 072
+
+O [Caderno 072](CADERNO_TECNICO_EXPERIMENTAL_072_ERRATA_CONTROLADA_CONTRATO_LP_FARKAS.md) consolida uma proposta de revisão deste contrato. Ele harmoniza statement_version e target, mantém LP_PRIMAL_DUAL para PRIMAL_FEASIBILITY com avaliação matemática exclusivamente primal, fixa integrity em NOT_PROVIDED / UNSPECIFIED / null enquanto não houver mecanismo operacional, remove extensions da proposta estrita, incorpora gramática racional e define precedência determinística. Não sobrescreve retroativamente esta versão nem a declara congelada. A proposta depende de aprovação e dos itens ainda abertos no Caderno 072.
