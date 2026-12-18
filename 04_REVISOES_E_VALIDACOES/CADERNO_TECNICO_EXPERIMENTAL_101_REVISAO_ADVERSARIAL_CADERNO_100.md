@@ -1,7 +1,9 @@
 # Caderno Técnico Experimental 101 — Revisão adversarial do Caderno 100
 
 **Projeto:** GENIALIDADE — QUINTA REVOLUÇÃO | Linha/Curva da Infinitude  
-**Criador, autor e proponente:** Adriano Gomes da Silva  
+**Criador, autor e proponente:** Adriano Gomes Da Silva  
+**Local de início:** São Paulo, Brasil  
+**Data e hora de início:** 16 de dezembro de 2026, às 09h49min12s (horário de Brasília, UTC−3)  
 **Apoio à pesquisa, organização e formalização:** ChatGPT (GPT-6)  
 **Natureza:** revisão adversarial documental; não é auditoria independente nem validação computacional  
 **Base:** Cadernos 072, 084, 090–100
