@@ -316,3 +316,12 @@ Deduz um limite inferior local fechado para a classe unidimensional \(\alpha<0,\
 Formaliza a cota local \(E_i=Ah_i^2/4\) para a classe quadrática convexa analisada e uma regra lexicográfica que prioriza o menor limite inferior, usando erro local e largura como desempates. Demonstra monotonicidade do limite global, da incumbente e do gap sob subdivisão válida.
 
 **Estado:** deduções e exemplo racional; HYB1–HYB12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–051 preservados.
+
+
+## Caderno 053 — Curvatura incerta e cota robusta
+
+- [Caderno 053 — Curvatura incerta: cota local robusta e separação das fontes de incerteza](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_053_CURVATURA_INCERTA_COTA_ROBUSTA.md)
+
+Estende a certificação à classe \(q_A(x)=Ax^2+Dx+C\), com \(A\in[A_-,A_+]\), \(A_->0\), e D,C fixos. Deriva o limite local robusto minimizando os candidatos nos extremos do intervalo de A, a cota \(A_+h_i^2/4\), e um gap para o problema conjunto \(\min_A\min_x q_A(x)\). Separa incerteza do modelo, erro de relaxação e tolerância de certificação.
+
+**Estado:** deduções condicionais e exemplo racional; CUR1–CUR12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica.
