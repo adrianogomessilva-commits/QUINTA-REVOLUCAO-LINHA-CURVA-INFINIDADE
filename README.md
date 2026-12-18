@@ -656,3 +656,10 @@ Foi acrescentado o [Caderno Técnico Experimental 098](04_REVISOES_E_VALIDACOES/
 Foi acrescentado o [Caderno Técnico Experimental 099](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_099_REVISAO_ADVERSARIAL_CADERNO_098.md), revisão adversarial documental do Caderno 098. Foram registrados dez achados (sete P0 e três P1) sobre prova de término da mensagem, precedência, ordenação de eventos, identidade do bootstrap, duplicatas/hash, contagem de recursos, limites locais, Unicode incremental e maturidade. Dez fixtures foram propostos, ainda não executados.
 
 **Estado:** revisão documental, sem implementação, testes, fuzzing, comparação diferencial ou validação computacional. O Caderno 098 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 100 — errata controlada.
+
+
+## Continuidade técnica — Caderno 100
+
+Foi acrescentado o [Caderno Técnico Experimental 100](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_100_ERRATA_CONTROLADA_ACHADOS_099.md), proposta documental parcial para os dez achados do Caderno 099. O documento diferencia término observado de framing validado, separa prefixo/completude/orçamento/veredito, propõe invariância à fragmentação, distingue identidade e autenticidade do bootstrap, especifica comparação integral de nomes, organiza contadores e estados de execução e propõe critérios de evidência de maturidade. Dez fixtures foram propostos, ainda não executados.
+
+**Estado:** proposta parcial, não aprovada, não congelada e não implementada. Framing, precedência formal, raiz de confiança, decisão A/B de duplicatas, valores de recursos, gramática versionada e governança permanecem pendentes. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 101 — revisão adversarial.
