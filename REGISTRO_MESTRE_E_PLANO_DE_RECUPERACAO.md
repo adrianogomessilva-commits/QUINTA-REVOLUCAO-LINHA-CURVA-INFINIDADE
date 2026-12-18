@@ -322,3 +322,14 @@ O caderno converte a margem de equivalência do Caderno 030 em uma regra de trê
 O documento separa esses rótulos locais da classificação geral P/A/U/NA, distingue significância estatística de relevância prática e registra cuidados com potência, dependência, multiplicidade e análise sequencial. Inclui dez testes propostos, DIF1–DIF10.
 
 **Limites:** especificação metodológica baseada em inferência por intervalos e testes de equivalência convencionais; DIF1–DIF10 não executados; sem simulação, validação empírica ou revisão bibliográfica sistemática. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 032
+
+Foi acrescentado o [Caderno 032 — Casos analíticos de referência para a regra de três zonas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_032_CASOS_ANALITICOS_REGRA_TRES_ZONAS.md), em continuidade aos Cadernos 030 e 031.
+
+O caderno transforma a regra de três zonas em doze casos analíticos de referência, cobrindo diferença relevante positiva e negativa, equivalência, indeterminação, intervalos que tocam as fronteiras e diferenças estatisticamente distintas de zero que ainda permanecem dentro da margem prática. A direção positiva/negativa foi registrada como metadado de P-diferença, sem criar novos estados gerais nem alterar P/A/U/NA.
+
+Também foram especificadas propriedades de consistência, pseudocódigo de referência, validações de entrada, uma possível extensão futura para margens assimétricas e sete testes REF1–REF7.
+
+**Limites:** os casos são exemplos matemáticos artificiais; implementação e testes REF1–REF7 não foram executados; não houve simulação, revisão bibliográfica sistemática ou validação empírica. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
