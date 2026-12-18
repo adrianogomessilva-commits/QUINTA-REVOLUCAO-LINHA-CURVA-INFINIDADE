@@ -85,3 +85,9 @@ Especifica cenários S1–S9 e seus resultados esperados, separando reparametriz
 - [Caderno 025 — Preservação do conhecimento entre escalas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_025_PRESERVACAO_CONHECIMENTO_ENTRE_ESCALAS.md)
 
 Propõe medir preservação em relação a uma tarefa explícita, por risco esperado e ganho relativo sobre uma estratégia-base. Distingue desempenho para uma tarefa de preservação ontológica da identidade. Inclui seis testes mínimos e comparação com teoria da decisão, estatística suficiente e teoria da informação. Proposta ainda não validada empiricamente; nenhuma fórmula numerada foi criada ou alterada.
+
+
+## Caderno 026 — Oráculos analíticos para preservação do conhecimento
+- [Caderno 026 — Oráculos analíticos para preservação do conhecimento](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_026_ORACULOS_ANALITICOS_PRESERVACAO.md)
+
+Apresenta cinco oráculos exatos: observação perfeita, transformação bijetiva, agregação com perda para uma tarefa, a mesma agregação para uma tarefa diferente e ruído de inversão binária. Resultados derivados analiticamente; simulações ainda não executadas.
