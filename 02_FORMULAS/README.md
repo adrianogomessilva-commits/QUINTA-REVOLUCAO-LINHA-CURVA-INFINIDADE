@@ -482,3 +482,9 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 073 — Revisão adversarial da errata LP/Farkas 072](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_073_REVISAO_ADVERSARIAL_ERRATA_LP_FARKAS.md): revisão documental que registra 13 achados sobre dependência estrutural de dual_y, limites de recursos, tipagem lexical, canonicalização, precedência, taxonomia de estados, fronteiras matemáticas, proveniência e casos degenerados.
 
 **Estado:** revisão documental; nenhum achado foi confirmado por execução de software. O contrato 068/072 permanece não aprovado e não congelado; parser, digest, testes e verificador não implementados. Fórmulas 001–122 preservadas.
+
+## Caderno 074 — Matriz de decisão dos estados e precedência
+
+- [Caderno 074 — Matriz de decisão dos estados, erros e precedência do verificador LP/Farkas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_074_MATRIZ_DECISAO_ESTADOS_ERROS_PRECEDENCIA.md): organiza fases determinísticas de validação, critérios dos estados, distinção entre REJECTED_UNSUPPORTED_SCOPE e NOT_VERIFIED_UNSUPPORTED, textos autorizados para resultados e 20 fixtures adicionais propostos.
+
+**Estado:** proposta documental não aprovada nem congelada. Os limites concretos, gramática byte a byte, canonicalização, parser, digest e verificador continuam pendentes; os 20 fixtures não foram executados. Fórmulas 001–122 preservadas.
