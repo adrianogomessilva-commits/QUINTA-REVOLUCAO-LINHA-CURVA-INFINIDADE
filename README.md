@@ -147,3 +147,10 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 032](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_032_CASOS_ANALITICOS_REGRA_TRES_ZONAS.md): doze casos analíticos, metadado direcional P+/P−, tratamento explícito das fronteiras, propriedades de consistência e plano REF1–REF7.
 
 **Estado:** especificação de referência; testes não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 033 — Demonstração da partição lógica da regra de três zonas
+
+- [Caderno 033](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_033_DEMONSTRACAO_PARTICAO_REGRA_TRES_ZONAS.md): demonstra exclusividade, exaustividade e simetria por inversão do sinal para P+, P−, A e U, sob L≤U e Δ>0.
+
+**Estado:** demonstração algébrica condicional; testes LOG1–LOG7 não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
