@@ -135,3 +135,12 @@ Especifica uma regra de três zonas para contrastes previamente definidos: difer
 
 
 | [Caderno 033](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_033_DEMONSTRACAO_PARTICAO_REGRA_TRES_ZONAS.md) | Demonstra exclusividade, exaustividade e simetria da regra P+/P−/A/U no domínio válido | Demonstração algébrica condicional; testes LOG1–LOG7 não executados |
+
+
+## Caderno 034 — Decisão robusta quando a margem de equivalência é incerta
+
+- [Caderno 034 — Decisão robusta quando a margem de equivalência é incerta](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_034_DECISAO_ROBUSTA_MARGEM_INCERTA.md)
+
+Estende a regra dos Cadernos 031–033 para uma faixa previamente justificada de margens simétricas admissíveis. P+, P− ou A só são mantidos quando a mesma conclusão vale para toda a faixa; caso contrário, a decisão robusta é U. Demonstra condicionalmente as condições de robustez, exclusividade, exaustividade e redução ao caso de margem fixa.
+
+**Estado:** formalização metodológica e demonstrações algébricas condicionais; UNC1–UNC8 propostos, não executados; sem simulação ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
