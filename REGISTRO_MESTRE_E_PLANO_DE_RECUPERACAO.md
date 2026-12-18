@@ -286,3 +286,17 @@ Também demonstra, por exemplos finitos, que escalas podem ser incomparáveis: c
 **Limites:** as proposições são demonstrações matemáticas condicionais ao modelo determinístico especificado. Os testes D1–D8 não foram executados; não houve simulação, validação empírica ou revisão bibliográfica sistemática. A extensão com ruído permanece proposta. Nenhuma fórmula numerada foi criada, alterada ou renumerada; as Fórmulas 001–122 permanecem intactas.
 
 **Próxima prioridade:** implementar oráculos finitos para D1–D4, compará-los aos critérios demonstrados e, em etapa separada, ampliar o modelo para observações probabilísticas e amostras finitas. A execução deve registrar código, testes, ambiente e resultados, sem antecipar aprovação.
+
+
+
+## 24. Distinguibilidade probabilística e amostras finitas — Caderno 029
+
+Foi acrescentado o [Caderno 029 — Distinguibilidade probabilística e amostras finitas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_029_DISTINGUIBILIDADE_PROBABILISTICA_E_AMOSTRAS_FINITAS.md), como extensão do modelo determinístico do Caderno 028.
+
+O documento formaliza a comparação entre distribuições condicionais a dois estados por meio da distância de variação total (TV); registra o erro mínimo de decisão binária sob probabilidades prévias iguais e custos iguais; estende a análise a n observações independentes; e apresenta a desigualdade de processamento, segundo a qual um canal comum não aumenta a TV entre as distribuições.
+
+Inclui exemplo discreto calculado (TV = 0,5; erro ótimo = 0,25 sob as hipóteses declaradas), ligação com indistinguibilidade determinística, oito testes propostos e critérios de falha. O texto ressalta que distribuições diferentes não garantem identificação perfeita em amostras finitas e que dependência entre observações impede aplicar automaticamente o modelo de produto independente.
+
+**Limites:** formalização matemática baseada em resultados estabelecidos e exemplo aritmético; testes P1–P8 não executados; nenhuma simulação, validação empírica ou revisão bibliográfica sistemática realizada. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+**Próxima prioridade:** implementar oráculos discretos para TV, erro ótimo, monotonicidade sob amostras independentes e desigualdade de processamento; depois testar estimação em amostras finitas e cenários dependentes, registrando os limites de cada procedimento.
