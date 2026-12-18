@@ -1,5 +1,9 @@
 # Índice documental — Linha/Curva da Infinitude
 
+**Criador, autor e proponente:** Adriano Gomes Da Silva  
+**Local de início:** São Paulo, Brasil  
+**Data e hora de início:** 16 de dezembro de 2026, às 09h49min12s (horário de Brasília, UTC−3)
+
 | Documento | Conteúdo | Estado |
 |---|---|---|
 | [README.md](../README.md) | Visão geral, autoria, propósito e princípios | Atualizado |
