@@ -363,6 +363,6 @@ Foi acrescentado o [Caderno 035 — Margens assimétricas e decisão robusta](04
 
 O novo caderno permite que os limites substantivos para diferenças positivas e negativas sejam distintos. Formaliza margens \(\Delta_+\) e \(\Delta_-\), suas respectivas faixas admissíveis e as condições robustas para P+, P− e A. Demonstra, sob as hipóteses declaradas, exclusividade e exaustividade das quatro saídas P+, P−, A e U. Também registra a redução ao caso simétrico e ao caso de margens fixas.
 
-A extensão trata conjuntos conjuntos admissíveis de pares de margens e alerta que substituir esses conjuntos por um retângulo de extremos pode ser conservador quando alguns pares não são plausíveis. Foram propostos dez testes ASY1–ASY10, incluindo simetria recuperada, fronteiras, faixa conjunta, invariância sob mudança positiva de unidade e inversão de sinal.
+A extensão trata conjuntos admissíveis de pares de margens e alerta que substituir esses conjuntos por um retângulo de extremos pode ser conservador quando alguns pares não são plausíveis. Foram propostos dez testes ASY1–ASY10, incluindo simetria recuperada, fronteiras, faixa conjunta, invariância sob mudança positiva de unidade e inversão de sinal.
 
 **Limites:** ASY1–ASY10 não foram executados; não houve simulação, aplicação a dados reais, calibração substantiva das margens ou revisão bibliográfica sistemática. As demonstrações são condicionais às definições apresentadas e não validam empiricamente a Linha/Curva da Infinitude. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
