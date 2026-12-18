@@ -12,6 +12,7 @@
 | [Comparação científica e plano de validação 119–120](../04_REVISOES_E_VALIDACOES/COMPARACAO_CIENTIFICA_E_PLANO_DE_VALIDACAO_119_120.md) | Scale-space, redes multicamadas, invariância de medida, MAUP, V&V/UQ e protocolo de comparação | Revisão preliminar; não sistemática |
 | [Programa interdisciplinar](../04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md) | Matriz interdisciplinar, cálculos sintéticos, Fórmula 122 e protocolo progressivo | Plano de pesquisa; exemplos iniciais sintéticos |
 | [Caderno Técnico Experimental 001](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md) | Teste controlado de associação multiescalar, inversão de sinal, P–A–P, ruído e controle nulo | Teste sintético reproduzível; não é validação empírica |
+| [Caderno Técnico Experimental 002](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_002_SENSIBILIDADE_E_EPISODIOS.md) | Sensibilidade a limiares e densidade de escalas; enumeração de triplos e multiplicidade | Teste sintético reproduzível; questões formais em aberto |
 
 ## Regra de integridade
 Não chamar uma reconstrução baseada em resumo de transcrição literal. Quando o registro original for recuperado, conferir e ampliar sem apagar o histórico ou alterar silenciosamente fórmulas anteriores.
