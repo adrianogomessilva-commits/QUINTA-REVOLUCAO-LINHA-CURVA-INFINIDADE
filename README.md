@@ -78,3 +78,9 @@ Os cadernos são registros progressivos de estudo. Os experimentos sintéticos n
 - [Área de reprodução computacional e manifesto experimental](05_REPRODUCAO_COMPUTACIONAL/README.md)
 
 A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecionados e estabelece requisitos para escalas, ausência, comparabilidade e recorrência. Não contém novos cálculos ou validação empírica.
+
+
+## Regra operacional dos estados — Caderno 019
+- [Caderno 019 — Regra operacional dos estados P/A/U/NA e trilha de decisão multiescalar](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_019_REGRA_OPERACIONAL_ESTADOS_E_DECISAO.md): ficha de análise, fluxo de classificação P/A/U/NA, ordenação de escalas, comparabilidade e testes de consistência propostos.
+
+**Estado:** especificação metodológica; não contém nova simulação nem validação empírica.
