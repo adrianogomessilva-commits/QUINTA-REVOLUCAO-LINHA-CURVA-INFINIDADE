@@ -787,3 +787,9 @@ A conta escalar A=[1], b=[1], c=[0], z=[1], y=[1] foi conferida manualmente: pri
 **Estado real:** revisão documental e conferência algébrica manual. Nenhum fixture foi executado; não houve implementação, parser, serialização, digest, testes automatizados, fuzzing, benchmark, auditoria externa ou validação computacional. O Caderno 080 não deve ser congelado. Fórmulas 001–122 e Cadernos 001–080 preservados.
 
 **Próxima etapa:** Caderno 082 — Errata controlada para resolução dos achados A081-01 a A081-08.
+
+## 3. Continuidade — Caderno Técnico 082
+
+- **Caderno 082:** [Errata controlada para correção dos achados 081](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_082_ERRATA_CONTROLADA_CORRECAO_ACHADOS_081.md). Trata documentalmente A081-01 a A081-08: orçamento incremental antes de conversão racional; separação entre limites declarados (P8), contagem observada em fluxo (P9) e materialização/invariantes (P10); bootstrap em `$.schema_id` e `$.schema_version`; parada em P3 para schema desconhecido sem percorrer payload; distinção MALFORMED/UNSUPPORTED_SCOPE; reclassificação de D080-01 como exemplo algébrico ilustrativo; matriz de estados positivos e afirmações autorizadas por claim; precedência determinística entre erro sintático e limite.
+- **Estado:** errata documental proposta, ainda não aprovada/congelada; nenhuma implementação, fixture executado ou teste computacional. A conferência algébrica é ilustrativa.
+- **Próxima etapa:** Caderno 083 — revisão adversarial do Caderno 082.
