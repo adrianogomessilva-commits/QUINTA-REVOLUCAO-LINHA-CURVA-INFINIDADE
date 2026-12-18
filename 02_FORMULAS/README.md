@@ -55,3 +55,9 @@ Especifica condições mínimas para atribuir presença, ausência dentro do pro
 - [Caderno 020 — Taxonomia, ordenação e comparabilidade das escalas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_020_TAXONOMIA_E_ORDENACAO_DAS_ESCALAS.md)
 
 Define descritor mínimo de escala e distingue ordem, distância e comparabilidade; admite ordem parcial e escalas incomparáveis. Especificação metodológica, sem novos cálculos ou validação empírica.
+
+
+## Identidade e manifestação multiescalar — Caderno 021
+- [Caderno 021 — Identidade da característica e manifestação multiescalar](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_021_IDENTIDADE_CARACTERISTICA_E_MANIFESTACAO_MULTIESCALAR.md)
+
+Distingue característica-alvo, manifestação observável e indicador; propõe hipóteses para continuidade, mudança, artefato de medição e indeterminação. Especificação conceitual, sem validação empírica.
