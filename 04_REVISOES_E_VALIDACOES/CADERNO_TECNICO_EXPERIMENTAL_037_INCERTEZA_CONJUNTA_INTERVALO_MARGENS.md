@@ -49,7 +49,7 @@ Quando só se conhecem faixas retangulares, definem-se seus extremos. Quando há
 
 ## 3. Regra robusta por extremos
 
-Se as projeções admissíveis têm extremos finitos, uma regra suficiente e necessária para cada condição universal, baseada nas projeções, é:
+Se as combinações extremas relevantes são admissíveis — como ocorre no produto cartesiano de faixas —, as condições necessárias e suficientes baseadas nas projeções são:
 
 \[
 P_+^{rob}\iff L_{min}>\Delta_{+,max},
