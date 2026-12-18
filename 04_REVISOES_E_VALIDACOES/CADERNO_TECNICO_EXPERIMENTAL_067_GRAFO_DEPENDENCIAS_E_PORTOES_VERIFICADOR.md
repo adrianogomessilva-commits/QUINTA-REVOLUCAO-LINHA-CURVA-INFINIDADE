@@ -175,6 +175,6 @@ Toda alteração deve indicar o nó afetado, os nós descendentes, os testes imp
 
 **Não realizado:** implementação, execução de testes, medição de cobertura, fuzzing, benchmark, comparação independente e validação computacional.
 
-**Continuidade após a publicação do Caderno 068:** a especificação mínima da instância LP/Farkas e do envelope de entrada foi desenvolvida no Caderno 068 como contrato documental proposto. A próxima etapa é revisar e congelar formalmente esse contrato, resolver ambiguidades remanescentes e só depois definir serialização/canonicalização e digest de produção. Parser e verificador continuam bloqueados até a conclusão dessas etapas.
+**Continuidade após os Cadernos 068–069:** o Caderno 068 propôs o contrato mínimo de entrada; a auditoria documental do Caderno 069 identificou ambiguidades e inconsistências que impedem declarar o contrato congelado. A próxima etapa é revisar e incorporar erratas controladas ao Caderno 068, reconciliar os documentos de referência e só então definir serialização/canonicalização e digest de produção. Parser e verificador continuam bloqueados.
 
 Este caderno não cria fórmula principal, não modifica as Fórmulas 001–122 e não declara o verificador validado.
