@@ -480,3 +480,10 @@ Foi acrescentado o [Caderno 045 — Exemplo racional completo: oráculo bilinear
 O documento fornece livro-razão da árvore, valores racionais exatos, glossário e dez testes de referência OR1–OR10.
 
 **Estado:** demonstração algébrica exata no documento; OR1–OR10 ainda não executados automaticamente; sem implementação, solver, benchmark, simulação, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–044 preservados.
+
+
+## Atualização — Caderno Técnico Experimental 046
+
+Foi acrescentado o [Caderno 046 — Família de oráculos racionais: curvatura, posição do mínimo e exatidão da relaxação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_046_FAMILIA_ORACULOS_QUADRATICOS.md). Para a família q=cxθ+dx+e com θ=x e x∈[-1,1], o documento deriva o mínimo original e o limite inferior da relaxação inicial, separando c>0 e c<0. Seis casos racionais ilustram mínimos interiores, mínimos nas fronteiras e exatidão/inexatidão da raiz. No caso B, uma subdivisão melhora o limite inferior de 0 para 1/2, enquanto o ótimo exato é 3/4: o gap permanece aberto, evitando declarar certificação prematura.
+
+**Estado:** deduções analíticas no documento; FAM1–FAM10 propostos, não executados automaticamente; sem implementação, solver, benchmark, simulação ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–045 preservados.
