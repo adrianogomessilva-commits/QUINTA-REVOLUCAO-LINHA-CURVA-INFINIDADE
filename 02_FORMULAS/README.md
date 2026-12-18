@@ -12,3 +12,6 @@
 
 ## Regra de integridade
 Não chamar uma reconstrução baseada em resumo de transcrição literal. Quando o registro original for recuperado, conferir e ampliar sem apagar o histórico ou alterar silenciosamente fórmulas anteriores.
+
+| [Fórmulas 119–120](FORMULAS_119_120.md) | Perfil da relação entre duas características e reaparecimento com comparação de intensidade/direção/configuração | Proposta formalizada; validação pendente |
+| [Comparação científica e plano de validação](../04_REVISOES_E_VALIDACOES/COMPARACAO_CIENTIFICA_E_PLANO_DE_VALIDACAO_119_120.md) | Métodos semelhantes, contribuições candidatas, prós/contras e protocolo de testes | Revisão preliminar; não sistemática |
