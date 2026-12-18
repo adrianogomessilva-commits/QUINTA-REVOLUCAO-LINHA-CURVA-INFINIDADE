@@ -449,3 +449,14 @@ O caderno amplia os Cadernos 040–041 para coeficientes incertos. Para uma fun�
 A hipótese de independência cartesiana é essencial. Um contraexemplo com conjunto correlacionado mostra que enumerar apenas os vértices do domínio conjunto pode perder o mínimo interior. O documento delimita essa falha e não transfere indevidamente o teorema para domínios arbitrários.
 
 **Estado:** formalização matemática e exemplos analíticos; PAR1–PAR12 propostos, não executados; sem implementação, solver, benchmark, simulação, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 043
+
+Foi acrescentado o [Caderno 043 — Relaxações de McCormick e certificação por subdivisão em domínios correlacionados](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_043_RELAXACOES_MCCORMICK_SUBDIVISAO_CORRELACIONADOS.md). O desenvolvimento enfrenta a limitação identificada no Caderno 042: domínios correlacionados não podem ser tratados como produtos cartesianos.
+
+O novo caderno introduz variáveis auxiliares para os produtos bilineares e as quatro desigualdades de McCormick. Como a relaxação contém o conjunto original, seu mínimo linear fornece um limite inferior seguro. Um limite positivo certificado prova positividade em todo o domínio; um limite não positivo, por si só, não refuta a propriedade. A subdivisão em caixas atualiza as envoltórias, preserva a cobertura do domínio e pode reduzir a folga. O exemplo analítico \(\theta=x\), \(q=x\theta\) mostra por que a caixa inicial pode ser inconclusiva e como a divisão em torno de zero melhora o limite.
+
+O documento também distingue limites inferiores, pontos admissíveis avaliados na função original, certificados, testemunhas de refutação e encerramento sem certificado. Foram propostos MCB1–MCB12.
+
+**Estado:** formalização e exemplo analítico; MCB1–MCB12 não executados; sem implementação, solver, benchmark, simulação, aritmética intervalar executada, dados reais ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–042 preservados.
