@@ -542,6 +542,6 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 
 - [Caderno 081 — Revisão adversarial do Caderno 080](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_081_REVISAO_ADVERSARIAL_CADERNO_080.md): identifica oito achados sobre limites de recursos antes de processar racionais, fronteiras P8–P10, contrato bootstrap, completude de D080-01, resultados positivos, classificação de identificadores, oráculo de schema desconhecido e precedência entre erro sintático e limite.
 
-**Estado:** revisão documental adversarial; conta algébrica escalar de D080-01 conferida manualmente. Não houve implementação, execução de fixtures, testes automatizados ou validação computacional. Caderno 080 não está pronto para congelamento. Fórmulas 001–122 e Cadernos 001–080 preservados.
+**Estado:** revisão documental adversarial; conta algébrica escalar de D080-01 conferida manualmente. Não houve implementação, execução de fixtures, testes automatizados ou validação computacional. Caderno 080 não está pronto para congelamento. Fórmulas 001–122 e Cadernos 001–082 preservados.
 
 | [Caderno 082](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_082_ERRATA_CONTROLADA_CORRECAO_ACHADOS_081.md) | Errata controlada dos oito achados do Caderno 081: limites incrementais, fronteiras P8–P10, bootstrap, classificação lexical/escopo e matriz de resultados LP/Farkas | Proposta documental; não aprovada, não implementada e sem testes executados |
