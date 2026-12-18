@@ -386,3 +386,11 @@ Na revisão de consistência realizada durante o desenvolvimento do Caderno 036,
 Foram corrigidos os enunciados, demonstrações, argumentos de exclusividade, testes correspondentes e exemplo do Caderno 035; no Caderno 034, foram corrigidos a condição, a demonstração e os testes UNC3/UNC7. O Caderno 036 foi alinhado à condição corrigida para que a inversão de orientação troque P+ e P− de modo matematicamente consistente.
 
 Esta atualização é uma correção metodológica documentada, não uma validação empírica. Os testes UNC1–UNC8, ASY1–ASY10 e INV1–INV10 permanecem não executados. Fórmulas 001–122 preservadas.
+
+## Caderno 037 — Incerteza conjunta do intervalo e das margens
+
+Foi formalizada uma regra que considera simultaneamente os conjuntos admissíveis dos limites inferior/superior e das margens positiva/negativa. O documento diferencia faixas retangulares de conjuntos conjuntos com dependência: os extremos das projeções são exatos quando as combinações extremas relevantes são admissíveis; em conjuntos restritos, a formulação universal evita declarar condições necessárias indevidamente.
+
+O caderno apresenta demonstrações condicionais de exclusividade, exaustividade e monotonicidade conservadora: ampliar o conjunto de incerteza não pode criar uma conclusão P/A robusta. Relaciona a extensão aos Cadernos 031–036.
+
+**Estado:** JOI1–JOI10 propostos, não executados; sem simulação, benchmark ou validação empírica. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
