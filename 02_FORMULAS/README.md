@@ -441,3 +441,7 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 
 ## Caderno Técnico 066
 - [Caderno 066 — Aplicação piloto da rastreabilidade aos contratos LP primal-dual e Farkas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_066_APLICACAO_RASTREABILIDADE_CONTRATOS_LP_FARKAS.md): matriz piloto A066-01 a A066-10, conferência algébrica manual das fixtures LP/Farkas e requisitos de verificação T066-01 a T066-10. Especificação documental; testes automatizados, implementação e validação independente não executados.
+
+
+## Caderno Técnico 067
+- [Caderno 067 — Grafo de dependências e portões de conformidade do verificador](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_067_GRAFO_DEPENDENCIAS_E_PORTOES_VERIFICADOR.md): nós N0–N12, dependências, portões G0–G8, propagação de falhas e associação aos testes T066-01 a T066-10. Especificação arquitetural; implementação e validação computacional não realizadas.
