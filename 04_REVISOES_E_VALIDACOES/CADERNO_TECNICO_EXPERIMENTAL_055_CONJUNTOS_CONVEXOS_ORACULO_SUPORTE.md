@@ -267,10 +267,10 @@ Portanto:
 
 \[
 \underline L_I=
--\frac{21}{16}-\frac{\sqrt{145}}{32}.
+-\frac{13}{8}-\frac{\sqrt{65}}{16}.
 \]
 
-Este é um limite inferior local válido para o mínimo conjunto naquela região. O exemplo não exige amostrar a elipse em uma malha nem enumerar vértices inexistentes.
+Este é um limite inferior local válido para o mínimo conjunto naquela região. Como os dois primeiros termos são positivos e o terceiro é negativo, o mínimo dos três é o terceiro termo. O exemplo não exige amostrar a elipse em uma malha nem enumerar vértices inexistentes.
 
 Para uma incumbente, pode-se escolher um parâmetro admissível explícito, por exemplo o centro \(A=3/4,D=-1/4,C=0\), e avaliar q em um ponto admissível. Esse valor fornece um limite superior do mínimo conjunto; a otimização sobre parâmetros no ponto escolhido pode melhorar a incumbente se o minimizador admissível for certificado.
 
