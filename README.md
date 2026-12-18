@@ -600,3 +600,10 @@ O [Caderno Técnico Experimental 090](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_E
 Foi acrescentado o [Caderno Técnico Experimental 091](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_091_REVISAO_ADVERSARIAL_CADERNO_090.md), revisão adversarial documental do Caderno 090. Foram registrados oito achados sobre ordem de fases, separação dos estados de execução, limites da política permissiva de pesquisa, reprodução histórica, limites normativos, parsing/Unicode/chaves duplicadas, catálogo de estados e vinculação matemática dos claims.
 
 **Estado:** seis achados P0 e dois P1; revisão documental, sem implementação ou testes computacionais. As condições matemáticas LP/Farkas do Caderno 072 foram preservadas. O Caderno 090 requer errata controlada. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 092.
+
+
+## Continuidade técnica — Caderno 092
+
+Foi acrescentado o [Caderno Técnico Experimental 092](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_092_ERRATA_CONTROLADA_CORRECAO_ACHADOS_091.md), errata controlada documental proposta para os oito achados do Caderno 091. O documento esclarece a sequência de fases, separa estados administrativos do catálogo matemático, delimita a eventual política de pesquisa, distingue níveis de reprodução histórica, especifica a unidade de bytes e organiza a máquina de parsing/duplicatas, sem alterar as condições matemáticas LP/Farkas.
+
+**Estado:** proposta não aprovada, não congelada e não implementada. Valores de recursos, relatório, matriz completa, máquina de estados e testes permanecem pendentes. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 093.
