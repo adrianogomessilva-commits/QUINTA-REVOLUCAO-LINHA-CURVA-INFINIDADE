@@ -360,3 +360,12 @@ Para cada consulta local, intervalos certificados \([\underline v_{i,j},\overlin
 Para programação linear na forma min cᵀx, Ax=b, x≥0, formaliza o dual max bᵀy, Aᵀy≤c. A viabilidade primal e dual fornece limites; igualdade dos objetivos certifica otimalidade. Inclui exemplo racional exato e especificação de auditoria independente. A extensão a cones não poliedrais é delimitada, não presumida.
 
 **Estado:** demonstrações algébricas e exemplo racional; VER1–VER12 propostos, não executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno 057 — Certificados independentes do solver
+
+- [Caderno 057 — Certificados matemáticos verificáveis independentemente do solver](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_057_CERTIFICADOS_INDEPENDENTES_SOLVER.md)
+
+Separa produtor e verificador; demonstra certificados primal-dual racionais para LP, viabilidade racional e inviabilidade pelo lema de Farkas. Liga a verificação independente às consultas de suporte e à cadeia de limites certificados dos Cadernos 055–056.
+
+**Estado:** VER1–VER12 propostos, não executados; sem implementação, solver, benchmark ou validação computacional. Fórmulas 001–122 preservadas.
