@@ -1,42 +1,93 @@
-# Registro Mestre — Estado e plano de recuperação
+# Registro Mestre — Integridade histórica, estado da pesquisa e plano de continuidade
 
 ## Identificação
-- Projeto: GENIALIDADE — QUINTA REVOLUÇÃO | LINHA/CURVA DA INFINIDADE
-- Criador, autor e proponente: Adriano Gomes da Silva
-- Apoio: ChatGPT (GPT-6), para pesquisa, organização e formalização
-- Natureza: estudo experimental, pesquisa e desenvolvimento de capacidade de aprendizado
-- Repositório: público; não comercial
+- Projeto: **GENIALIDADE — QUINTA REVOLUÇÃO | LINHA/CURVA DA INFINIDADE**
+- Criador, autor e proponente: **Adriano Gomes da Silva**
+- Apoio: ChatGPT (GPT-6), para pesquisa, cálculos, comparação, organização e formalização.
+- Natureza: estudo experimental, pesquisa conceitual, desenvolvimento e aprendizagem interdisciplinar.
+- Repositório: público e não comercial.
+- Frase orientadora: **“DO SIMPLES AO MÁGICO. DO MÁGICO À PRÓPRIA GENIALIDADE.”**
 
-## Integridade do histórico
-A sequência de fórmulas é cumulativa e deve preservar a numeração **001–118**. Correções e formalizações posteriores devem ser adicionadas como revisões identificadas, sem apagar o registro anterior.
+## 1. Integridade do histórico
 
-## Cobertura do material atualmente recuperável
-- **001–112:** existe resumo de continuidade com títulos/princípios e descrições das estruturas matemáticas, ressalvas e vários glossários. Não equivale necessariamente à transcrição literal dos turnos originais.
-- **113–118:** há descrições e fórmulas registradas no resumo de continuidade; também precisam ser conferidas contra os textos originais para uma edição integral.
-- **Glossários:** a regra metodológica está definida: explicar todos os símbolos, operadores, índices, subscritos, sobrescritos, limites, conjuntos e sinais. Onde o texto original não estiver disponível, não inventar explicações faltantes nem declarar a transcrição completa.
+A sequência é cumulativa. Preservar os registros **001–118** e os desenvolvimentos posteriores, sem apagar, substituir ou renumerar silenciosamente. Qualquer ajuste deve aparecer como nova versão, adendo ou revisão identificada.
 
-## Próximas ações documentais
-1. Registrar os fundamentos conceituais e as definições próprias da Linha/Curva da Infinidade.
-2. Organizar fórmulas em blocos numerados, preservando as versões e marcando claramente registros reconstruídos a partir de resumo.
-3. Completar glossário geral com validação cruzada por fórmula.
-4. Separar matemática convencional de notação conceitual proposta pelo autor.
-5. Continuar a investigação a partir da fórmula 119, sem presumir causalidade ou invariância.
+O material histórico recuperável nem sempre corresponde à transcrição literal de todos os turnos originais. Uma reconstrução baseada em resumo deve continuar marcada como reconstrução e nunca receber o rótulo de transcrição integral sem conferência.
 
-## Critérios de rigor
+## 2. Cobertura documental atualmente recuperável
+
+- **001–112:** há resumo de continuidade com títulos, princípios, blocos conceituais e descrições de estruturas. Não equivale necessariamente às fórmulas literais originais nem a glossários integrais.
+- **113–118:** estão organizadas em `02_FORMULAS/FORMULAS_113_118_REGISTRO_RECUPERADO.md), como registro de continuidade recuperado. Ainda exigem conferência com os textos originais e complementação símbolo por símbolo.
+- **119–120:** estão formalizadas em `02_FORMULAS/FORMULAS_119_120.md`, com glossário, condições de comparabilidade e limites. São propostas metodológicas ainda sem validação empírica independente.
+- **121:** proposta de identificação de múltiplos reaparecimentos de uma mesma relação, com sequência de episódios P–A–P e vetor de intervalos entre episódios. A regra de enumeração/agrupamento dos episódios permanece questão aberta. Ainda precisa de documento individual e glossário completo revisado.
+- **122:** proposta de estabilidade e variabilidade da intensidade entre reaparecimentos, com vetor de intensidades, média, variância, desvio-padrão e coeficiente de variação. Consta no programa interdisciplinar; ainda precisa de documento individual, revisão das condições estatísticas e comparação entre variância descritiva (divisor n) e estimativa amostral (divisor n−1).
+
+## 3. Fórmulas e questões técnicas prioritárias
+
+### Fórmulas 119–120
+- Definir operacionalmente qual relação é observada (positiva, negativa, não direcional, assimétrica ou outra).
+- Manter separadas magnitude/intensidade e orientação/direção.
+- A classificação A significa ausência da relação-alvo dentro do alcance e sensibilidade do protocolo; não significa necessariamente ausência de qualquer relação entre as variáveis.
+- Não detectar não significa ausência; U deve ser usado quando os dados, método ou sensibilidade forem insuficientes.
+- Comparar q, η e θ apenas quando a comparabilidade for justificada; caso contrário, registrar indeterminação.
+- Um perfil P–A–P entre escalas não significa desaparecimento e retorno no tempo nem prova causalidade.
+
+### Fórmula 121
+- A condição de não sobreposição entre episódios evita compartilhar a escala final de um episódio com o início do seguinte, mas não resolve sozinha a enumeração única dos eventos.
+- A enumeração de todos os triplos possíveis pode gerar múltiplas combinações que partilham escalas; isso não deve ser confundido com múltiplos episódios independentes.
+- Diferença entre índices não é automaticamente distância física ou diferença quantitativa entre escalas. Avaliar medidas reais de escala, diferenças lineares, logarítmicas ou métricas específicas do domínio.
+- Testar agrupamento, episódios máximos, triplos não sobrepostos e demais regras candidatas antes de fixar a interpretação.
+
+### Fórmula 122
+- As intensidades devem representar a mesma grandeza e ser comparáveis.
+- CV só deve ser usado em escala de razão, com média não próxima de zero e interpretação significativa.
+- Baixa variância não demonstra mecanismo invariável; alta variância não prova mudança de mecanismo.
+- Separar estatística descritiva de inferência e incluir incerteza quando o desenho permitir.
+
+## 4. Cadernos técnicos experimentais em andamento
+
+Os cadernos são registros de trabalho, não relatório final e não declaração de comprovação geral.
+
+1. **Caderno 001 — Associação multiescalar e mudança de direção:** sinais sintéticos controlados; demonstra que P–A–P depende de como a relação é definida e que inverter o sinal não é a mesma coisa que ausência de toda associação; inclui testes com ruído e controle nulo.
+2. **Caderno 002 — Sensibilidade a escalas, limiares e contagem de episódios:** calcula como os limiares e a densidade de escalas alteram perfis e números de triplos; registra multiplicidade e sobreposição.
+3. **Caderno 003 — Relação temporal em dados macroeconômicos públicos:** primeira exploração real com o conjunto Statsmodels `macrodata`, Estados Unidos, 1959Q1–2009Q3; associações entre desemprego e inflação em diversas escalas temporais e transformações.
+4. **Caderno 004 — Diagnósticos de estacionariedade e quebra estrutural:** testes ADF, KPSS e Zivot–Andrews; os resultados são sensíveis à especificação determinística e não autorizam classificação inequívoca de integração para ambas as séries.
+5. **Caderno 005 — Separação entre tendência e ciclo e sensibilidade ao método:** compara tendências e ciclos HP, primeira diferença, detrending linear e resíduos de regressão preditiva de Hamilton; as tendências estimadas têm correlação positiva e ciclos/resíduos exibem associações negativas nesta amostra, sob os métodos e parâmetros indicados.
+
+Links:
+- [Caderno 001](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md)
+- [Caderno 002](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_002_SENSIBILIDADE_E_EPISODIOS.md)
+- [Caderno 003](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_003_DADOS_MACROECONOMICOS_ESCALAS_TEMPORAIS.md)
+- [Caderno 004](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_004_DIAGNOSTICOS_DE_ESTACIONARIEDADE.md)
+- [Caderno 005](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_005_TENDENCIA_CICLO_E_METODOS.md)
+
+## 5. Princípios de rigor
+
 - Conceito ≠ demonstração.
 - Hipótese ≠ fato comprovado.
 - Correlação/relação ≠ causalidade.
 - Não detecção ≠ ausência.
 - Desconhecido ≠ zero.
+- Dado ausente ≠ zero.
 - Bloqueio por falta de dados ≠ resultado negativo.
-- Equivalência estrutural condicionada ≠ identidade matemática ou invariância universal.
-- A validação deve explicitar dados, método, condições e limitações.
+- Equivalência condicionada ≠ identidade matemática ou invariância universal.
+- Validação num domínio não se transfere automaticamente para outro.
+- Não afirmar ineditismo, superioridade ou universalidade sem revisão da literatura e testes comparativos adequados.
+- Documentar resultados desfavoráveis, incertezas e limitações.
+- Nenhum relatório final deve ser gerado enquanto a pesquisa estiver em fase de exploração e validação progressiva; primeiro consolidar os cadernos para conferência posterior do autor.
 
-## Fórmulas 119–120 — pauta de desenvolvimento, ainda não formalizadas
-Investigar como a relação entre duas características muda ao longo das escalas:
-- relação inicialmente identificada;
-- relação que deixa de ser detectada/identificada;
-- relação que reaparece;
-- reaparecimento com intensidade, configuração ou correspondência diferente.
+## 6. Próximas ações de pesquisa
 
-Esta pauta não afirma causalidade, independência nem desaparecimento real. A formalização deverá definir o que é “relação”, como é medida, quais estados de evidência são usados e quais critérios de comparação entre escalas se aplicam.
+1. Continuar a comparação interdisciplinar, começando por estudos com dados públicos, métodos convencionais bem definidos e resultados reproduzíveis.
+2. Aprofundar a série macroeconômica com modelos de referência, tratamento de dependência temporal e mudanças de regime, sem inferir causalidade de correlação.
+3. Testar filtros e métodos alternativos, reconhecendo que toda transformação possui pressupostos e limitações.
+4. Definir uma regra formal de agrupamento/enumeração de episódios para a Fórmula 121 e submetê-la a testes sintéticos com padrões conhecidos.
+5. Formalizar a Fórmula 122 em documento individual, incluindo condições de comparabilidade e inferência.
+6. Recuperar os registros literais antigos e revisar a sequência 001–118 sem reconstruir conteúdo ausente por adivinhação.
+7. Só passar a estudos empíricos em novos domínios depois de definir a pergunta, as escalas, os dados, os métodos de referência e os critérios de sucesso.
+
+## 7. Estado atual
+
+**Pesquisa em desenvolvimento.** Há formalizações conceituais, comparações preliminares, testes sintéticos reproduzíveis e uma primeira aplicação exploratória em dados históricos públicos. Ainda não há comprovação empírica independente de vantagem das fórmulas, mecanismo causal, ineditismo ou aplicabilidade universal.
+
+Este Registro Mestre descreve o estado atual e orienta a continuidade. Não substitui os documentos técnicos nem encerra a investigação.
