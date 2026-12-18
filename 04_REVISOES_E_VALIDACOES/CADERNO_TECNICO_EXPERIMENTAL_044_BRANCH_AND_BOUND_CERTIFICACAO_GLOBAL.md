@@ -38,11 +38,11 @@ L_t ≤ inf_{u∈Ω_t} q(u),
 
 onde u reúne todas as variáveis originais. Para uma região vazia, registre certificado de inviabilidade em vez de atribuir-lhe um valor artificial.
 
-Como as regiões ativas cobrem todo Ω, um limite inferior global válido é
+Ao final de uma partição, considere todas as folhas factíveis que, em conjunto, cobrem Ω: tanto as folhas ainda ativas quanto as folhas podadas. Mantenha o limite inferior certificado de cada folha podada no registro. Um limite inferior global válido é
 
-L_global = min_{t∈A} L_t,
+L_global = min_{t∈T} L_t,
 
-em que A é o conjunto de regiões ativas. Se algumas regiões foram podadas por prova de que não podem melhorar a incumbente, a justificativa dessa poda deve permanecer no registro e a cobertura lógica precisa continuar demonstrada.
+em que T é o conjunto de todas as folhas factíveis da partição final, ativas ou podadas. Folhas provadas inviáveis são excluídas por certificado, não por atribuição de um valor numérico. Essa definição evita perder o limite de regiões removidas da fila de processamento e permite auditar a cobertura completa do domínio.
 
 Para o limite superior, escolha qualquer ponto u_f que satisfaça todas as restrições originais e avalie a função original:
 
@@ -139,7 +139,7 @@ O relatório global deve registrar cobertura inicial, número de regiões gerada
 
 ## 9. Propriedades demonstráveis
 
-**Enquadramento do ótimo.** Se cada L_t é limite inferior válido e as regiões cobrem Ω, então L_global ≤ q*. Isso decorre de que cada ponto admissível pertence a pelo menos uma região ativa ou a uma região removida por certificado de poda que preserva o limite global relevante.
+**Enquadramento do ótimo.** Se cada L_t é limite inferior válido e as folhas factíveis, ativas ou podadas, cobrem Ω, então L_global ≤ q*. Para qualquer ponto admissível u, existe uma folha factível t que o contém; logo L_t ≤ q(u). Tomando o mínimo sobre todas as folhas e depois o mínimo sobre u, obtém-se L_global ≤ q*.
 
 **Incumbente válida.** Se u_f pertence a Ω, então q* ≤ q(u_f)=U_inc, pela definição de mínimo global.
 
