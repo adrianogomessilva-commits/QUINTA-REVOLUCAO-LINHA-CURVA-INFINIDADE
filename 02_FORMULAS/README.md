@@ -43,3 +43,9 @@ A sequência deve permanecer cumulativa. Fórmulas 121 e 122 e quaisquer desenvo
 - [Área de reprodução computacional e manifesto experimental](../05_REPRODUCAO_COMPUTACIONAL/README.md)
 
 A auditoria não acrescenta fórmula numerada. Identifica lacunas documentais de reprodução no conteúdo inspecionado e exige definição operacional de ordenação de escalas, ausência, comparabilidade e enumeração de episódios.
+
+
+## Regra operacional — Caderno 019
+- [Caderno 019 — Regra operacional dos estados P/A/U/NA e trilha de decisão multiescalar](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_019_REGRA_OPERACIONAL_ESTADOS_E_DECISAO.md)
+
+Especifica condições mínimas para atribuir presença, ausência dentro do protocolo, indeterminação e não aplicabilidade; define requisitos para ordenação de escalas, comparabilidade e registro auditável. Não altera as fórmulas nem apresenta nova validação empírica.
