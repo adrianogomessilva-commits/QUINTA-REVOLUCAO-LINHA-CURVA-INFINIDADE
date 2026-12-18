@@ -459,3 +459,10 @@ Foi acrescentado o [Caderno 068](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERI
 - [Caderno 069 — Auditoria de consistência do contrato LP/Farkas e pacotes de referência](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_069_AUDITORIA_CONSISTENCIA_CONTRATO_LP_FARKAS.md): identifica dez pontos de ambiguidade/inconsistência no contrato 068, propõe correções controladas e apresenta um pacote integral de referência com conferência algébrica manual.
 
 **Estado:** revisão documental. O contrato 068 continua em rascunho e bloqueado para implementação até revisão das propostas. Nenhum parser, verificador, digest ou teste automatizado foi executado.
+
+
+## Caderno 070 — Pacotes completos LP/Farkas
+
+- [Caderno 070 — Pacotes completos de referência LP/Farkas e revisão dos achados documentais](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_070_PACOTES_REFERENCIA_LP_FARKAS_E_REVISAO_ACHADOS.md): quatro pacotes integrais de referência, conferência algébrica manual, mutações negativas e autocorreção da classificação do achado A069-01.
+
+**Estado:** documentação e conferência manual; sem execução de parser, verificador ou testes automatizados. O contrato 068 permanece não congelado.
