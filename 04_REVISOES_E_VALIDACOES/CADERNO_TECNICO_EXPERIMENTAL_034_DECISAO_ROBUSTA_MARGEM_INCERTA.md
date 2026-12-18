@@ -142,7 +142,7 @@ Considere, apenas para ilustrar a regra, \(I=[3,4]\) e \(\mathcal D_\Delta=[1,2]
 - Para a margem \(\Delta=2\), também está inteiramente acima da margem: P+.
 - Como \(L=3>\Delta_{\max}=2\), a classificação robusta é P+.
 
-Agora considere \(I=[1,2]\) com a mesma faixa:
+Agora considere \(I=[1,2]\) com a faixa \(\mathcal D_\\Delta=[0,5,2,5]\):
 
 - Para \(\Delta=0,5\), há diferença positiva relevante.
 - Para \(\Delta=2,5\), o intervalo está dentro da região de equivalência.
@@ -154,7 +154,7 @@ Os números são artificiais e não representam observações reais, margens rec
 
 A regra acima considera todas as margens no intervalo \([\Delta_{\min},\Delta_{\max}]\), mantendo o intervalo inferencial \([L,U]\) fixo. É uma análise de pior caso sobre a faixa declarada.
 
-Se a incerteza da margem e a incerteza do contraste forem dependentes, ou se houver restrições conjuntas justificadas entre elas, a faixa retangular pode ser excessivamente conservadora. Uma extensão futura poderá definir um conjunto conjunto de pares admissíveis \(\mathcal J\subseteq\mathbb R^2\), contendo os valores plausíveis de contraste e margem, e verificar a decisão em todos os pares desse conjunto.
+Se a incerteza da margem e a incerteza do contraste forem dependentes, ou se houver restrições conjuntas justificadas entre elas, a faixa retangular pode ser excessivamente conservadora. Uma extensão futura poderá definir um conjunto de pares admissíveis \(\mathcal J\subseteq\mathbb R^2\), contendo os valores plausíveis de contraste e margem, e verificar a decisão em todos os pares desse conjunto.
 
 Não se deve presumir independência entre estimativa do contraste e margem quando ambas derivam dos mesmos dados, especialistas, instrumentos ou processos de seleção.
 
