@@ -209,3 +209,10 @@ Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos
 - [Caderno 040 — Certificação poliedral por programação linear](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_040_CERTIFICACAO_POLIEDRAL_LP.md): reduz a certificação robusta em domínios poliedrais compactos e funções afins a problemas de programação linear; apresenta certificado dual de limite inferior e cuidados de precisão.
 
 **Estado:** formalização matemática e exemplo racional resolvido analiticamente; testes LP1–LP12 ainda não executados; sem solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 041 — Enumeração exata de vértices e oráculo poliedral
+
+- [Caderno 041 — Enumeração exata de vértices e oráculo poliedral](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_041_ENUMERACAO_EXATA_VERTICES.md): especifica enumeração exaustiva de vértices em poliedros racionais compactos e usa o teorema do mínimo afim nos vértices como oráculo exato para conferir programação linear em instâncias pequenas.
+
+**Estado:** formalização e exemplo racional analítico; algoritmo não implementado nem executado; testes VTX1–VTX12 ainda não executados; sem benchmark ou validação empírica. Fórmulas 001–122 preservadas.
