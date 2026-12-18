@@ -210,3 +210,12 @@ Foi acrescentado o [Caderno 021 — Identidade da característica e manifestaç�
 O documento separa identidade conceitual, manifestação observável, indicador, método, contexto e incerteza. Apresenta quatro hipóteses investigáveis: identidade estável com manifestações distintas; mudança de identidade; artefato de medição; e indeterminação. Introduz um esquema exploratório de observação e um mapeamento entre indicadores, com glossário e limites explícitos. Relaciona esses critérios às Fórmulas 119–122.
 
 **Limite:** estrutura conceitual e protocolo proposto; nenhum conjunto sintético foi gerado e nenhum teste ou validação empírica foi executado. Nenhuma fórmula numerada foi criada, alterada ou renumerada.
+
+
+## 17. Identificabilidade e equivalência observacional — Caderno 022
+
+Foi acrescentado o [Caderno 022 — Identificabilidade e equivalência observacional entre escalas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_022_IDENTIFICABILIDADE_E_EQUIVALENCIA_OBSERVACIONAL.md).
+
+O caderno demonstra, dentro do esquema de observação do Caderno 021, que uma reparametrização bijetiva da variável latente pode preservar exatamente as observações. Define equivalência observacional entre modelos e distingue identificabilidade, identificabilidade parcial, não identificabilidade e indeterminação. Propõe seis testes sintéticos envolvendo reparametrização, âncoras, indicadores redundantes, intervenções e equivalência aproximada.
+
+**Limite:** a proposição é matemática e condicional ao modelo definido. Os testes sintéticos ainda não foram executados; não há resultados numéricos nem validação empírica. Nenhuma fórmula numerada foi criada, alterada ou renumerada.
