@@ -437,3 +437,7 @@ Foi acrescentado o [Caderno Técnico Experimental 064](04_REVISOES_E_VALIDACOES/
 Foi acrescentado o [Caderno Técnico Experimental 065](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_065_RASTREABILIDADE_AFIRMACOES_EVIDENCIAS.md). O documento organiza a relação entre afirmações, premissas, demonstrações, dados, código, testes e evidências contrárias. Também define estados de maturidade, dependências e análise de impacto de revisões.
 
 **Estado:** protocolo documental; matriz integral, grafo de dependências e auditoria retroativa geral ainda não realizados. Nenhuma fórmula principal nova; Fórmulas 001–122 e Cadernos 001–064 preservados.
+
+
+## Rastreabilidade aplicada — Caderno 066
+- [Caderno 066 — Matriz piloto para contratos LP primal-dual e Farkas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_066_APLICACAO_RASTREABILIDADE_CONTRATOS_LP_FARKAS.md): primeira aplicação prática da matriz de afirmações/evidências do Caderno 065 aos contratos matemáticos dos Cadernos 057–063. As contas dos fixtures foram conferidas manualmente; implementação e testes automatizados ainda não foram executados.
