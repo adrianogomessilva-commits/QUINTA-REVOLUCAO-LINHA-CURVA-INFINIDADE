@@ -36,3 +36,10 @@
 Não chamar uma reconstrução baseada em resumo de transcrição literal. Quando o registro original for recuperado, conferir e ampliar sem apagar o histórico ou alterar silenciosamente fórmulas anteriores.
 
 A sequência deve permanecer cumulativa. Fórmulas 121 e 122 e quaisquer desenvolvimentos posteriores devem receber documentação própria, com glossário completo, sem serem confundidos com resultados empiricamente validados.
+
+
+## Auditoria complementar — Caderno 018
+- [Caderno 018 — Auditoria de reprodutibilidade, ordenação de escalas e comparabilidade](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_018_AUDITORIA_DE_REPRODUTIBILIDADE_E_ESCALAS.md)
+- [Área de reprodução computacional e manifesto experimental](../05_REPRODUCAO_COMPUTACIONAL/README.md)
+
+A auditoria não acrescenta fórmula numerada. Identifica lacunas documentais de reprodução no conteúdo inspecionado e exige definição operacional de ordenação de escalas, ausência, comparabilidade e enumeração de episódios.
