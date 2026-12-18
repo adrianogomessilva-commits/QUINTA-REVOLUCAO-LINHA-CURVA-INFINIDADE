@@ -59,7 +59,7 @@ P_+^{rob}\iff L>\Delta_{\max},
 \]
 
 \[
-P_-^{rob}\iff U<-\Delta_{\min},
+P_-^{rob}\iff U<-\Delta_{\max},
 \]
 
 \[
@@ -89,7 +89,7 @@ A regra usa desigualdades estritas, preservando a convenção de fronteiras dos 
 
 **Proposição:** \(P_-^{rob}\) é verdadeira se, e somente se, \(P_-(\Delta)\) é verdadeira para todo \(\Delta\in\mathcal D_\Delta\).
 
-**Demonstração:** \(P_-(\Delta)\) exige \(U<-\Delta\). O lado direito \(-\Delta\) é menor quando \(\Delta\) é maior; a condição mais restritiva para que \(U<-\Delta\) valha em toda a faixa ocorre em \(\Delta_{\min}\), cujo limite negativo é o maior entre os limites negativos admissíveis. Logo, a condição necessária e suficiente é \(U<-\Delta_{\min}\). □
+**Demonstração:** \(P_-(\Delta)\) exige \(U<-\Delta\). O lado direito \(-\Delta\) é menor quando \(\Delta\) é maior; a condição mais restritiva para que \(U<-\Delta\) valha em toda a faixa ocorre em \(\Delta_{\max}\), cujo limite negativo é o menor entre os limites negativos admissíveis. Logo, a condição necessária e suficiente é \(U<-\Delta_{\max}\). □
 
 **Proposição:** \(A^{rob}\) é verdadeira se, e somente se, \(A(\Delta)\) é verdadeira para todo \(\Delta\in\mathcal D_\Delta\).
 
@@ -101,9 +101,9 @@ No domínio \(L\leq U\) e \(0<\Delta_{\min}\leq\Delta_{\max}\), as quatro saída
 
 **Demonstração da exclusividade:**
 
-- \(P_+^{rob}\) e \(P_-^{rob}\) simultâneos exigiriam \(L>\Delta_{\max}\geq\Delta_{\min}\) e \(U<-\Delta_{\min}\), contradizendo \(L\leq U\) e \(\Delta_{\min}>0\).
+- \(P_+^{rob}\) e \(P_-^{rob}\) simultâneos exigiriam \(L>\Delta_{\max}\geq\Delta_{\min}\) e \(U<-\Delta_{\max}\), contradizendo \(L\leq U\) e \(\Delta_{\min}>0\).
 - \(P_+^{rob}\) e \(A^{rob}\) simultâneos exigiriam \(L>\Delta_{\max}\) e \(U<\Delta_{\min}\). Como \(\Delta_{\max}\geq\Delta_{\min}\), isso implicaria \(L>U\), contradição.
-- \(P_-^{rob}\) e \(A^{rob}\) simultâneos exigiriam \(U<-\Delta_{\min}\) e \(L>-\Delta_{\min}\), também contradizendo \(L\leq U\).
+- \(P_-^{rob}\) e \(A^{rob}\) simultâneos exigiriam \(U<-\Delta_{\max}\) e \(L>-\Delta_{\min}\), também contradizendo \(L\leq U\).
 
 Por definição, \(U^{rob}\) é a negação das três classificações anteriores e, portanto, não se sobrepõe a elas.
 
@@ -164,11 +164,11 @@ Se a margem for tratada como variável aleatória, a presente regra não autoriz
 
 - **UNC1 — Redução ao caso fixo:** quando \(\Delta_{\min}=\Delta_{\max}\), reproduzir exatamente a classificação do Caderno 031.
 - **UNC2 — P+ robusto:** verificar a condição \(L>\Delta_{\max}\) e os casos de igualdade na fronteira.
-- **UNC3 — P− robusto:** verificar a condição \(U<-\Delta_{\min}\) e os casos de igualdade na fronteira.
+- **UNC3 — P− robusto:** verificar a condição \(U<-\Delta_{\max}\) e os casos de igualdade na fronteira.
 - **UNC4 — A robusto:** verificar simultaneamente \(L>-\Delta_{\min}\) e \(U<\Delta_{\min}\), inclusive fronteiras.
 - **UNC5 — Exclusividade:** nenhuma entrada válida pode receber duas classificações robustas.
 - **UNC6 — Exaustividade:** toda entrada válida recebe exatamente uma classificação.
-- **UNC7 — Sensibilidade aos extremos da faixa:** aumentar apenas \(\Delta_{\max}\) pode retirar P+ robusto, sem alterar as condições de P− ou A; diminuir apenas \(\Delta_{\min}\) pode retirar A robusto e pode tornar P− robusto, sem alterar a condição de P+. Verificar cada efeito com casos de fronteira e faixas encaixadas.
+- **UNC7 — Sensibilidade aos extremos da faixa:** aumentar \(\Delta_{\max}\) pode retirar P+ e P− robustos; diminuir \(\Delta_{\min}\) pode retirar A robusto. Verificar cada efeito com casos de fronteira e faixas encaixadas. Verificar cada efeito com casos de fronteira e faixas encaixadas.
 - **UNC8 — Sensibilidade:** comparar classificações em vários valores da faixa e verificar se U robusto é acionado quando a decisão não é uniforme.
 
 **Estado:** UNC1–UNC8 são testes propostos. Nenhum teste de software foi executado neste caderno.
