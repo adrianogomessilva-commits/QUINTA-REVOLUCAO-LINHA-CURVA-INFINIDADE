@@ -343,3 +343,12 @@ Modela conjuntamente \(p=(A,D,C)\) em um poliedro compacto \(\mathcal P\), com \
 Estende a análise a conjuntos compactos convexos de parâmetros, inclusive com fronteira curva. Usa a função suporte para construir limites locais sem enumerar vértices e deriva a cota \(A_{\max}h_i^2/4\). Inclui exemplo analítico de elipse, com cálculos exatos revisados.
 
 **Estado:** deduções condicionais e exemplo analítico; CVX1–CVX12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica.
+
+
+## Caderno 056 — Certificação numérica intervalar
+
+- [Caderno 056 — Certificação numérica intervalar: propagação de erros em oráculos, limites e gap global](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_056_CERTIFICACAO_NUMERICA_INTERVALAR.md)
+
+Define como propagar intervalos certificados nas consultas locais, no limite de curvatura, nas incumbentes e no gap global. Distingue limites duais, candidatos viáveis, aproximações numéricas e certificados verificáveis. Inclui regra para bloquear encerramento quando o gap é negativo ou quando falta algum certificado.
+
+**Estado:** formalização condicional e exemplo aritmético; INT1–INT12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica.
