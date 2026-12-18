@@ -545,3 +545,5 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 **Estado:** revisão documental adversarial; conta algébrica escalar de D080-01 conferida manualmente. Não houve implementação, execução de fixtures, testes automatizados ou validação computacional. Caderno 080 não está pronto para congelamento. Fórmulas 001–122 e Cadernos 001–082 preservados.
 
 | [Caderno 082](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_082_ERRATA_CONTROLADA_CORRECAO_ACHADOS_081.md) | Errata controlada dos oito achados do Caderno 081: limites incrementais, fronteiras P8–P10, bootstrap, classificação lexical/escopo e matriz de resultados LP/Farkas | Proposta documental; não aprovada, não implementada e sem testes executados |
+
+| [Caderno 083](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_083_REVISAO_ADVERSARIAL_CADERNO_082.md) | Revisão adversarial do Caderno 082: seis achados sobre parsing integral versus parada P3, bootstrap, gramática lexical, unidades de recursos, P10 e chaves duplicadas | Revisão documental; sem testes executados |
