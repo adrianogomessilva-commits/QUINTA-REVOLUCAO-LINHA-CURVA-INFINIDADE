@@ -78,7 +78,7 @@ P_+^{rob}\iff L>\Delta_{+,\max},
 \]
 
 \[
-P_-^{rob}\iff U<-\Delta_{-,\min},
+P_-^{rob}\iff U<-\Delta_{-,\max},
 \]
 
 \[
@@ -100,9 +100,9 @@ A maior margem positiva é o caso mais exigente para garantir P+ em toda a faixa
 
 **Demonstração:** a condição local é \(L>\Delta_+\). O maior elemento da faixa é o caso mais restritivo. Portanto, a desigualdade vale em toda a faixa exatamente quando vale para \(\Delta_{+,\max}\). □
 
-**P− robusto:** \(P_-(\Delta_-)\) vale para todo \(\Delta_-\in\mathcal D_-\) se, e somente se, \(U<-\Delta_{-,\min}\).
+**P− robusto:** \(P_-(\Delta_-)\) vale para todo \(\Delta_-\in\mathcal D_-\) se, e somente se, \(U<-\Delta_{-,\max}\).
 
-**Demonstração:** a condição local é \(U<-\Delta_-\). O maior limite negativo ocorre na menor magnitude admissível, \(\Delta_{-,\min}\). Portanto, essa é a condição mais restritiva e necessária e suficiente para toda a faixa. □
+**Demonstração:** a condição local é \(U<-\Delta_-\). O menor limite negativo ocorre na maior magnitude admissível, \(\Delta_{-,\max}\). Portanto, essa é a condição mais restritiva e necessária e suficiente para toda a faixa. □
 
 **A robusto:** \(A(\Delta_-,\Delta_+)\) vale para todos os pares admissíveis se, e somente se,
 
@@ -120,7 +120,7 @@ Sob \(L\leq U\) e margens estritamente positivas, \(P_+^{rob}\), \(P_-^{rob}\), 
 
 **Exclusividade:**
 
-- P+ e P− simultâneos exigiriam \(L>\Delta_{+,\max}>0\) e \(U<-\Delta_{-,\min}<0\), o que contradiz \(L\leq U\).
+- P+ e P− simultâneos exigiriam \(L>\Delta_{+,\max}>0\) e \(U<-\Delta_{-,\max}<0\), o que contradiz \(L\leq U\).
 - P+ e A simultâneos exigiriam \(L>\Delta_{+,\max}\geq\Delta_{+,\min}\) e \(U<\Delta_{+,\min}\), logo \(L>U\), contradição.
 - P− e A simultâneos exigiriam \(U<-\Delta_{-,\min}\) e \(L>-\Delta_{-,\min}\), também contradizendo \(L\leq U\).
 
@@ -159,7 +159,7 @@ I=[-1.2,-1.1],\quad
 \mathcal D_+=[1,2].
 \]
 
-A condição P− robusta exigiria \(U<-1\). Como \(-0.8<-0.5\), P− é robusto.
+A condição P− robusta exigiria \(U<-1\). Como \(-1.1<-1\), P− é robusto.
 
 Por fim, para:
 
@@ -190,7 +190,7 @@ Usar apenas o retângulo formado pelos extremos, quando muitos pares nele são i
 - **ASY1 — Simetria recuperada:** com faixas e valores positivos/negativos iguais, reproduzir a regra simétrica.
 - **ASY2 — Redução a margens fixas:** quando cada faixa colapsa em um ponto, reproduzir exatamente a regra local assimétrica.
 - **ASY3 — P+ robusto:** verificar o uso de \(\Delta_{+,\max}\), inclusive igualdade na fronteira.
-- **ASY4 — P− robusto:** verificar o uso de \(\Delta_{-,\min}\), inclusive igualdade na fronteira.
+- **ASY4 — P− robusto:** verificar o uso de \(\Delta_{-,\max}\), inclusive igualdade na fronteira.
 - **ASY5 — A robusto:** verificar os dois limites mínimos e as respectivas fronteiras.
 - **ASY6 — Exclusividade:** nenhuma entrada válida recebe duas saídas robustas.
 - **ASY7 — Exaustividade:** toda entrada válida recebe exatamente uma saída.
