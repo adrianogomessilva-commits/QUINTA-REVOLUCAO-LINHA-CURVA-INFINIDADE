@@ -202,3 +202,10 @@ Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos
 - [Caderno 039 — Oráculo contínuo e certificação de conjuntos admissíveis](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_039_ORACULO_CONTINUO_CERTIFICACAO.md): estende a decisão robusta a domínios contínuos; estabelece condições por extremos globais sob compactação e continuidade, e define certificação conservadora por limites externos e subdivisão.
 
 **Estado:** formalização matemática condicional e exemplos analíticos; testes CONT1–CONT12 ainda não executados; sem implementação, otimização numérica, benchmark, simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 040 — Certificação poliedral por programação linear
+
+- [Caderno 040 — Certificação poliedral por programação linear](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_040_CERTIFICACAO_POLIEDRAL_LP.md): reduz a certificação robusta em domínios poliedrais compactos e funções afins a problemas de programação linear; apresenta certificado dual de limite inferior e cuidados de precisão.
+
+**Estado:** formalização matemática e exemplo racional resolvido analiticamente; testes LP1–LP12 ainda não executados; sem solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
