@@ -10,9 +10,10 @@
 | Glossário geral completo | Símbolos e operadores de toda a sequência | Pendente de reconstrução fiel e validação |
 | [Fórmulas 119–120](FORMULAS_119_120.md) | Perfil multiescalar da relação entre duas características e reaparecimento com comparação de intensidade/direção/configuração | Proposta formalizada; validação empírica pendente |
 | [Comparação científica e plano de validação 119–120](../04_REVISOES_E_VALIDACOES/COMPARACAO_CIENTIFICA_E_PLANO_DE_VALIDACAO_119_120.md) | Scale-space, redes multicamadas, invariância de medida, MAUP, V&V/UQ e protocolo de comparação | Revisão preliminar; não sistemática |
-| [Programa interdisciplinar](../04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md) | Matriz interdisciplinar, cálculos sintéticos, Fórmula 122 e protocolo progressivo | Plano de pesquisa; exemplos iniciais sintéticos |
-| [Caderno Técnico Experimental 001](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md) | Teste controlado de associação multiescalar, inversão de sinal, P–A–P, ruído e controle nulo | Teste sintético reproduzível; não é validação empírica |
+| [Programa interdisciplinar](../04_REVISOES_E_VALIDACOES/PROGRAMA_INTERDISCIPLINAR_COMPARACAO_CALCULOS_E_VALIDACAO.md) | Matriz interdisciplinar, cálculos sintéticos, Fórmula 122 e protocolo progressivo | Plano de pesquisa |
+| [Caderno Técnico Experimental 001](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_001_ASSOCIACAO_MULTIESCALAR.md) | Teste controlado de associação multiescalar, inversão de sinal, P–A–P, ruído e controle nulo | Teste sintético reproduzível |
 | [Caderno Técnico Experimental 002](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_002_SENSIBILIDADE_E_EPISODIOS.md) | Sensibilidade a limiares e densidade de escalas; enumeração de triplos e multiplicidade | Teste sintético reproduzível; questões formais em aberto |
+| [Caderno Técnico Experimental 003](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_003_DADOS_MACROECONOMICOS_ESCALAS_TEMPORAIS.md) | Dados históricos reais: desemprego e inflação em escalas temporais; suavização, agregação e diferenças | Exploração empírica descritiva; inferência pendente |
 
 ## Regra de integridade
 Não chamar uma reconstrução baseada em resumo de transcrição literal. Quando o registro original for recuperado, conferir e ampliar sem apagar o histórico ou alterar silenciosamente fórmulas anteriores.
