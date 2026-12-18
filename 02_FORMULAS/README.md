@@ -549,3 +549,5 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 | [Caderno 083](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_083_REVISAO_ADVERSARIAL_CADERNO_082.md) | Revisão adversarial do Caderno 082: seis achados sobre parsing integral versus parada P3, bootstrap, gramática lexical, unidades de recursos, P10 e chaves duplicadas | Revisão documental; sem testes executados |
 
 | [Caderno 084](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_084_ERRATA_CONTROLADA_CORRECAO_ACHADOS_083.md) | Errata controlada dos seis achados do Caderno 083: arquitetura de parsing, bootstrap determinístico, gramática de identificadores, perfil de recursos, taxonomia P10 e chaves duplicadas | Proposta documental; valores máximos de recursos pendentes; sem implementação/testes |
+
+| [Caderno 085](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_085_REVISAO_ADVERSARIAL_CADERNO_084.md) | Revisão adversarial do Caderno 084: sete achados sobre gramática lexical, Unicode, parser streaming, perfil de recursos e diagnóstico de limites | Revisão documental; sem testes executados |
