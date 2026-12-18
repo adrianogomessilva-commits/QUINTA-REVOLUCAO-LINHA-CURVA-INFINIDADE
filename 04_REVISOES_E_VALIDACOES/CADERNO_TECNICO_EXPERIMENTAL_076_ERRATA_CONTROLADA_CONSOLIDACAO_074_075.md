@@ -30,7 +30,7 @@ Primal:
 
 Dual:
 [
-\max_{y\in\math Q^m} b^{\mathsf T}y
+\max_{y\in\mathbb{Q}^m} b^{\mathsf T}y
 \quad\text{sujeito a}\quad A^{\mathsf T}y\le c,
 ]
 com (y) livre em sinal.
