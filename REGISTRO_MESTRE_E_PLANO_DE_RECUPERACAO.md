@@ -172,3 +172,14 @@ O documento separa reprodução histórica fiel dos experimentos 012–015 e ape
 Também organiza a continuidade integrada em sete fases: recuperação histórica; formalização matemática; reprodução computacional; validação estatística; aplicações interdisciplinares; arquitetura tecnológica e segurança; documentação, revisão e transferência.
 
 **Limite:** o Caderno 017 é um protocolo prospectivo. Não contém novos cálculos, reprodução dos Cadernos 012–015 nem validação empírica. A próxima tarefa quantitativa continua sendo recuperar código, sementes e ambientes originais e reproduzir 014 e 015 sem alterar seus procedimentos.
+
+
+## 13. Auditoria de reprodutibilidade e ordenação de escalas — Caderno 018
+
+Foi acrescentado o [Caderno 018 — Auditoria de reprodutibilidade, ordenação de escalas e comparabilidade](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_018_AUDITORIA_DE_REPRODUTIBILIDADE_E_ESCALAS.md), além da área [05_REPRODUCAO_COMPUTACIONAL](05_REPRODUCAO_COMPUTACIONAL/README.md), com manifesto mínimo e requisitos de testes.
+
+A inspeção da árvore principal e das pastas de fórmulas e validações não localizou scripts experimentais para reprodução direta dos Cadernos 012–015. Essa constatação é limitada aos caminhos consultados e não prova que os scripts nunca tenham existido fora do repositório. Os resultados históricos continuam documentados, mas não foram reproduzidos nesta atualização.
+
+O Caderno 018 aprofunda quatro requisitos das Fórmulas 119–122: ordenação justificada das escalas; critério de ausência com poder suficiente para excluir efeitos relevantes; comparabilidade das intensidades; e regra explícita para enumerar episódios P–A–P. Nenhuma fórmula foi alterada ou renumerada.
+
+**Limite:** auditoria documental e matemática preliminar; nenhum novo cálculo, simulação ou validação empírica foi executado.
