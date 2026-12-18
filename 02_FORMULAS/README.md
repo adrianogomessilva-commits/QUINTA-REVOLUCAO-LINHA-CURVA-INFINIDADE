@@ -306,3 +306,12 @@ Formaliza o limite local \(L(a,b)=-f(m)-(b-a)^2/8\) para a instância racional d
 Formaliza \(L(a,b)=\min\{q(a),q(b),q(m)-Ah^2/4\}\), sob \(\alpha<0,\gamma<0\), relação afim, domínio compacto e limites exatos. Define a regra de subdivisão da região com menor limite local e o certificado \(U_S-L_{\mathcal I}\le\varepsilon\).
 
 **Estado:** deduções e cálculos racionais; ADP1–ADP10 propostos, não executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno 052 — Regra híbrida de subdivisão
+
+- [Caderno 052 — Regra híbrida de subdivisão: limite inferior, largura e erro local certificado](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_052_REGRA_HIBRIDA_SUBDIVISAO_CERTIFICACAO.md)
+
+Define \(E_i=Ah_i^2/4\) como cota de erro local na classe quadrática convexa especificada. A seleção híbrida prioriza o menor \(L_i\) e usa \(E_i\) e \(h_i\) como desempates. Sob cobertura e limites válidos, o limite global não diminui, a incumbente não aumenta e o gap não cresce.
+
+**Estado:** deduções analíticas; HYB1–HYB12 propostos, não executados. Fórmulas 001–122 preservadas.
