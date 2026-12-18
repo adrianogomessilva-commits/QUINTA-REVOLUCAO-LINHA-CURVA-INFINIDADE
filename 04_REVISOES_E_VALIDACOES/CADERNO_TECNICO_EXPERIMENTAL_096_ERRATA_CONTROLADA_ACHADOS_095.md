@@ -46,7 +46,7 @@ Manter `REJECTED_MALFORMED` para BOM UTF-8 inicial completo e proibido pelo perf
 - `EF BB BF` integralmente aceito no início: `REJECTED_MALFORMED`.
 - `EF BB` seguido de EOF: UTF-8 incompleto; `REJECTED_MALFORMED`.
 - `EF BB` sem EOF, quando B impede aceitar o próximo octeto: `INDETERMINATE_RESOURCE_LIMIT`.
-- `EF` seguido, dentro do orçamento, de octeto incompatível com UTF-8: `REJECTED_MALFORMED), pois a invalidade já está demonstrada.
+- `EF` seguido, dentro do orçamento, de octeto incompatível com UTF-8: `REJECTED_MALFORMED`, pois a invalidade já está demonstrada.
 - Se o limite ocorrer antes de a sequência poder ser decidida, não inferir BOM completo nem erro UTF-8 não demonstrado.
 - BOM em posição diferente do início é tratado como conteúdo UTF-8 e depois avaliado pela gramática JSON; não se cria regra especial adicional.
 
