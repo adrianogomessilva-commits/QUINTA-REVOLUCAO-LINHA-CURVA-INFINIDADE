@@ -250,3 +250,14 @@ A investigação define preservação em relação a uma tarefa explícita: iden
 Foram especificados seis testes mínimos: transformação bijetiva, agregação com perda, mudança de unidade, ruído de medição, indicador insensível e dependência em relação à tarefa. A discussão compara a proposta com desigualdade de processamento de dados, estatística suficiente, teoria da decisão, teoria da informação e teoria de medição.
 
 **Limites:** proposta operacional em desenvolvimento; exemplo numérico apenas aritmético; nenhuma simulação ou validação empírica executada; originalidade não demonstrada; nenhuma fórmula numerada criada, alterada ou renumerada.
+
+
+## 21. Oráculos analíticos para preservação do conhecimento — Caderno 026
+
+Foi criado o [Caderno 026 — Oráculos analíticos para preservação do conhecimento](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_026_ORACULOS_ANALITICOS_PRESERVACAO.md), como aprofundamento do Caderno 025.
+
+O documento estabelece cinco casos com resultados ideais deduzidos: observação perfeita (risco 0; K=1); transformação bijetiva reversível (risco 0; K=1); agregação de dois estados binários para classificar o primeiro componente (risco 0,25; K=0,50); a mesma agregação para classificar se os dois componentes são iguais (risco 0; K=1); e ruído de inversão de bit com probabilidade p até 0,5 (risco ótimo p; K=1−2p).
+
+O resultado conceitual principal é que a mesma observação agregada pode ser insuficiente para uma tarefa e suficiente para outra. Portanto, preservação de conhecimento deve ser avaliada em relação à tarefa, e não como porcentagem universal da identidade.
+
+**Limites:** resultados analíticos sob modelos binários explicitamente definidos; nenhuma simulação executada; nenhuma validação empírica; nenhuma fórmula numerada criada, alterada ou renumerada.
