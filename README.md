@@ -251,3 +251,14 @@ Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos
 - [Caderno 046 — Família de oráculos racionais: curvatura, posição do mínimo e exatidão da relaxação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_046_FAMILIA_ORACULOS_QUADRATICOS.md): deriva o mínimo exato e o limite de McCormick na raiz para q=cxθ+dx+e sob θ=x; compara curvatura positiva/negativa, mínimos interiores/fronteiriços e uma subdivisão que melhora mas não fecha o gap.
 
 **Estado:** deduções analíticas exatas e seis casos racionais; FAM1–FAM10 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 047 — Domínio correlacionado afim não diagonal
+
+- [Caderno 047 — Domínio correlacionado afim não diagonal: oráculo racional e certificação por subdivisão](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_047_DOMINIO_AFFINE_NAO_DIAGONAL.md): troca a relação diagonal por \(\theta=x/2+1/4\); demonstra o mínimo original zero, o limite inicial \(-1/2\) e a certificação exata após duas regiões.
+
+**Estado:** demonstração algébrica racional; AFF1–AFF10 ainda não executados automaticamente; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+## Nota de correção — Caderno 046
+
+A expressão geral do limite de McCormick na raiz para \(c>0\) e \(|d|\le2c\) foi corrigida de \(e-1\) para \(e-c\). Os seis exemplos tabulados usam \(c=\pm1\) e não mudam. A correção restaura a consistência para valores gerais de c.
