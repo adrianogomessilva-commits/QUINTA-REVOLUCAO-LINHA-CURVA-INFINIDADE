@@ -173,3 +173,12 @@ A revisão dos Cadernos 034 e 035 corrigiu a condição de P− robusto. Para a 
 - [Caderno 037 — Incerteza conjunta do intervalo e das margens](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_037_INcerteza_CONJUNTA_INTERVALO_MARGENS.md)
 
 Integra a incerteza dos limites do intervalo e das duas margens; distingue faixas retangulares de conjuntos conjuntos dependentes; demonstra condicionalmente exclusividade, exaustividade e monotonicidade conservadora. JOI1–JOI10 propostos, não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 038 — Oráculo finito e perfil das configurações admissíveis
+
+- [Caderno 038 — Oráculo finito e perfil das configurações admissíveis](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_038_ORACULO_FINITO_PERFIL_CONFIGURACOES.md)
+
+Especializa a avaliação universal do Caderno 037 a conjuntos finitos explicitamente enumerados. Define um oráculo local P+/P−/A/U, a decisão robusta por unanimidade e o perfil de contagens/frações das configurações. Apresenta contraexemplos analíticos em que as projeções dos extremos são conservadoras por ignorarem dependências, além de pseudocódigo e análise de complexidade O(N).
+
+**Estado:** formalização matemática e exemplos analíticos; FIN1–FIN12 propostos, não executados; sem implementação, benchmark, simulação ou validação empírica. Fórmulas 001–122 preservadas.
