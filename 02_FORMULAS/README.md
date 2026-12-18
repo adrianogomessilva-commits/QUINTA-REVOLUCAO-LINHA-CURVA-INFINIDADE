@@ -495,3 +495,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 075 — Revisão adversarial da matriz de decisão 074](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_075_REVISAO_ADVERSARIAL_MATRIZ_074.md): identifica 14 ambiguidades e riscos de especificação, incluindo precedência, limites versus dimensões, gramática racional, estados, integrity, chaves duplicadas, escopo dos relatórios e dependência estrutural de dual_y. Acrescenta doze fixtures propostos.
 
 **Estado:** revisão documental adversarial; não é auditoria independente nem execução de software. Os achados ainda não foram incorporados como errata aprovada; não há parser, verificador, testes executados ou validação computacional. Fórmulas 001–122 e Cadernos 001–074 preservados.
+
+
+## Caderno 076 — Errata controlada proposta para consolidação dos Cadernos 074 e 075
+
+- [Caderno 076 — Errata controlada proposta para consolidação dos Cadernos 074 e 075](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_076_ERRATA_CONTROLADA_CONSOLIDACAO_074_075.md): consolida uma ordem determinística P0–P12, separa limites de recursos de incompatibilidades dimensionais, distingue estados lexicais/estruturais/matemáticos, mantém a matriz claim/certificate e propõe uma camada separada para conformidade dos relatórios. Inclui 24 fixtures propostos.
+
+**Estado:** proposta documental não aprovada nem congelada. Limites concretos, gramática byte a byte, canonicalização, parser, digest, verificador, execução de fixtures e revisão independente permanecem pendentes. Fórmulas 001–122 e Cadernos 001–075 preservados.
