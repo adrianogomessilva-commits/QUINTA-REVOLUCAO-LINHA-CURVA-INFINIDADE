@@ -361,3 +361,15 @@ Define como propagar intervalos certificados nas consultas locais, no limite de 
 Formaliza certificados primal-duais para programação linear, demonstra a dualidade fraca e a certificação de ótimo por igualdade dos objetivos. Inclui exemplo racional verificável à mão, regras de aritmética exata e conexão com as consultas lineares dos Cadernos 055–056. Delimita a extensão a conjuntos convexos não poliedrais: certificados cônicos exigem tratamento próprio.
 
 **Estado:** demonstrações algébricas e exemplo racional; VER1–VER12 propostos, não executados; sem implementação de solver/verificador, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–056 preservados.
+
+
+## Correção matemática — Caderno 055
+
+Na revisão do exemplo elíptico, foi corrigido o último valor do limite inicial. O terceiro termo do mínimo local é \(-13/8-\sqrt{65}/16\), e, por ser negativo enquanto os dois primeiros termos são positivos, ele é o mínimo dos três. A expressão final anterior \(-21/16-\sqrt{145}/32\) não correspondia aos três candidatos calculados. A correção foi aplicada diretamente ao Caderno 055 e deve ser considerada a expressão válida.
+
+
+## Atualização — Caderno Técnico Experimental 057
+
+Foi acrescentado o [Caderno 057 — Certificados matemáticos verificáveis independentemente do solver](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_057_CERTIFICADOS_INDEPENDENTES_SOLVER.md). O caderno separa instância, candidato, certificado e verificador; demonstra a desigualdade fraca primal-dual para programação linear em forma padrão; apresenta um exemplo racional com ótimo certificado; formaliza a verificação racional de viabilidade e um certificado de inviabilidade pelo lema de Farkas; e conecta esses certificados às consultas de suporte dos Cadernos 055–056. Também define rastreabilidade, estados de saída e limites da confiança mínima.
+
+**Estado:** VER1–VER12 propostos, não executados. Não houve implementação, execução de solver, benchmark ou validação computacional. Fórmulas 001–122 e Cadernos 001–056 preservados; nenhuma fórmula principal criada ou renumerada.
