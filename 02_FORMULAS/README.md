@@ -167,3 +167,9 @@ Estuda a invariância da classificação sob conversão positiva coerente, a tro
 ## Correção de consistência — Cadernos 034–036
 
 A revisão dos Cadernos 034 e 035 corrigiu a condição de P− robusto. Para a regra local (U<-Delta_-), a validade em toda a faixa exige a maior magnitude admissível: (U<-Delta_{-,max}) (ou (U<-Delta_{max}) no caso simétrico do Caderno 034). A condição de A continua usando as menores margens. O Caderno 036 foi alinhado a essa correção na propriedade de inversão de orientação.
+
+## Caderno 037 — Incerteza conjunta do intervalo e das margens
+
+- [Caderno 037 — Incerteza conjunta do intervalo e das margens](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_037_INcerteza_CONJUNTA_INTERVALO_MARGENS.md)
+
+Integra a incerteza dos limites do intervalo e das duas margens; distingue faixas retangulares de conjuntos conjuntos dependentes; demonstra condicionalmente exclusividade, exaustividade e monotonicidade conservadora. JOI1–JOI10 propostos, não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
