@@ -259,3 +259,8 @@ Nenhuma exclusão de arquivo deve ser feita sem confirmar que não há conteúdo
 **Não realizado:** execução de parser, testes automatizados, fuzzing, digest, verificador, benchmark, comparação independente ou auditoria externa. O pacote JSON é exemplo textual, não foi validado por software e não possui digest.
 
 **Conclusão:** o Caderno 068 ainda não deve ser declarado congelado nem pronto para implementação. O Caderno 069 reduz ambiguidades ao torná-las explícitas, mas suas propostas precisam ser incorporadas por errata controlada. Fórmulas 001–122 permanecem intactas; nenhum novo número de fórmula principal foi criado ou renumerado.
+
+
+## Nota de revisão posterior — Caderno 070
+
+A classificação inicial de A069-01 foi refinada no Caderno 070. A ausência de um certificado primal-only dedicado não constitui, por si só, contradição lógica: o contrato 068 pode exigir o tipo LP_PRIMAL_DUAL, contendo primal_z e dual_y, enquanto o claim PRIMAL_FEASIBILITY autoriza concluir somente a viabilidade primal. O ponto passa a ser uma decisão de minimalidade/eficiência do certificado. Esta nota não apaga o registro original do achado; documenta sua reavaliação posterior. Ver [Caderno 070](CADERNO_TECNICO_EXPERIMENTAL_070_PACOTES_REFERENCIA_LP_FARKAS_E_REVISAO_ACHADOS.md).
