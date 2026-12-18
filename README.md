@@ -325,3 +325,12 @@ Formaliza a cota local \(E_i=Ah_i^2/4\) para a classe quadrática convexa analis
 Estende a certificação à classe \(q_A(x)=Ax^2+Dx+C\), com \(A\in[A_-,A_+]\), \(A_->0\), e D,C fixos. Deriva o limite local robusto minimizando os candidatos nos extremos do intervalo de A, a cota \(A_+h_i^2/4\), e um gap para o problema conjunto \(\min_A\min_x q_A(x)\). Separa incerteza do modelo, erro de relaxação e tolerância de certificação.
 
 **Estado:** deduções condicionais e exemplo racional; CUR1–CUR12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica.
+
+
+## Caderno 054 — Parâmetros correlacionados e limites poliedrais
+
+- [Caderno 054 — Parâmetros correlacionados: conjunto poliedral e limites locais certificados](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_054_PARAMETROS_CORRELACIONADOS_POLITOPO.md)
+
+Modela conjuntamente \(p=(A,D,C)\) em um poliedro compacto \(\mathcal P\), com \(A\ge A_->0\). Demonstra a redução do mínimo conjunto aos vértices do poliedro, deriva o oráculo local robusto e a cota \(A_{\max}h_i^2/4\), além de definir incumbente e gap certificados. Inclui exemplo racional de dependência entre parâmetros.
+
+**Estado:** deduções condicionais e exemplo racional; POL1–POL12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica.
