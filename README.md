@@ -642,3 +642,10 @@ Foi acrescentado o [Caderno Técnico Experimental 096](04_REVISOES_E_VALIDACOES/
 Foi acrescentado o [Caderno Técnico Experimental 097](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_097_REVISAO_ADVERSARIAL_CADERNO_096.md), revisão adversarial documental do Caderno 096. Foram registrados dez achados (sete P0 e três P1) sobre framing/EOF, bootstrap, identidade do runtime, duplicatas globais ou por objeto, orçamento de retenção, Unicode, precedência e maturidade. Dez fixtures adicionais foram propostos, ainda não executados.
 
 **Estado:** revisão documental, sem implementação, testes automatizados, fuzzing, comparação diferencial ou validação computacional. O Caderno 096 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 098 — errata controlada.
+
+
+## Continuidade técnica — Caderno 098
+
+Foi acrescentado o [Caderno Técnico Experimental 098](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_098_ERRATA_CONTROLADA_ACHADOS_097.md), proposta de errata controlada para os dez achados do Caderno 097. O documento esclarece framing e término de mensagem, propõe bootstrap fixo, distingue níveis de identidade do runtime, apresenta duas políticas explícitas para chaves duplicadas sem escolher uma, decompõe o orçamento de retenção, organiza a política Unicode e define maturidade como vetor de dimensões independentes. Doze fixtures foram propostos, ainda não executados.
+
+**Estado:** proposta documental não aprovada, não congelada e não implementada. Transporte/framing, bootstrap, valores/unidades de recursos, escolha A/B, precedência completa, identidade do runtime, gramática versionada e governança continuam pendentes. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 099 — revisão adversarial.
