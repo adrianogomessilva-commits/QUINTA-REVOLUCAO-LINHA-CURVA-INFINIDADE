@@ -423,3 +423,10 @@ Define a separação entre produtor e verificador, módulos, contratos, fronteir
 Define protocolo de teste diferencial, critérios de independência, concordância e divergência, vetores positivos/negativos/de limite, testes metamórficos, oráculos de referência, métricas descritivas e investigação de erros compartilhados.
 
 **Estado:** protocolo metodológico; nenhuma implementação comparada, teste diferencial executado, métrica calculada, benchmark ou auditoria externa. Fórmulas 001–122 preservadas.
+## Caderno 064 — Geração sistemática de casos, cobertura de testes e detecção de contraexemplos
+
+- [Caderno 064 — Geração sistemática de casos, cobertura de testes e detecção de contraexemplos](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_064_GERACAO_CASOS_COBERTURA_CONTRAEXEMPLOS.md)
+
+Define protocolo para gerar casos estruturais, de fronteira, degenerados, adversariais e aleatórios; medir cobertura por requisitos/classes/fronteiras/propriedades; usar oráculos analíticos e independentes; aplicar testes metamórficos justificados; minimizar contraexemplos; e registrar regressões e estados PASS/FAIL/BLOCKED/INDETERMINATE/NOT_APPLICABLE/INVALID_TEST.
+
+**Estado:** protocolo documental. Geradores, testes automatizados, cobertura medida, minimizador e comparações não foram implementados ou executados. Nenhuma fórmula principal nova; Fórmulas 001–122 e Cadernos 001–063 preservados.
