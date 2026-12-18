@@ -289,3 +289,12 @@ Analisa o produto \(z=x\theta\) quando \(\theta=\alpha x+\beta\). Demonstra que,
 Mantém a geometria afim decrescente e altera o sinal do coeficiente \(\gamma\) em \(q=\gamma x\theta+bx+c\theta+d\). Demonstra exatidão na raiz para \(\alpha<0,\gamma>0\) sob hipóteses explícitas, apresenta contraexemplo racional com \(\gamma<0\) e reduz o caso \(\gamma=0\) a um problema afim.
 
 **Estado:** deduções analíticas; GAM1–GAM10 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–048 preservados.
+
+
+## Caderno 050 — Subdivisão adaptativa e redução do gap
+
+- [Caderno 050 — Subdivisão adaptativa e redução certificada do gap em relaxação bilinear](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_050_SUBDIVISAO_ADAPTATIVA_GAP_BILINEAR.md)
+
+Deduz o limite inferior local \(L(a,b)\) para o contraexemplo racional do Caderno 049. Compara seis partições uniformes e uma partição assimétrica orientada pelo minimizador exato. Nesta instância, a partição assimétrica de duas regiões fecha o gap; a partição uniforme de doze regiões também o fecha.
+
+**Estado:** deduções e cálculos analíticos racionais; SUB1–SUB10 propostos, não executados; sem implementação, solver, benchmark computacional, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–049 preservados.
