@@ -700,3 +700,12 @@ A regra central é não ampliar a conclusão além do claim. Para PRIMAL_FEASIBI
 Foram especificados doze vetores T071-01 a T071-12, incluindo o caso em que dual_y é estruturalmente válido, porém matematicamente inviável, sem afetar a conclusão estritamente primal. Esses vetores não foram executados.
 
 **Estado real:** matriz documental proposta; sem implementação, parser, digest, testes automatizados, fuzzing, benchmark ou validação computacional. O Caderno 068 continua não congelado até aprovação da matriz e errata controlada. Fórmulas 001–122 preservadas.
+
+
+## Atualização — Caderno Técnico Experimental 072
+
+Foi publicado o [Caderno 072 — Errata controlada proposta para consolidação do contrato LP/Farkas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_072_ERRATA_CONTROLADA_CONTRATO_LP_FARKAS.md). O documento consolida os Cadernos 068–071 sem apagar versões anteriores. Harmoniza os quatro pares claim/certificate, fixa provisoriamente target=instance e o catálogo statement_version, remove extensions da proposta estrita, estabelece que integrity só aceita NOT_PROVIDED / UNSPECIFIED / null enquanto não houver mecanismo real, incorpora a gramática racional estrita e propõe precedência determinística.
+
+**Autocorreção preservada:** LP_PRIMAL_ONLY, sugerido no A069-01, não foi adotado como requisito atual; o Caderno 070 reclassificou o tema como escolha de minimalidade, e o Caderno 071 manteve LP_PRIMAL_DUAL para PRIMAL_FEASIBILITY, limitando a conclusão ao primal. A errata 072 preserva essa decisão e deixa LP_PRIMAL_ONLY como possibilidade futura versionada.
+
+**Estado real:** proposta documental não aprovada e não congelada. Não houve parser, serializador, digest, implementação, testes automatizados, fuzzing, benchmark ou revisão independente. Continuam abertos serialização/canonicalização, digest, limites de recursos, parser com detecção de chaves duplicadas, runtime, metadados do produtor e política operacional de autenticação. Fórmulas 001–122 permanecem intactas.
