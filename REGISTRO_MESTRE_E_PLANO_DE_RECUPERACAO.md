@@ -776,3 +776,14 @@ Foi acrescentado o [Caderno 080](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERI
 **Estado real:** revisão e correção documental; conferência algébrica simples do exemplo D080-01. D080-01 a D080-10 não foram executados. Não houve implementação, parser, serializador, digest, testes automatizados, fuzzing, benchmark, revisão independente ou validação computacional. A proposta não está aprovada nem congelada. Fórmulas 001–122 e Cadernos 001–079 permanecem preservados; nenhuma fórmula principal foi criada ou renumerada.
 
 **Próxima etapa:** revisão adversarial do Caderno 080, a ser registrada no Caderno 081.
+
+
+## Continuidade — Caderno Técnico Experimental 081
+
+Foi acrescentado o [Caderno 081](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_081_REVISAO_ADVERSARIAL_CADERNO_080.md), revisão adversarial documental do Caderno 080. Foram identificados oito achados: (A081-01) limites de recursos chegam tarde para gramática/canonicalidade dos racionais; (A081-02) fronteiras P8–P10 sobrepostas; (A081-03) envelope-bootstrap sem caminhos e tipos fechados; (A081-04) D080-01 é núcleo algébrico, não pacote integral reproduzível; (A081-05) estados positivos e afirmações autorizadas não estão em tabela normativa; (A081-06) identificador inválido e identificador válido não suportado precisam de classificação distinta; (A081-07) oráculo de schema desconhecido precisa provar parada em P3; (A081-08) falta regra para colisão entre erro sintático já demonstrado e limite de parsing.
+
+A conta escalar A=[1], b=[1], c=[0], z=[1], y=[1] foi conferida manualmente: primal viável, desigualdade dual violada. Isso não valida envelope ou software.
+
+**Estado real:** revisão documental e conferência algébrica manual. Nenhum fixture foi executado; não houve implementação, parser, serialização, digest, testes automatizados, fuzzing, benchmark, auditoria externa ou validação computacional. O Caderno 080 não deve ser congelado. Fórmulas 001–122 e Cadernos 001–080 preservados.
+
+**Próxima etapa:** Caderno 082 — Errata controlada para resolução dos achados A081-01 a A081-08.
