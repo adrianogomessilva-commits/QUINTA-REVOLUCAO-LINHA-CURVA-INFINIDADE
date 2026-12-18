@@ -161,3 +161,14 @@ Ponto metodológico prioritário: excluir deslocamentos próximos da origem e da
 **Limite desta atualização:** nenhum valor numérico dos Cadernos 012–015 foi recalculado nesta auditoria. Os resultados permanecem documentados como resultados dos experimentos anteriores, aguardando reprodução independente com código e sementes fixas.
 
 **Próxima prioridade quantitativa:** reproduzir 014 e 015; depois comparar controles circulares, phase randomization, IAAFT e bootstrap em blocos, com processos nulos e alternativas conhecidos, incluindo distribuições não gaussianas, heterocedasticidade, tendências, sazonalidade, quebras e relações defasadas. A pesquisa permanece em desenvolvimento; não há validação empírica geral das Fórmulas 119–122.
+
+
+## 12. Protocolo integrado de continuidade — Caderno 017
+
+Foi acrescentado o [Caderno 017 — Protocolo integrado de reprodução, validação e continuidade por fases](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_017_PROTOCOLO_INTEGRADO_DE_REPRODUCAO_E_VALIDACAO.md).
+
+O documento separa reprodução histórica fiel dos experimentos 012–015 e aperfeiçoamentos metodológicos futuros; estabelece perguntas testáveis, matriz de processos geradores e métodos comparados, diagnósticos de fidelidade dos surrogates, regras inferenciais, critérios de avanço/revisão/suspensão e a ligação com as Fórmulas 119–122.
+
+Também organiza a continuidade integrada em sete fases: recuperação histórica; formalização matemática; reprodução computacional; validação estatística; aplicações interdisciplinares; arquitetura tecnológica e segurança; documentação, revisão e transferência.
+
+**Limite:** o Caderno 017 é um protocolo prospectivo. Não contém novos cálculos, reprodução dos Cadernos 012–015 nem validação empírica. A próxima tarefa quantitativa continua sendo recuperar código, sementes e ambientes originais e reproduzir 014 e 015 sem alterar seus procedimentos.
