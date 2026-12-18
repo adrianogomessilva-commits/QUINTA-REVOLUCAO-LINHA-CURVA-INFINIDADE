@@ -168,7 +168,7 @@ Se a margem for tratada como variável aleatória, a presente regra não autoriz
 - **UNC4 — A robusto:** verificar simultaneamente \(L>-\Delta_{\min}\) e \(U<\Delta_{\min}\), inclusive fronteiras.
 - **UNC5 — Exclusividade:** nenhuma entrada válida pode receber duas classificações robustas.
 - **UNC6 — Exaustividade:** toda entrada válida recebe exatamente uma classificação.
-- **UNC7 — Monotonicidade da faixa:** ampliar a faixa admissível não pode transformar uma classificação robusta já válida em outra classificação robusta incompatível; pode, contudo, transformar P ou A em U.
+- **UNC7 — Sensibilidade aos extremos da faixa:** aumentar apenas \(\Delta_{\max}\) pode retirar P+ robusto, sem alterar as condições de P− ou A; diminuir apenas \(\Delta_{\min}\) pode retirar A robusto e pode tornar P− robusto, sem alterar a condição de P+. Verificar cada efeito com casos de fronteira e faixas encaixadas.
 - **UNC8 — Sensibilidade:** comparar classificações em vários valores da faixa e verificar se U robusto é acionado quando a decisão não é uniforme.
 
 **Estado:** UNC1–UNC8 são testes propostos. Nenhum teste de software foi executado neste caderno.
