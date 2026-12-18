@@ -140,3 +140,10 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 031](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_031_REGRA_DECISAO_DIFERENCA_EQUIVALENCIA_INDETERMINACAO.md): regra de três zonas para diferença relevante, equivalência prática e indeterminação, com cuidados de potência, dependência, multiplicidade e análise sequencial.
 
 **Estado:** especificação metodológica; testes DIF1–DIF10 ainda não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 032 — Casos analíticos da regra de três zonas
+
+- [Caderno 032](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_032_CASOS_ANALITICOS_REGRA_TRES_ZONAS.md): doze casos analíticos, metadado direcional P+/P−, tratamento explícito das fronteiras, propriedades de consistência e plano REF1–REF7.
+
+**Estado:** especificação de referência; testes não executados; sem simulação ou validação empírica. Fórmulas 001–122 preservadas.
