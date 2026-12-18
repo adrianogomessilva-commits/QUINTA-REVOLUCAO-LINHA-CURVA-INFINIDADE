@@ -880,3 +880,10 @@ O [Caderno Técnico Experimental 092](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_E
 O [Caderno Técnico Experimental 093](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_093_REVISAO_ADVERSARIAL_CADERNO_092.md) revisa adversarialmente o Caderno 092 e registra oito achados: perfil mínimo de bootstrap antes de E0b; snapshot imutável da configuração; regra para BOM UTF-8; precedência e offsets independentes de buffers; semântica de igualdade Unicode; contagem de bytes oferecidos/aceitos; governança dos perfis; e preservação do fluxo histórico original.
 
 **Estado:** revisão documental, com cinco achados P0 e três P1. Nenhuma condição matemática ou estado do Caderno 072 foi alterado. Não houve implementação, testes ou validação computacional. O Caderno 092 requer errata controlada. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 094 — errata controlada.
+
+
+## Continuidade técnica — Caderno 094
+
+O [Caderno Técnico Experimental 094](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_094_ERRATA_CONTROLADA_CORRECAO_ACHADOS_093.md) propõe errata para os oito achados do Caderno 093. Separa perfil de bootstrap e perfil semântico; define snapshot lógico de configuração; propõe rejeição do BOM UTF-8 inicial; esclarece offsets e limites byte a byte; fixa igualdade exata de sequências Unicode para duplicatas; estabelece requisitos de governança; e distingue mensagem bruta de prefixo aceito na reprodução histórica.
+
+**Estado:** proposta documental não aprovada, não congelada e não implementada. Valores de perfis, mecanismo de integridade, governança, parser, fixtures e testes permanecem pendentes. Nenhum teste computacional foi executado. Fórmulas 001–122 preservadas. Próxima etapa: Caderno 095 — revisão adversarial.
