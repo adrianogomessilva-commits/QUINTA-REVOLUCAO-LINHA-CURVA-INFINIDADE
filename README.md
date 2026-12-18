@@ -569,3 +569,9 @@ O [Caderno Técnico Experimental 085](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_E
 O [Caderno Técnico Experimental 086](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_086_ERRATA_CONTROLADA_CORRECAO_ACHADOS_085.md) apresenta errata controlada proposta para os sete achados do Caderno 085: gramáticas lexicais de schema_id e target; strings JSON como valores escalares Unicode; parser genérico streaming com memória limitada e sem árvore completa obrigatória; igualdade exata de chaves após decodificação; perfil de recursos local identificável e versionado; diagnóstico determinístico de limites; e preservação da matriz matemática LP/Farkas do Caderno 072.
 
 **Estado:** proposta documental não aprovada, não congelada e não implementada. O perfil concreto e os limites numéricos permanecem pendentes. Nenhum parser, fixture, teste automatizado, fuzzing, benchmark ou validação computacional foi executado. Fórmulas 001–122 e Cadernos 001–085 preservados. Próxima etapa: Caderno 087 — revisão adversarial.
+
+## Continuidade técnica — Caderno 087
+
+O [Caderno Técnico Experimental 087](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_087_REVISAO_ADVERSARIAL_CADERNO_086.md) revisa adversarialmente o Caderno 086 e registra seis achados sobre exemplo lexical contraditório, identidade reproduzível do perfil de recursos, orçamento de memória e custo da detecção de chaves duplicadas, offsets e primeira evidência, regex auxiliar e classificação de perfil incompatível.
+
+**Estado:** revisão documental, sem testes computacionais. O Caderno 086 requer errata controlada. Fórmulas 001–122 e Cadernos 001–086 preservados. Próxima etapa: Caderno 088 — errata controlada.
