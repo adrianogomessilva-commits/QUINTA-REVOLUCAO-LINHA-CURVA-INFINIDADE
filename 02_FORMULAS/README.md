@@ -563,3 +563,9 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 087 — Revisão adversarial do Caderno 086](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_087_REVISAO_ADVERSARIAL_CADERNO_086.md): registra seis achados documentais: exemplo de schema_id incompatível com a gramática; identidade reproduzível do perfil de recursos; orçamento de memória/custo para detecção de duplicatas; semântica precisa de offsets e primeira evidência; equivalência entre gramática e regex auxiliar; e classificação de perfil incompatível na taxonomia existente.
 
 **Estado:** revisão documental adversarial; nenhum teste computacional executado. O Caderno 086 requer errata controlada. Fórmulas 001–122 e Cadernos 001–086 preservados.
+
+## Caderno 088 — Errata controlada para correção dos achados 087
+
+- [Caderno 088 — Errata controlada para correção dos achados 087](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_088_ERRATA_CONTROLADA_CORRECAO_ACHADOS_087.md): corrige o exemplo lexical de schema_id; propõe registro imutável/versionado de perfis e identificação reproduzível de conteúdo; amplia o orçamento de recursos para detecção de chaves duplicadas; fixa convenções zero-based para offsets e eventos lógicos; retira regex auxiliar da referência normativa; e propõe E0 ambiental com NOT_VERIFIED_UNSUPPORTED para perfil local incompatível.
+
+**Estado:** errata documental proposta, não aprovada, não congelada e não implementada. Registro concreto, identificação de conteúdo, limites numéricos, fixtures e testes continuam pendentes. Fórmulas 001–122 e Cadernos 001–087 preservados.
