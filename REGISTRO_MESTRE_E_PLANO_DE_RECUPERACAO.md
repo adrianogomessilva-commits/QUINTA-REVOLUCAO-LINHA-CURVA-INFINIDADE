@@ -909,3 +909,14 @@ Foram propostos dez fixtures adicionais F096-01 a F096-10. Os dezesseis fixtures
 **Estado real:** errata documental proposta, não aprovada, não congelada e não implementada. Framing normativo, valores de recursos, máquina de estados completa, mecanismo de snapshot, confiança/governança, schema/canonicalização de relatório, testes e comparação independente permanecem pendentes. Não houve execução computacional, auditoria independente ou validação de interoperabilidade. Fórmulas 001–122, Cadernos 001–095 e condições matemáticas LP/Farkas preservados.
 
 **Próxima etapa:** Caderno 097 — revisão adversarial do Caderno 096.
+
+
+## Continuidade técnica — Caderno 097
+
+Foi acrescentado o [Caderno Técnico Experimental 097 — Revisão adversarial do Caderno 096](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_097_REVISAO_ADVERSARIAL_CADERNO_096.md). A revisão documental registra dez achados (sete P0 e três P1): (A097-01) framing confiável ainda sem contrato; (A097-02) distinção entre fim de mensagem, frame e stream; (A097-03) bootstrap mínimo circular; (A097-04) identidade incompleta do runtime e dependências dinâmicas; (A097-05) conflito entre política global e por objeto para chaves duplicadas; (A097-06) orçamento agregado de retenção em objetos aninhados; (A097-07) relação entre surrogate pairs e gramática JSON; (A097-08) precedência de eventos simultâneos; (A097-09) maturidade como vetor multidimensional; e (A097-10) linguagem que pode superestimar o fechamento dos achados.
+
+Foram propostos dez novos fixtures para framing, EOF, múltiplas mensagens, bootstrap, dependências dinâmicas, duplicatas, memória, Unicode, precedência e maturidade. Não foram executados.
+
+**Estado real:** revisão documental adversarial. Não houve implementação, testes automatizados, fuzzing, benchmark, comparação diferencial, validação computacional, auditoria independente ou congelamento. O Caderno 096 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas.
+
+**Próxima etapa:** Caderno 098 — errata controlada para os achados A097-01 a A097-10.
