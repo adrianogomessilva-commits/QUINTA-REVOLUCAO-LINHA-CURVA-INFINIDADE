@@ -98,3 +98,12 @@ Links:
 **Pesquisa em desenvolvimento.** Há formalizações conceituais, comparações preliminares, testes sintéticos reproduzíveis, verificações exaustivas de uma regra combinatória e aplicações exploratórias em dados históricos públicos. Ainda não há comprovação empírica independente de vantagem das fórmulas, mecanismo causal, ineditismo ou aplicabilidade universal.
 
 Este Registro Mestre descreve o estado atual e orienta a continuidade. Não substitui os documentos técnicos nem encerra a investigação.
+
+
+## 7. Atualização de continuidade — Cadernos 012–013
+
+- **Caderno 012:** controle por deslocamento circular em séries AR(1) independentes. O documento registra que a suavização aumentou a magnitude da correlação, sem exceder a distribuição nula adotada; explicita pressupostos e limitações do deslocamento.
+- **Caderno 013:** comparação sintética entre Pearson ingênuo, deslocamento circular, phase randomization e IAAFT. Em 300 pares AR(1) independentes, Pearson ingênuo rejeitou 33,33% a 5%, enquanto deslocamento circular rejeitou 5,00%. Em 100 pares por método, phase randomization e IAAFT rejeitaram 3,00% cada. As amostras Monte Carlo são limitadas; os resultados não demonstram validade universal nem superioridade geral.
+- **Prioridade seguinte:** aumentar repetições, calcular intervalos de incerteza, testar potência sob alternativas conhecidas e avaliar fidelidade dos surrogates em séries não gaussianas, com tendência, sazonalidade, heterocedasticidade e quebras.
+
+Os Cadernos 012–013 são registros experimentais sintéticos. Não substituem validação com dados observacionais e modelos nulos próprios de cada domínio. Nenhum relatório final foi produzido; a pesquisa permanece em aperfeiçoamento progressivo.
