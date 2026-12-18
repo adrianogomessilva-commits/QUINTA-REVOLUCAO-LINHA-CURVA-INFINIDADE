@@ -513,3 +513,9 @@ Foi acrescentado o [Caderno Técnico Experimental 076](04_REVISOES_E_VALIDACOES/
 Foi acrescentado o [Caderno 077](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_077_REVISAO_ADVERSARIAL_CONSOLIDACAO_076.md), com oito achados documentais sobre schema/versionamento, compatibilidade claim/certificate, gramática racional, limites e dimensões, integrity, fixtures e camada de relatório. As condições matemáticas primal/dual/Farkas foram mantidas.
 
 **Estado:** revisão documental, sem implementação ou execução de testes. O contrato permanece não aprovado e não congelado. Fórmulas 001–122 e Cadernos 001–076 preservados.
+
+
+## Errata controlada — Caderno 078
+- [Caderno 078 — Resolução proposta dos achados 077](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_078_ERRATA_CONTROLADA_RESOLUCAO_ACHADOS_077.md): fecha documentalmente a matriz de compatibilidade, bootstrap do schema, gramática racional, parsing limitado e integrity; separa REPORT_* do núcleo e registra a dívida de compatibilidade de dual_y.
+
+**Estado:** proposta não aprovada, não congelada e não implementada. Não representa execução de fixtures ou validação computacional.
