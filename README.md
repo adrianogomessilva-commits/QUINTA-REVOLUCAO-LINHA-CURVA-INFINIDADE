@@ -280,3 +280,12 @@ Generaliza a relação diagonal para \(\theta=\alpha x+\beta\), reduz a função
 Analisa o produto \(z=x\theta\) quando \(\theta=\alpha x+\beta\). Demonstra que, para \(\alpha<0\), a relaxação inferior de McCormick na raiz fornece o mínimo exato do produto puro em uma dimensão; para \(\alpha=0\), o produto é representado exatamente. Inclui exemplo racional em intervalo assimétrico e delimita o contraste com \(\alpha>0\).
 
 **Estado:** deduções analíticas; NEG1–NEG5, ZERO1–ZERO2, ASYM1, SIGN1 e SCOPE1 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–047 preservados.
+
+
+## Caderno 049 — Sinal do coeficiente bilinear
+
+- [Caderno 049 — Sinal do coeficiente bilinear: orientação da relaxação e perda de exatidão](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_049_SINAL_COEFICIENTE_BILINEAR.md)
+
+Mantém a geometria afim decrescente e altera o sinal do coeficiente \(\gamma\) em \(q=\gamma x\theta+bx+c\theta+d\). Demonstra exatidão na raiz para \(\alpha<0,\gamma>0\) sob hipóteses explícitas, apresenta contraexemplo racional com \(\gamma<0\) e reduz o caso \(\gamma=0\) a um problema afim.
+
+**Estado:** deduções analíticas; GAM1–GAM10 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–048 preservados.
