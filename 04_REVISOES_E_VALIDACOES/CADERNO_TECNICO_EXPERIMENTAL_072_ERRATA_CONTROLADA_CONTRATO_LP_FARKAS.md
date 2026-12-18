@@ -112,7 +112,7 @@ A seção permanece obrigatória. Enquanto não houver algoritmo de digest, seri
 - algorithm_id = UNSPECIFIED
 - digest = null
 
-DECLARED e VERIFIED não são estados operacionais autorizados nesta versão. Se recebidos, devem ser rejeitados como estado de integridade não suportado/inválido, sem alegar que a integridade foi verificada. A presença de integrity não é prova de autenticidade, autoria ou validade matemática.
+DECLARED e VERIFIED não são estados operacionais autorizados nesta versão. Se recebidos, devem ser classificados como REJECTED_UNSUPPORTED_SCOPE, pois o mecanismo que lhes daria significado ainda não existe; não classificá-los como REJECTED_INTEGRITY, que fica reservado à falha de um mecanismo previamente definido e habilitado. Nunca alegar que a integridade foi verificada. A presença de integrity não é prova de autenticidade, autoria ou validade matemática.
 
 ### 5.6 producer
 
