@@ -183,3 +183,12 @@ A inspeção da árvore principal e das pastas de fórmulas e validações não 
 O Caderno 018 aprofunda quatro requisitos das Fórmulas 119–122: ordenação justificada das escalas; critério de ausência com poder suficiente para excluir efeitos relevantes; comparabilidade das intensidades; e regra explícita para enumerar episódios P–A–P. Nenhuma fórmula foi alterada ou renumerada.
 
 **Limite:** auditoria documental e matemática preliminar; nenhum novo cálculo, simulação ou validação empírica foi executado.
+
+
+## 14. Regra operacional dos estados e trilha de decisão — Caderno 019
+
+Foi acrescentado o [Caderno 019 — Regra operacional dos estados P/A/U/NA e trilha de decisão multiescalar](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_019_REGRA_OPERACIONAL_ESTADOS_E_DECISAO.md).
+
+O documento transforma os requisitos dos Cadernos 017–018 em uma ficha de análise e fluxo de decisão: define condições mínimas para presença confirmada (P), ausência confirmada apenas dentro do protocolo (A), indeterminação (U) e não aplicabilidade (NA); exige definição da relação-alvo, ordenação justificada das escalas, critério de efeito mínimo relevante, potência/qualidade dos dados e registro de incerteza. Também define verificações de consistência a implementar para as Fórmulas 119–122.
+
+**Limite:** especificação metodológica proposta; nenhum teste de software, simulação ou validação empírica foi executado no Caderno 019. Nenhuma fórmula foi alterada ou renumerada.
