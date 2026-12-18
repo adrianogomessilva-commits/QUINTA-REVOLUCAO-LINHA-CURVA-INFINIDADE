@@ -447,14 +447,14 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 067 — Grafo de dependências e portões de conformidade do verificador](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_067_GRAFO_DEPENDENCIAS_E_PORTOES_VERIFICADOR.md): nós N0–N12, dependências, portões G0–G8, propagação de falhas e associação aos testes T066-01 a T066-10. Especificação arquitetural; implementação e validação computacional não realizadas.
 
 
-## Caderno Técnico 068 — Contrato mínimo de entrada LP/Farkas
-- [Caderno 068 — Contrato mínimo de entrada para o verificador LP/Farkas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_068_CONTRATO_ENTRADA_VERIFICADOR_LP_FARKAS.md): define o modelo lógico do envelope, campos obrigatórios/opcionais, convenções de LP primal-dual e Farkas, tipos/dimensões, gramática racional canônica, política de chaves desconhecidas/duplicadas, estados e fixtures válidos/inválidos.
-
-**Estado:** especificação documental versão LPF-INPUT-1.0-draft. Codificação física, canonicalização byte a byte, digest, limites concretos e linguagem/runtime permanecem abertos. Parser, verificador e digest de produção não implementados; testes não executados. Fórmulas 001–122 preservadas.
-
-
 ## Caderno Técnico 068 — Contrato mínimo de entrada do verificador LP/Farkas
 
 - [Caderno 068 — Contrato mínimo de entrada do verificador LP/Farkas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_068_CONTRATO_MINIMO_ENTRADA_VERIFICADOR_LP_FARKAS.md): define o contrato lógico para instâncias racionais LP na forma padrão de minimização e certificados de Farkas; especifica envelope, campos, tipos, dimensões, racional canônico, compatibilidade claim/certificate, política de chaves, estados e fixtures válidas/inválidas.
 
 **Estado:** especificação documental proposta. Serialização byte a byte, canonicalização física, algoritmo digest, limites concretos e linguagem/runtime permanecem em aberto. Parser, verificador e digest de produção não implementados; testes não executados. Fórmulas 001–122 e Cadernos 001–067 preservados.
+
+
+## Caderno Técnico 069 — Auditoria de consistência do contrato LP/Farkas
+- [Caderno 069 — Auditoria de consistência do contrato LP/Farkas e pacotes de referência](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_069_AUDITORIA_CONSISTENCIA_CONTRATO_LP_FARKAS.md): registra dez achados documentais, propõe erratas controladas, inclui um pacote LP-OPT-01 integral ilustrativo e mutações negativas.
+
+**Estado:** auditoria documental e conferência algébrica manual; sem parser, execução de testes, digest, verificador, fuzzing ou validação computacional. O Caderno 068 permanece rascunho até revisão das propostas do 069. Fórmulas 001–122 preservadas.
