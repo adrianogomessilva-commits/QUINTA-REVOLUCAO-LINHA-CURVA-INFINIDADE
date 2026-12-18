@@ -561,3 +561,10 @@ Foi acrescentado o [Caderno 054 — Parâmetros correlacionados: conjunto polied
 Foi acrescentado o [Caderno 055 — Conjuntos convexos não poliedrais: oráculo de suporte e limites locais certificados](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_055_CONJUNTOS_CONVEXOS_ORACULO_SUPORTE.md). O estudo estende a classe de conjuntos de parâmetros a um conjunto compacto convexo \(\mathcal K\), possivelmente com fronteira curva. A função suporte converte cada minimização linear em parâmetro em uma consulta de suporte, permitindo derivar o limite local robusto sem enumerar vértices. Mantém-se a cota \(A_{\max}h_i^2/4\), sob \(A\ge A_->0\). O exemplo de elipse foi conferido e corrigido por expressões analíticas exatas.
 
 **Estado:** deduções condicionais e exemplo analítico; CVX1–CVX12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Não há alegação de superioridade computacional. Nenhuma fórmula numerada criada, alterada ou renumerada; Fórmulas 001–122 e Cadernos 001–054 preservados.
+
+
+## Atualização — Caderno Técnico Experimental 056
+
+Foi acrescentado o [Caderno 056 — Certificação numérica intervalar: propagação de erros em oráculos, limites e gap global](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_056_CERTIFICACAO_NUMERICA_INTERVALAR.md). O caderno estabelece um contrato para oráculos com intervalos certificados, propaga os extremos nas três consultas locais, exige limites certificados para o coeficiente de curvatura e constrói incumbentes somente com pares admissíveis verificados. Define o gap \(G_{\mathrm{cert}}=\overline U_S-\underline L_{\mathcal I}\) e determina que gap negativo ou ausência de certificado bloqueia o encerramento.
+
+**Estado:** formalização condicional e exemplo aritmético; INT1–INT12 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–055 preservados, sem criação ou renumeração de fórmula principal.
