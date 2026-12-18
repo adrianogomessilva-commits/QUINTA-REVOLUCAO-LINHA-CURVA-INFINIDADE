@@ -669,3 +669,14 @@ Foi criado e publicado o [Caderno 068](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_
 Foi acrescentado o [Caderno 068 — Contrato mínimo de entrada do verificador LP/Farkas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_068_CONTRATO_MINIMO_ENTRADA_VERIFICADOR_LP_FARKAS.md). O documento define o contrato lógico para a forma padrão \(\min c^Tz\), \(Az=b\), \(z\geq0\), seu dual \(\max b^Ty\), \(A^Ty\leq c\), e o testemunho de Farkas \(A^Ty\geq0\), \(b^Ty<0\). Especifica os campos obrigatórios do envelope, tipos e dimensões de A, b, c, z e y, representação racional canônica, compatibilidade entre afirmação e certificado, política de chaves, estados de rejeição/verificação/indeterminação e fixtures algébricas válidas e inválidas.
 
 **Estado real:** especificação documental proposta; revisão independente e congelamento formal ainda pendentes. Serialização byte a byte, canonicalização física, algoritmo digest, limites concretos de recursos e linguagem/runtime permanecem deliberadamente abertos. Parser, serializador, digest de produção, núcleo racional e verificador não implementados; testes automatizados, fuzzing, benchmark e validação computacional não executados. Fórmulas 001–122 e Cadernos 001–067 preservados; nenhuma fórmula principal criada, alterada ou renumerada.
+
+
+## Atualização — Caderno Técnico Experimental 069
+
+Foi publicado o [Caderno 069 — Auditoria de consistência do contrato LP/Farkas e pacotes de referência](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_069_AUDITORIA_CONSISTENCIA_CONTRATO_LP_FARKAS.md). A revisão documental identificou dez achados, incluindo a ausência de certificado primal-only para PRIMAL_FEASIBILITY, a divergência histórica sobre a obrigatoriedade de integrity, a falta de autoridade definida para os estados DECLARED/VERIFIED, campos target/statement_version insuficientemente fechados, gramática racional a detalhar, falta de pacotes completos e referências duplicadas/inconsistentes ao Caderno 068.
+
+O Caderno 069 propõe resoluções, apresenta um pacote LP-OPT-01 integral ilustrativo e mutações negativas com resultados esperados. As contas foram conferidas algebricamente no texto; o pacote não foi submetido a parser nem a teste automatizado.
+
+**Estado real:** auditoria documental, não validação computacional. O Caderno 068 não deve ser declarado congelado nem pronto para implementação até que as propostas do 069 sejam revisadas e incorporadas por errata controlada. Parser, serializador, digest de produção, verificador, testes automatizados, fuzzing e benchmark continuam não realizados. Fórmulas 001–122 preservadas; nenhuma fórmula principal criada, alterada ou renumerada.
+
+**Reconciliação histórica:** registros anteriores que descrevem integrity como opcional ou apontam para um nome de arquivo alternativo do Caderno 068 ficam identificados como históricos e supersedidos pela revisão documental, sem apagamento de sua proveniência.
