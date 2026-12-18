@@ -391,3 +391,12 @@ Especifica um contrato conceitual de dados para certificados racionais, incluind
 Converte a especificação do Caderno 058 em protocolo por camadas e fixa fixtures algébricas para ótimo LP exato, gap positivo, inviabilidade por Farkas e certificados inválidos. Define gramática racional canônica, matriz de conformidade, testes adversariais e ordem recomendada de verificação.
 
 **Estado:** especificação; PROT1–PROT16 propostos, não executados. Sem parser, verificador, hash implementado, benchmark ou validação computacional. Fórmulas 001–122 preservadas.
+
+
+## Caderno 060 — Aritmética racional exata
+
+- [Caderno 060 — Aritmética racional exata e obrigações do núcleo numérico](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_060_ARITMETICA_RACIONAL_EXATA.md)
+
+Define o núcleo de racionais exatos para o futuro verificador: representação canônica, normalização, operações, comparação, limites de recursos e integração com a verificação LP/Farkas. Inclui casos algébricos de referência e propriedades para testes futuros.
+
+**Estado:** especificação; RAT1–RAT12 e testes de propriedades não executados. Sem implementação, benchmark ou validação computacional. Fórmulas 001–122 preservadas.
