@@ -96,3 +96,9 @@ A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecio
 - [Caderno 021 — Identidade da característica e manifestação multiescalar](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_021_IDENTIDADE_CARACTERISTICA_E_MANIFESTACAO_MULTIESCALAR.md): distingue identidade, manifestação e indicador, com hipóteses e protocolo para investigar continuidade, mudança e artefatos de medição.
 
 **Estado:** estrutura conceitual e protocolo proposto; sem validação empírica.
+
+
+## Identificabilidade e equivalência observacional — Caderno 022
+- [Caderno 022 — Identificabilidade e equivalência observacional entre escalas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_022_IDENTIFICABILIDADE_E_EQUIVALENCIA_OBSERVACIONAL.md): demonstra uma limitação de identificação por reparametrização e propõe testes para distinguir hipóteses observacionalmente equivalentes.
+
+**Estado:** demonstração condicional no modelo especificado; experimentos propostos, ainda não executados.
