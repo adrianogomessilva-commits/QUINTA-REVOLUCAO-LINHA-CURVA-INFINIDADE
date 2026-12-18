@@ -271,3 +271,12 @@ A expressão geral do limite de McCormick na raiz para \(c>0\) e \(|d|\le2c\) fo
 Generaliza a relação diagonal para \(\theta=\alpha x+\beta\), reduz a função bilinear-afim a uma quadrática e apresenta um exemplo racional não diagonal. Compara o mínimo original, o limite de McCormick na raiz, os limites após subdivisão e o gap global.
 
 **Estado:** deduções analíticas e exemplo racional; AFF1–AFF10 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–046 preservados.
+
+
+## Caderno 048 — Inclinação negativa, inclinação nula e intervalos assimétricos
+
+- [Caderno 048 — Inclinação negativa, inclinação nula e intervalos assimétricos no domínio afim](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_048_INCLINACAO_NEGATIVA_ZERO_INTERVALOS_ASSIMETRICOS.md)
+
+Analisa o produto \(z=x\theta\) quando \(\theta=\alpha x+\beta\). Demonstra que, para \(\alpha<0\), a relaxação inferior de McCormick na raiz fornece o mínimo exato do produto puro em uma dimensão; para \(\alpha=0\), o produto é representado exatamente. Inclui exemplo racional em intervalo assimétrico e delimita o contraste com \(\alpha>0\).
+
+**Estado:** deduções analíticas; NEG1–NEG5, ZERO1–ZERO2, ASYM1, SIGN1 e SCOPE1 propostos, não executados; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–047 preservados.
