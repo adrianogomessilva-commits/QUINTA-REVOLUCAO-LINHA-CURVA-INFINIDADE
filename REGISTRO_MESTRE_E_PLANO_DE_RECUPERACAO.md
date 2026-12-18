@@ -192,3 +192,12 @@ Foi acrescentado o [Caderno 019 — Regra operacional dos estados P/A/U/NA e tri
 O documento transforma os requisitos dos Cadernos 017–018 em uma ficha de análise e fluxo de decisão: define condições mínimas para presença confirmada (P), ausência confirmada apenas dentro do protocolo (A), indeterminação (U) e não aplicabilidade (NA); exige definição da relação-alvo, ordenação justificada das escalas, critério de efeito mínimo relevante, potência/qualidade dos dados e registro de incerteza. Também define verificações de consistência a implementar para as Fórmulas 119–122.
 
 **Limite:** especificação metodológica proposta; nenhum teste de software, simulação ou validação empírica foi executado no Caderno 019. Nenhuma fórmula foi alterada ou renumerada.
+
+
+## 15. Taxonomia, ordenação e comparabilidade das escalas — Caderno 020
+
+Foi acrescentado o [Caderno 020 — Taxonomia, ordenação e comparabilidade das escalas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_020_TAXONOMIA_E_ORDENACAO_DAS_ESCALAS.md).
+
+O documento estabelece um descritor mínimo para cada escala e separa três conceitos: ordem, distância e comparabilidade. Reconhece que algumas escalas podem formar apenas uma ordem parcial ou permanecer incomparáveis; portanto, não se deve forçar uma sequência total para preencher os índices das Fórmulas 119–121. Também especifica requisitos de comparabilidade das intensidades para as Fórmulas 120 e 122.
+
+**Limite:** especificação conceitual e metodológica; exemplos ilustrativos, sem novos cálculos, testes executados ou validação empírica. Nenhuma fórmula foi criada, alterada ou renumerada.
