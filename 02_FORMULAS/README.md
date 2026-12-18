@@ -79,3 +79,9 @@ Distingue coincidência amostral, equivalência distributiva, equivalência rest
 - [Caderno 024 — Benchmark sintético e oráculo analítico para identificabilidade](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_024_BENCHMARK_SINTETICO_E_ORACULO_ANALITICO.md)
 
 Especifica cenários S1–S9 e seus resultados esperados, separando reparametrização de hipóteses físicas concorrentes. S1 tem equivalência algébrica demonstrada; S2 depende de âncora externa fixa; simulações ainda não executadas.
+
+
+## Caderno 025 — Preservação do conhecimento entre escalas
+- [Caderno 025 — Preservação do conhecimento entre escalas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_025_PRESERVACAO_CONHECIMENTO_ENTRE_ESCALAS.md)
+
+Propõe medir preservação em relação a uma tarefa explícita, por risco esperado e ganho relativo sobre uma estratégia-base. Distingue desempenho para uma tarefa de preservação ontológica da identidade. Inclui seis testes mínimos e comparação com teoria da decisão, estatística suficiente e teoria da informação. Proposta ainda não validada empiricamente; nenhuma fórmula numerada foi criada ou alterada.
