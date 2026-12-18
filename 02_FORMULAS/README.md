@@ -288,3 +288,12 @@ Demonstra a exatidão da relaxação inferior para o mínimo de \(x\theta\) sob 
 Investiga a troca de sinal do coeficiente \(\gamma\): \(\gamma>0\) seleciona a envoltória inferior; \(\gamma<0\), a superior; \(\gamma=0\) elimina o termo bilinear. Inclui teorema restrito e contraexemplo racional com gap \(35/32\).
 
 **Estado:** deduções analíticas; GAM1–GAM10 propostos, não executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno 050 — Subdivisão adaptativa e redução do gap
+
+- [Caderno 050 — Subdivisão adaptativa e redução certificada do gap em relaxação bilinear](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_050_SUBDIVISAO_ADAPTATIVA_GAP_BILINEAR.md)
+
+Formaliza o limite local \(L(a,b)=-f(m)-(b-a)^2/8\) para a instância racional do Caderno 049. Compara partições uniformes e assimétrica, com gap zero quando o minimizador é alinhado a uma fronteira.
+
+**Estado:** deduções e cálculos analíticos; SUB1–SUB10 propostos, não executados. Fórmulas 001–122 preservadas.
