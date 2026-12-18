@@ -311,3 +311,14 @@ O caderno investiga como distinguir diferenças atribuíveis ao fenômeno daquel
 A integração com P/A/U/NA foi explicitada: não significância isolada não autoriza A; equivalência requer procedimento adequado e precisão suficiente; resultados inconclusivos permanecem U. Foram propostos dez testes (E1–E10), incluindo calibração, repetição, âncora externa, equivalência, potência, mudança de domínio e replicação independente.
 
 **Limites:** formalização metodológica baseada em conceitos científicos estabelecidos; E1–E10 não executados; sem simulação, validação empírica ou revisão bibliográfica sistemática. O caderno não reivindica ineditismo dos métodos convencionais e não valida empiricamente a Linha/Curva da Infinitidade. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
+
+
+## Atualização de continuidade — Caderno Técnico Experimental 031
+
+Foi acrescentado o [Caderno 031 — Regra de decisão entre diferença relevante, equivalência prática e indeterminação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_031_REGRA_DECISAO_DIFERENCA_EQUIVALENCIA_INDETERMINACAO.md).
+
+O caderno converte a margem de equivalência do Caderno 030 em uma regra de três zonas para um contraste previamente definido: (i) diferença relevante quando todo o intervalo inferencial fica além da margem; (ii) equivalência prática quando todo o intervalo fica dentro da região de equivalência; e (iii) indeterminação nos demais casos, incluindo fronteiras conforme convenção pré-especificada.
+
+O documento separa esses rótulos locais da classificação geral P/A/U/NA, distingue significância estatística de relevância prática e registra cuidados com potência, dependência, multiplicidade e análise sequencial. Inclui dez testes propostos, DIF1–DIF10.
+
+**Limites:** especificação metodológica baseada em inferência por intervalos e testes de equivalência convencionais; DIF1–DIF10 não executados; sem simulação, validação empírica ou revisão bibliográfica sistemática. Nenhuma fórmula numerada foi criada, alterada ou renumerada; Fórmulas 001–122 preservadas.
