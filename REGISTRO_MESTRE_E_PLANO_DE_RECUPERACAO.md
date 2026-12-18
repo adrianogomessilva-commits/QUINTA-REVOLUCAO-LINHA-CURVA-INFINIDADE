@@ -134,3 +134,6 @@ Foi criado o documento [Fórmulas 121–122](02_FORMULAS/FORMULAS_121_122.md), o
 **Qualificação histórica:** o documento é uma reconstrução organizada do conteúdo recuperável, não uma transcrição literal certificada dos turnos originais. A regra de enumeração dos episódios da Fórmula 121 continua aberta; a Fórmula 122 exige atenção à dependência entre episódios e à adequação do coeficiente de variação.
 
 O índice secundário de fórmulas foi complementado com os links das Fórmulas 121–122 e do Caderno 014. O README principal já relacionava o Caderno 014; esta atualização corrige a cobertura documental secundária. Nenhuma fórmula anterior foi substituída ou renumerada.
+
+
+Link direto do Caderno 014: [Caderno Técnico Experimental 014 — Calibração e potência sob autocorrelação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_014_CALIBRACAO_E_POTENCIA_CONTROLE_CIRCULAR.md).
