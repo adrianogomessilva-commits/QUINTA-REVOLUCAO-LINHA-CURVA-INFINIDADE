@@ -643,3 +643,8 @@ Arquivo: `04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_065_RASTREABILID
 Estabelece protocolo para ligar afirmações versionadas às suas definições, hipóteses, demonstrações, dados, códigos, testes, evidências favoráveis e contrárias. Define tipos de afirmação/evidência, estados dimensionais de maturidade, relações tipadas, matriz de rastreabilidade, grafo de dependências, análise de impacto e tratamento de conflitos.
 
 **Estado real:** especificação documental. Não foi preenchida matriz integral nem construído grafo completo; não representa auditoria geral das Fórmulas 001–122. Nenhuma fórmula principal nova. Fórmulas 001–122 e Cadernos 001–064 preservados.
+
+
+## Caderno Técnico 066 — aplicação piloto da rastreabilidade
+
+Foi acrescentado o [Caderno 066](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_066_APLICACAO_RASTREABILIDADE_CONTRATOS_LP_FARKAS.md), aplicando a taxonomia do Caderno 065 aos contratos LP primal-dual e Farkas dos Cadernos 057–063. A matriz A066-01 a A066-10 distingue teoremas e consequências matemáticas sob hipóteses declaradas, requisitos ainda apenas especificados e etapas que dependem de implementação. As fixtures LP-OPT-01, LP-GAP-01, FARKAS-INF-01, PRIMAL-INVALID e DUAL-INVALID foram conferidas manualmente por álgebra nesta documentação. Os dez testes T066-01 a T066-10 permanecem **não executados**; parser, verificador, digest de produção, fuzzing, benchmark e comparação independente permanecem pendentes. O caderno não altera as Fórmulas 001–122 nem declara validação computacional.
