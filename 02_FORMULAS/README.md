@@ -536,3 +536,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 080 — Errata controlada para correção dos achados 079](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_080_ERRATA_CONTROLADA_CORRECAO_ACHADOS_079.md): corrige documentalmente os oito achados do Caderno 079; inclui matriz completa com statement_version, ordem P0–P12, tabela única de precedência, classificação de integrity, notação primal/dual/Farkas corrigida e fixture D080-01.
 
 **Estado:** proposta documental não aprovada nem congelada. D080-01 a D080-10 são especificações propostas, não executadas. Não há implementação, parser, serializador, digest, testes automatizados ou validação computacional. Fórmulas 001–122 e Cadernos 001–079 preservados.
+
+
+## Caderno Técnico Experimental 081 — Revisão adversarial do Caderno 080
+
+- [Caderno 081 — Revisão adversarial do Caderno 080](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_081_REVISAO_ADVERSARIAL_CADERNO_080.md): identifica oito achados sobre limites de recursos antes de processar racionais, fronteiras P8–P10, contrato bootstrap, completude de D080-01, resultados positivos, classificação de identificadores, oráculo de schema desconhecido e precedência entre erro sintático e limite.
+
+**Estado:** revisão documental adversarial; conta algébrica escalar de D080-01 conferida manualmente. Não houve implementação, execução de fixtures, testes automatizados ou validação computacional. Caderno 080 não está pronto para congelamento. Fórmulas 001–122 e Cadernos 001–080 preservados.
