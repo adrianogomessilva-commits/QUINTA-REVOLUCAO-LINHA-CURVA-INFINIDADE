@@ -587,3 +587,9 @@ O [Caderno Técnico Experimental 088](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_E
 O [Caderno Técnico Experimental 089](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_089_REVISAO_ADVERSARIAL_CADERNO_088.md) revisa adversarialmente o Caderno 088 e registra seis achados sobre E0 e descoberta do schema, integridade ainda não operacional do perfil, separação entre estado ambiental e veredito do pacote, reprodução histórica de perfis retirados, portabilidade dos limites de operações e precedência intraevento.
 
 **Estado:** revisão documental, sem testes computacionais. O Caderno 088 requer errata controlada. Fórmulas 001–122 e Cadernos 001–088 preservados. Próxima etapa: Caderno 090 — errata controlada.
+
+## Continuidade técnica — Caderno 090
+
+O [Caderno Técnico Experimental 090](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_090_ERRATA_CONTROLADA_CORRECAO_ACHADOS_089.md) apresenta errata controlada proposta para os seis achados do Caderno 089: separa prontidão local E0a e compatibilidade E0b após o bootstrap; diferencia integridade administrativa e criptográfica; separa estado de execução, veredito do pacote e resultado matemático; distingue nova execução e reprodução histórica de perfil retirado; separa limites determinísticos de proteções locais; e propõe precedência intraevento.
+
+**Estado:** proposta documental não aprovada, não congelada e não implementada. Registro de perfis, identidade de conteúdo, limites, tabela completa do parser, fixtures e testes permanecem pendentes. Fórmulas 001–122 e Cadernos 001–089 preservados. Próxima etapa: Caderno 091 — revisão adversarial.
