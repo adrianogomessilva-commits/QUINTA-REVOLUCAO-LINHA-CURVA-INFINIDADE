@@ -405,3 +405,12 @@ Especifica representação interna canônica, normalização, adição, subtraç
 Integra os contratos dos Cadernos 058–060: representação racional externa e interna, pacote de certificado, verificação LP/Farkas, ordem normativa de validação, estados de saída, precedência, limites de recursos, rastreabilidade e plano de conformidade por etapas.
 
 **Estado:** especificação documental; parser, canonicalização executável, digest real, núcleo racional e verificador ainda não implementados. RAT1–RAT12, FMT1–FMT12 e PROT1–PROT16 não executados. Fórmulas 001–122 preservadas.
+
+
+## Caderno 062 — Arquitetura lógica do verificador independente
+
+- [Caderno 062 — Arquitetura lógica do verificador independente](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_062_ARQUITETURA_LOGICA_VERIFICADOR_INDEPENDENTE.md)
+
+Define a separação entre produtor e verificador, módulos, contratos, fronteiras de confiança, classes de falhas, segurança, estratégia de testes e decisões ainda abertas. Não presume que a arquitetura esteja implementada.
+
+**Estado:** arquitetura documental; sem código, parser, digest, núcleo racional, verificador, testes, fuzzing ou revisão independente. Fórmulas 001–122 preservadas.
