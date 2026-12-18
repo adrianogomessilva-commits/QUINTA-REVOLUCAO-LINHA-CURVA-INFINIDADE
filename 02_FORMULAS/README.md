@@ -67,3 +67,9 @@ Distingue característica-alvo, manifestação observável e indicador; propõe 
 - [Caderno 022 — Identificabilidade e equivalência observacional entre escalas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_022_IDENTIFICABILIDADE_E_EQUIVALENCIA_OBSERVACIONAL.md)
 
 Apresenta uma proposição condicional de não identificabilidade por reparametrização, define equivalência observacional e propõe testes com âncoras, indicadores múltiplos e intervenções. Demonstração matemática no esquema adotado; sem validação empírica.
+
+
+## Testes de identificabilidade e refutação — Caderno 023
+- [Caderno 023 — Testes de identificabilidade e critérios de refutação](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_023_TESTES_DE_IDENTIFICABILIDADE_E_CRITERIOS_DE_REFUTACAO.md)
+
+Distingue coincidência amostral, equivalência distributiva, equivalência restrita e equivalência estrutural; define critérios de refutação, matriz de decisão e nove cenários sintéticos. Exemplos algébricos verificáveis; testes computacionais ainda não executados.
