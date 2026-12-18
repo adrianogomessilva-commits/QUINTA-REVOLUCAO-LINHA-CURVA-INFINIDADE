@@ -445,3 +445,9 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 
 ## Caderno Técnico 067
 - [Caderno 067 — Grafo de dependências e portões de conformidade do verificador](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_067_GRAFO_DEPENDENCIAS_E_PORTOES_VERIFICADOR.md): nós N0–N12, dependências, portões G0–G8, propagação de falhas e associação aos testes T066-01 a T066-10. Especificação arquitetural; implementação e validação computacional não realizadas.
+
+
+## Caderno Técnico 068 — Contrato mínimo de entrada LP/Farkas
+- [Caderno 068 — Contrato mínimo de entrada para o verificador LP/Farkas](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_068_CONTRATO_ENTRADA_VERIFICADOR_LP_FARKAS.md): define o modelo lógico do envelope, campos obrigatórios/opcionais, convenções de LP primal-dual e Farkas, tipos/dimensões, gramática racional canônica, política de chaves desconhecidas/duplicadas, estados e fixtures válidos/inválidos.
+
+**Estado:** especificação documental versão LPF-INPUT-1.0-draft. Codificação física, canonicalização byte a byte, digest, limites concretos e linguagem/runtime permanecem abertos. Parser, verificador e digest de produção não implementados; testes não executados. Fórmulas 001–122 preservadas.
