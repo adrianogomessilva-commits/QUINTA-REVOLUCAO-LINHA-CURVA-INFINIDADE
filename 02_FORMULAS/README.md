@@ -414,3 +414,12 @@ Integra os contratos dos Cadernos 058–060: representação racional externa e 
 Define a separação entre produtor e verificador, módulos, contratos, fronteiras de confiança, classes de falhas, segurança, estratégia de testes e decisões ainda abertas. Não presume que a arquitetura esteja implementada.
 
 **Estado:** arquitetura documental; sem código, parser, digest, núcleo racional, verificador, testes, fuzzing ou revisão independente. Fórmulas 001–122 preservadas.
+
+
+## Caderno 063 — Comparação entre implementações independentes
+
+- [Caderno 063 — Comparação entre implementações independentes](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_063_COMPARACAO_IMPLEMENTACOES_INDEPENDENTES.md)
+
+Define protocolo de teste diferencial, critérios de independência, concordância e divergência, vetores positivos/negativos/de limite, testes metamórficos, oráculos de referência, métricas descritivas e investigação de erros compartilhados.
+
+**Estado:** protocolo metodológico; nenhuma implementação comparada, teste diferencial executado, métrica calculada, benchmark ou auditoria externa. Fórmulas 001–122 preservadas.
