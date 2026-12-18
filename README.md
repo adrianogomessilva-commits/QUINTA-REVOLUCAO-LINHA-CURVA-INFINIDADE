@@ -71,3 +71,10 @@ Os cadernos são registros progressivos de estudo. Os experimentos sintéticos n
 - [Caderno 017 — Protocolo integrado de reprodução, validação e continuidade por fases](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_017_PROTOCOLO_INTEGRADO_DE_REPRODUCAO_E_VALIDACAO.md): organiza as sete fases do projeto, separa reprodução histórica de aperfeiçoamento, define matriz de validação e critérios de avanço, revisão e suspensão.
 
 **Estado:** protocolo prospectivo; não representa novos resultados numéricos nem validação empírica.
+
+
+## Auditoria complementar — Caderno 018
+- [Caderno 018 — Auditoria de reprodutibilidade, ordenação de escalas e comparabilidade](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_018_AUDITORIA_DE_REPRODUTIBILIDADE_E_ESCALAS.md)
+- [Área de reprodução computacional e manifesto experimental](05_REPRODUCAO_COMPUTACIONAL/README.md)
+
+A auditoria documenta lacunas de artefatos de reprodução nos caminhos inspecionados e estabelece requisitos para escalas, ausência, comparabilidade e recorrência. Não contém novos cálculos ou validação empírica.
