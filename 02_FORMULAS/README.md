@@ -369,3 +369,12 @@ Para programação linear na forma min cᵀx, Ax=b, x≥0, formaliza o dual max 
 Separa produtor e verificador; demonstra certificados primal-dual racionais para LP, viabilidade racional e inviabilidade pelo lema de Farkas. Liga a verificação independente às consultas de suporte e à cadeia de limites certificados dos Cadernos 055–056.
 
 **Estado:** VER1–VER12 propostos, não executados; sem implementação, solver, benchmark ou validação computacional. Fórmulas 001–122 preservadas.
+
+
+## Caderno 058 — Formato canônico de certificados e verificador de referência
+
+- [Caderno 058 — Formato canônico de certificados racionais e especificação de um verificador de referência](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_058_FORMATO_CERTIFICADOS_VERIFICADOR_REFERENCIA.md)
+
+Define frações canônicas como cadeias, estrutura de pacote, conferência exata de primal/dual, convenção de Farkas, estados de saída e testes adversariais propostos. O JSON de exemplo não contém digest real.
+
+**Estado:** FMT1–FMT12 especificados, não executados; sem implementação de parser/verificador ou validação computacional. Fórmulas 001–122 preservadas.
