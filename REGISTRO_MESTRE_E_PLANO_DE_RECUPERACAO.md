@@ -2,7 +2,9 @@
 
 ## Identificação
 - Projeto: **GENIALIDADE — QUINTA REVOLUÇÃO | LINHA/CURVA DA INFINIDADE**
-- Criador, autor e proponente: **Adriano Gomes da Silva**
+- Criador, autor e proponente: **Adriano Gomes Da Silva**
+- Local de início: **São Paulo, Brasil**
+- Data e hora de início: **16 de dezembro de 2026, às 09h49min12s (horário de Brasília, UTC−3)**
 - Apoio: ChatGPT (GPT-6), para pesquisa, cálculos, comparação, organização e formalização.
 - Natureza: estudo experimental, pesquisa conceitual, desenvolvimento e aprendizagem interdisciplinar.
 - Repositório: público e não comercial.
