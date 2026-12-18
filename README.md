@@ -223,3 +223,10 @@ Uma revisão de consistência corrigiu a condição de P− robusto nos Cadernos
 - [Caderno 042 — Incerteza paramétrica poliedral e oráculo bilinear](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_042_INCERTEZA_PARAMETRICA_POLIEDRAL.md): demonstra mínimo em pares de vértices para objetivos bilinear-afins sobre produto cartesiano de poliedros compactos e documenta a limitação em domínios correlacionados.
 
 **Estado:** formalização e exemplos analíticos; testes PAR1–PAR12 ainda não executados; sem implementação, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 043 — Relaxações de McCormick e certificação por subdivisão
+
+- [Caderno 043 — Relaxações de McCormick e certificação por subdivisão em domínios correlacionados](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_043_RELAXACOES_MCCORMICK_SUBDIVISAO_CORRELACIONADOS.md): desenvolve limites inferiores seguros para objetivos bilineares em domínios poliedrais correlacionados, com variáveis auxiliares, envoltórias de McCormick e subdivisão conservadora.
+
+**Estado:** formalização matemática e exemplo analítico; MCB1–MCB12 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
