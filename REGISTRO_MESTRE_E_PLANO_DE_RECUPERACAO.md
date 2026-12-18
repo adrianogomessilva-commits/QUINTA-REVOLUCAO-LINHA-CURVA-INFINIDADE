@@ -137,3 +137,14 @@ O índice secundário de fórmulas foi complementado com os links das Fórmulas 
 
 
 Link direto do Caderno 014: [Caderno Técnico Experimental 014 — Calibração e potência sob autocorrelação](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_014_CALIBRACAO_E_POTENCIA_CONTROLE_CIRCULAR.md).
+
+
+## 10. Atualização de pesquisa — Caderno Técnico Experimental 015
+
+Foi acrescentado o [Caderno 015 — Sensibilidade do deslocamento circular à persistência e à escolha do intervalo excluído](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_015_SENSIBILIDADE_PERSISTENCIA_INTERVALO_CIRCULAR.md).
+
+O experimento variou φ entre 0,20 e 0,95, manteve N = 240 e B = 199 e comparou cenário nulo e alternativa cruzada sintética. O resultado mostrou que, em persistência elevada, o desempenho do controle circular depende da escolha do intervalo mínimo excluído. Uma regra heurística de ajuste aumentou a potência em um cenário, mas também elevou a taxa de rejeição sob o nulo; por isso, não foi recomendada como correção.
+
+**Consequência para o projeto:** antes de classificar relações como P ou A nas Fórmulas 119–120, é necessário avaliar a calibração e a potência do método para a persistência e a escala do conjunto analisado. As Fórmulas 121–122 devem incorporar a incerteza da classificação e a dependência entre episódios.
+
+O Caderno 015 é sintético e não valida universalmente o deslocamento circular nem as Fórmulas 119–122. A pesquisa permanece aberta.
