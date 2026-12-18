@@ -234,3 +234,12 @@ Estuda funções afins em x cujos coeficientes dependem afimmente de parâmetros
 Integra limites inferiores das relaxações por região e limites superiores de pontos admissíveis avaliados na função original. Define gap global, poda segura, critérios de certificação/refutação e registro auditável da árvore de subdivisão.
 
 **Estado:** formalização matemática; BB1–BB12 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 045 — Exemplo racional completo: oráculo bilinear
+
+- [Caderno 045 — Exemplo racional completo: oráculo bilinear, subdivisão e certificado global](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_045_EXEMPLO_RACIONAL_ORACULO_BILINEAR.md)
+
+Instância racional com domínio correlacionado θ=x. Demonstra solução exata q*=1/4, limite inicial de McCormick −3/4, limites filhos 1/4 e gap global zero após subdivisão.
+
+**Estado:** demonstração algébrica; OR1–OR10 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
