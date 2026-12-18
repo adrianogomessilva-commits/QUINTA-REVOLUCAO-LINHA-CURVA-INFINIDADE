@@ -400,3 +400,12 @@ Converte a especificação do Caderno 058 em protocolo por camadas e fixa fixtur
 Define o núcleo de racionais exatos para o futuro verificador: representação canônica, normalização, operações, comparação, limites de recursos e integração com a verificação LP/Farkas. Inclui casos algébricos de referência e propriedades para testes futuros.
 
 **Estado:** especificação; RAT1–RAT12 e testes de propriedades não executados. Sem implementação, benchmark ou validação computacional. Fórmulas 001–122 preservadas.
+
+
+## Caderno 061 — Especificação integrada dos certificados racionais
+
+- [Caderno 061 — Especificação integrada dos certificados racionais](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_061_ESPECIFICACAO_INTEGRADA_CERTIFICADOS_RACIONAIS.md)
+
+Integra os contratos dos Cadernos 058–060: representação racional, pacote de certificado, verificação LP/Farkas, ordem normativa de validação, estados de saída, limites de recursos e plano de conformidade.
+
+**Estado:** especificação documental. Parser, serialização canônica, digest real, núcleo racional e verificador ainda não implementados; RAT1–RAT12, FMT1–FMT12 e PROT1–PROT16 não executados. Fórmulas 001–122 preservadas.
