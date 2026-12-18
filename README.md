@@ -473,3 +473,10 @@ Foi acrescentado o [Caderno 068](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERI
 - [Caderno 071 — Matriz normativa de compatibilidade entre afirmação, certificado, campos e resultado](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_071_MATRIZ_COMPATIBILIDADE_CLAIM_CERTIFICATE_RESULTADO.md): define quais certificados e campos sustentam cada claim, quais verificações são obrigatórias e quais conclusões ficam proibidas. Inclui doze vetores de teste especificados.
 
 **Estado:** proposta documental ainda sujeita a aprovação; nenhum vetor foi executado em software. O contrato 068 permanece não congelado.
+
+
+## Caderno 072 — Errata controlada proposta do contrato LP/Farkas
+
+- [Caderno 072 — Errata controlada proposta para consolidação do contrato LP/Farkas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_072_ERRATA_CONTROLADA_CONTRATO_LP_FARKAS.md): consolida as decisões documentais dos Cadernos 068–071 e registra a matriz de claims, catálogo de versões de afirmação, campos, integridade, gramática racional e precedência de erros.
+
+**Estado:** proposta ainda não aprovada nem congelada; não é especificação implementável final. Parser, digest, implementação e testes permanecem pendentes.
