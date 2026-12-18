@@ -142,7 +142,7 @@ Considere, apenas para ilustrar a regra, \(I=[3,4]\) e \(\mathcal D_\Delta=[1,2]
 - Para a margem \(\Delta=2\), também está inteiramente acima da margem: P+.
 - Como \(L=3>\Delta_{\max}=2\), a classificação robusta é P+.
 
-Agora considere \(I=[1,2]\) com a faixa \(\mathcal D_\\Delta=[0,5,2,5]\):
+Agora considere \(I=[1,2]\) com a faixa \(\mathcal D_\Delta=[0.5,2.5]\):
 
 - Para \(\Delta=0,5\), há diferença positiva relevante.
 - Para \(\Delta=2,5\), o intervalo está dentro da região de equivalência.
