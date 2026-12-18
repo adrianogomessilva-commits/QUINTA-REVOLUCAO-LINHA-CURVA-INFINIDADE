@@ -522,3 +522,10 @@ Define fichas versionadas de afirmações, tipos de evidência, estados de matur
 - [Caderno 078 — Errata controlada para resolução dos achados 077](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_078_ERRATA_CONTROLADA_RESOLUCAO_077.md): propõe envelope-bootstrap e seleção exata do schema; matriz positiva dos quatro pares claim/certificate; classificação de combinações conhecidas não admitidas como REJECTED_UNSUPPORTED_SCOPE; separação entre reconhecimento lexical e canonicalidade racional; schema fechado de integrity; parsing incremental limitado; retirada de REPORT_* do núcleo 0.1.x; e registro da dívida estrutural de dual_y.
 
 **Estado:** proposta documental não aprovada nem congelada. Catálogo statement_version, limites concretos, gramática byte a byte, parser, serialização, digest, implementação e testes continuam pendentes. D078-01 a D078-14 são casos propostos, não executados. Fórmulas 001–122 e Cadernos 001–077 preservados.
+
+
+## Caderno 079 — Revisão adversarial do Caderno 078
+
+- [Caderno 079 — Revisão adversarial do Caderno 078](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_079_REVISAO_ADVERSARIAL_CADERNO_078.md): registra oito achados sobre o catálogo statement_version já existente no Caderno 072, ordem do bootstrap/schema, notação matemática corrompida, erro editorial em primal_z, classificação de integrity, matriz incompleta, oráculo D078-14 e ausência de tabela única de precedência.
+
+**Estado:** revisão documental; achados ainda não corrigidos. O Caderno 078 não deve ser tratado como contrato fechado. Não houve implementação nem execução de fixtures. Fórmulas 001–122 e Cadernos 001–078 preservados.
