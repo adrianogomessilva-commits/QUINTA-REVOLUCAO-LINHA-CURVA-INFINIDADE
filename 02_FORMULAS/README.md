@@ -252,3 +252,12 @@ Instância racional com domínio correlacionado θ=x. Demonstra solução exata 
 Deriva o oráculo para q=cxθ+dx+e com θ=x; compara curvatura positiva e negativa, mínimos internos e de fronteira, e registra uma subdivisão que melhora o limite sem fechar o gap.
 
 **Estado:** deduções analíticas; FAM1–FAM10 propostos, não executados; sem implementação, solver, benchmark ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Caderno 047 — Domínio correlacionado afim não diagonal
+
+- [Caderno 047 — Domínio correlacionado afim não diagonal: oráculo racional e certificação por subdivisão](../04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_047_DOMINIO_AFFINE_NAO_DIAGONAL.md)
+
+Estuda \(\theta=x/2+1/4\), reduz a função original a \(x^2/2\), deriva o limite inicial de McCormick \(-1/2\) e demonstra que a subdivisão em duas regiões fornece limite global 0, igual ao ótimo e à incumbente.
+
+**Estado:** demonstração algébrica racional; AFF1–AFF10 propostos, não executados automaticamente; sem implementação, solver, benchmark, simulação ou validação empírica. Fórmulas 001–122 e Cadernos 001–046 preservados.
