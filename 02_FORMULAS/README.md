@@ -162,3 +162,8 @@ Amplia a decisão robusta para margens positiva e negativa distintas, cada uma c
 Estuda a invariância da classificação sob conversão positiva coerente, a troca P+/P− sob inversão de orientação, o cancelamento de deslocamento comum em contrastes e o tratamento conservador de arredondamento/quantização por expansão do intervalo.
 
 **Estado:** especificação matemática e demonstrações condicionais; INV1–INV10 propostos, não executados; sem benchmark, simulação ou validação empírica. Fórmulas 001–122 preservadas.
+
+
+## Correção de consistência — Cadernos 034–036
+
+A revisão dos Cadernos 034 e 035 corrigiu a condição de P− robusto. Para a regra local (U<-Delta_-), a validade em toda a faixa exige a maior magnitude admissível: (U<-Delta_{-,max}) (ou (U<-Delta_{max}) no caso simétrico do Caderno 034). A condição de A continua usando as menores margens. O Caderno 036 foi alinhado a essa correção na propriedade de inversão de orientação.
