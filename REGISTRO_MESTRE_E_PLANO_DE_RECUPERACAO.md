@@ -920,3 +920,14 @@ Foram propostos dez novos fixtures para framing, EOF, múltiplas mensagens, boot
 **Estado real:** revisão documental adversarial. Não houve implementação, testes automatizados, fuzzing, benchmark, comparação diferencial, validação computacional, auditoria independente ou congelamento. O Caderno 096 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas.
 
 **Próxima etapa:** Caderno 098 — errata controlada para os achados A097-01 a A097-10.
+
+
+## Continuidade técnica — Caderno 098
+
+Foi acrescentado o [Caderno Técnico Experimental 098 — Errata controlada para os achados do Caderno 097](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_098_ERRATA_CONTROLADA_ACHADOS_097.md). A proposta separa comprimento declarado pelo pacote, comprimento da unidade enquadrada e octetos efetivamente entregues; distingue END_OF_MESSAGE, END_OF_FRAME, END_OF_STREAM, timeout, cancelamento e falha de transporte; propõe bootstrap fixo incorporado ao verificador; separa dependências declaradas, materializadas, carregadas e consultadas em runtime; compara as políticas A (duplicatas por objeto) e B (unicidade global) sem escolher uma; decompõe limites de retenção; organiza a decodificação Unicode em camadas; e substitui maturidade linear por vetor multidimensional.
+
+Foram propostos doze fixtures F098-01 a F098-12, não executados. A escolha da política A/B permanece explicitamente pendente do autor.
+
+**Estado real:** proposta documental não aprovada, não congelada e não implementada. Transporte/framing concreto, núcleo bootstrap, valores e unidades de recursos, escolha A/B, tabela completa de precedência, identidade do runtime, gramática JSON versionada e governança permanecem pendentes. Não houve implementação, execução de testes, fuzzing, comparação diferencial, validação computacional ou auditoria independente. Fórmulas 001–122, Cadernos 001–097 e condições matemáticas LP/Farkas preservados.
+
+**Próxima etapa:** Caderno 099 — revisão adversarial do Caderno 098.
