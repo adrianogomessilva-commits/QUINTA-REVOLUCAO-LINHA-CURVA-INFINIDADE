@@ -272,3 +272,17 @@ O documento diferencia quatro situações que não devem ser confundidas: preser
 Regra central: a não detecção não demonstra inexistência; uma transformação pode preservar uma tarefa e prejudicar outra; reversibilidade depende do domínio e da representação efetivamente disponível; e ausência continua sendo operacional e limitada ao protocolo.
 
 **Limites:** especificação conceitual e metodológica; os oito testes não foram executados; não houve simulação, validação empírica ou revisão bibliográfica sistemática. Nenhuma fórmula numerada foi criada, alterada ou renumerada. As Fórmulas 001–122 permanecem intactas.
+
+
+
+## 23. Distinguibilidade e recuperação de características entre escalas — Caderno 028
+
+Foi acrescentado o [Caderno 028 — Distinguibilidade e recuperação de características entre escalas](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_028_DISTINGUIBILIDADE_ENTRE_ESCALAS.md).
+
+O caderno formaliza a indistinguibilidade observacional como relação de equivalência definida por uma função de observação em cada escala. Define quando uma escala é pelo menos tão discriminante quanto outra por refinamento das partições de estados; demonstra que a observação conjunta refina ou iguala cada observação componente; e apresenta um critério necessário e suficiente para que uma tarefa seja recuperável exatamente a partir de uma observação: a tarefa precisa ser constante em cada classe de estados observacionalmente indistinguíveis.
+
+Também demonstra, por exemplos finitos, que escalas podem ser incomparáveis: cada uma pode distinguir pares que a outra não distingue. O caderno separa indistinguibilidade observacional de identidade dos estados e apresenta uma extensão probabilística como trabalho futuro.
+
+**Limites:** as proposições são demonstrações matemáticas condicionais ao modelo determinístico especificado. Os testes D1–D8 não foram executados; não houve simulação, validação empírica ou revisão bibliográfica sistemática. A extensão com ruído permanece proposta. Nenhuma fórmula numerada foi criada, alterada ou renumerada; as Fórmulas 001–122 permanecem intactas.
+
+**Próxima prioridade:** implementar oráculos finitos para D1–D4, compará-los aos critérios demonstrados e, em etapa separada, ampliar o modelo para observações probabilísticas e amostras finitas. A execução deve registrar código, testes, ambiente e resultados, sem antecipar aprovação.
