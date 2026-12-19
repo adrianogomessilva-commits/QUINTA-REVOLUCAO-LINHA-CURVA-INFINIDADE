@@ -78,8 +78,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Enunciar finalidade, beneficiário, dano evitado, universo, horizonte e fronteira; comparar alternativa menor no mesmo cenário.
 - **Condição verificável de suficiência:** Revisores conseguem identificar o que está dentro e fora do problema; divergências de enquadramento ficam explícitas.
 - **Tipo de tratamento:** Decisão autoral + definição semântica + evidência.
-- **Dependências e risco residual:** PENDENTE. Benefício e finalidade não podem ser presumidos.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Benefício e finalidade não podem ser presumidos.
+- **Dependências e risco residual:** Requer decisão autoral sobre finalidade e beneficiários, mais evidência proporcional; o contrafactual pode continuar contestado.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-02
 
@@ -92,8 +93,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Separar hipótese, evidência preliminar, autorização exploratória, protótipo, teste, operação e auditoria; associar alegações ao estágio observado.
 - **Condição verificável de suficiência:** Cada afirmação identifica estágio, artefato, método, limite e próximo passo; hipótese não é apresentada como resultado operacional.
 - **Tipo de tratamento:** Evidência + decisão autoral + eventual implementação/teste.
-- **Dependências e risco residual:** PENDENTE. Não há benefício operacional demonstrado.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Não há benefício operacional demonstrado.
+- **Dependências e risco residual:** Depende de estágio de maturidade, autorização e evidência específica; permanece vedada a extrapolação de hipótese para operação.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-03
 
@@ -106,8 +108,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Criar glossário com exemplos-limite para unidade, objeto, população, universo, cardinalidade, escopo e fronteira.
 - **Condição verificável de suficiência:** Dois revisores classificam exemplos e contraexemplos sem colapsar os conceitos; divergências são preservadas.
 - **Tipo de tratamento:** Definição semântica + decisão do autor sobre vocabulário.
-- **Dependências e risco residual:** PENDENTE. Sem glossário contextual validado.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Sem glossário contextual validado.
+- **Dependências e risco residual:** Depende de vocabulário adequado ao domínio; unidade, universo e fronteira ainda podem ser contestados.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-04
 
@@ -120,8 +123,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Separar observação, declaração, inferência, hipótese e interpretação; descrever dependências conhecidas entre fontes sem prometer independência total.
 - **Condição verificável de suficiência:** O leitor identifica o tipo de afirmação e suas fontes; origens comuns não são contadas como corroboração independente.
 - **Tipo de tratamento:** Definição semântica + evidência.
-- **Dependências e risco residual:** PENDENTE. Confiabilidade permanece contextual.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Confiabilidade permanece contextual.
+- **Dependências e risco residual:** Depende de acesso às fontes e de avaliação contextual de confiabilidade; origem primária pode ser inacessível ou expurgada.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-05
 
@@ -134,8 +138,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Distinguir categoria afetada, pessoa identificada, necessidade de dado pessoal, participação e representação; justificar cada coleta.
 - **Condição verificável de suficiência:** É possível registrar grupo potencialmente afetado sem coletar identificadores desnecessários; inclusão e exclusão são justificadas.
 - **Tipo de tratamento:** Definição semântica + evidência + autoridade/direitos externos.
-- **Dependências e risco residual:** PENDENTE. Grupos invisíveis e danos indiretos podem exigir consulta.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Grupos invisíveis e danos indiretos podem exigir consulta.
+- **Dependências e risco residual:** Depende de delimitação de grupos, minimização, consulta e eventual autoridade externa; grupo não identificado não equivale a grupo inexistente.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-06
 
@@ -148,8 +153,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Definir conjunto temporal mínimo por domínio e extensões justificadas; não incluir campos temporais sem semântica e uso demonstrado.
 - **Condição verificável de suficiência:** Cada campo temporal tem significado, fonte e uso; mudanças invalidam somente o alcance atingido e preservam versões anteriores.
 - **Tipo de tratamento:** Definição semântica + evidência + revisão periódica.
-- **Dependências e risco residual:** PENDENTE. Não existe conjunto temporal universal.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Não existe conjunto temporal universal.
+- **Dependências e risco residual:** Depende de domínio, relógios, eventos e mudanças contextuais; temporalidade universal não é presumida.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-07
 
@@ -162,8 +168,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Separar autoria do projeto, governança, competência operacional, direitos dos afetados e autoridade legal; especificar escopo e limites de competência.
 - **Condição verificável de suficiência:** Para cada ação consequencial há papel, competência, finalidade e limite identificados; cargo ou acesso não prova autorização.
 - **Tipo de tratamento:** Decisão autoral + autoridade externa + evidência documental.
-- **Dependências e risco residual:** PENDENTE. Competência externa não foi verificada.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Competência externa não foi verificada.
+- **Dependências e risco residual:** Depende da competência efetiva no domínio e na jurisdição; conflito entre papéis não pode ser resolvido por presunção do assistente.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-08
 
@@ -176,8 +183,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Separar integridade da cadeia, autenticidade da fonte, confiabilidade do conteúdo e corroboração; registrar ciclos de proveniência.
 - **Condição verificável de suficiência:** Cadeia íntegra não é descrita como prova de verdade; dependências são rastreáveis até onde a evidência permite.
 - **Tipo de tratamento:** Evidência externa + verificação adequada.
-- **Dependências e risco residual:** PENDENTE. Fontes e conteúdo não foram validados.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Fontes e conteúdo não foram validados.
+- **Dependências e risco residual:** Depende de autenticidade e qualidade das fontes; integridade de proveniência não certifica verdade.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-09
 
@@ -190,8 +198,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Separar emissão, transporte, recebimento, aceitação, aplicação, efeito observado e avaliação de consequência.
 - **Condição verificável de suficiência:** Documento indica exatamente qual etapa foi confirmada e não infere consequência a partir de recibo técnico.
 - **Tipo de tratamento:** Definição semântica + evidência externa + possível teste.
-- **Dependências e risco residual:** PENDENTE. Nenhum efeito real foi comprovado.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Nenhum efeito real foi comprovado.
+- **Dependências e risco residual:** Depende de observabilidade e evidência do efeito; o receptor ou sistema externo pode não expor consequência material.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-10
 
@@ -204,8 +213,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Definir níveis de reprodução, prova residual, minimização, acesso, retenção e limites após expurgo; reconhecer impossibilidade legítima de reprodução integral.
 - **Condição verificável de suficiência:** Cada nível declara dados retidos, finalidade, prazo, acesso e o que não pode ser reconstruído.
 - **Tipo de tratamento:** Definição semântica + direitos/autoridade externa.
-- **Dependências e risco residual:** PENDENTE. Nenhuma política de retenção foi aprovada.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Nenhuma política de retenção foi aprovada.
+- **Dependências e risco residual:** Depende de base legítima para retenção, expurgo, acesso e contestação; reprodutibilidade integral pode ser impossível.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-11
 
@@ -218,8 +228,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Identificar ativos, adversários, capacidades, incentivos, fronteiras de confiança, cenários e exclusões; ligar controles aos riscos.
 - **Condição verificável de suficiência:** Modelo indica o que protege, contra quem, em qual cenário e quais ameaças ficam fora do escopo.
 - **Tipo de tratamento:** Definição semântica + evidência de segurança + testes futuros.
-- **Dependências e risco residual:** PENDENTE. Sem arquitetura implementada para avaliar controles.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Sem arquitetura implementada para avaliar controles.
+- **Dependências e risco residual:** Depende de arquitetura, ativos, ameaças e controles concretos; sem implementação não se mede eficácia.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-12
 
@@ -232,8 +243,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Exigir caso de uso, consumidor e falha concreta de coordenação; admitir não interoperar.
 - **Condição verificável de suficiência:** Necessidade existe independentemente da arquitetura proposta e pode ser demonstrada por cenário identificado.
 - **Tipo de tratamento:** Evidência + decisão autoral sobre escopo.
-- **Dependências e risco residual:** PENDENTE. Consumidores e casos de uso não foram demonstrados.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Consumidores e casos de uso não foram demonstrados.
+- **Dependências e risco residual:** Depende de consumidor e necessidade que existam fora da arquitetura proposta; interoperabilidade pode não ser necessária.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-13
 
@@ -246,8 +258,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Registrar custo por ator, ciclo de vida, transição, manutenção, formação, observabilidade e externalidades.
 - **Condição verificável de suficiência:** Comparação explicita quem paga, quem recebe benefício e quem suporta custos deslocados.
 - **Tipo de tratamento:** Evidência externa + decisão de proporcionalidade.
-- **Dependências e risco residual:** PENDENTE. Custos reais não foram mensurados.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Custos reais não foram mensurados.
+- **Dependências e risco residual:** Depende de dados de custo e capacidade por ator e horizonte; custos desconhecidos não podem ser inventados.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-14
 
@@ -260,8 +273,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Separar reversão técnica, reparação, compensação e dano residual; descrever o que não pode ser desfeito.
 - **Condição verificável de suficiência:** Restauração de estado não é apresentada como reparação humana; danos irreversíveis são identificados.
 - **Tipo de tratamento:** Definição semântica + direitos/decisão competente.
-- **Dependências e risco residual:** PENDENTE. Danos e remédios não foram avaliados em caso real.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Danos e remédios não foram avaliados em caso real.
+- **Dependências e risco residual:** Depende de natureza do dano e dos direitos envolvidos; compensação não desfaz dano irreversível.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-15
 
@@ -274,8 +288,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Especificar inteligibilidade, acessibilidade, legitimidade, prazo, assistência, proteção contra retaliação, recurso e remédio.
 - **Condição verificável de suficiência:** Contestação acessa informação suficiente e pode alterar ou reabrir avaliação quando justificado.
 - **Tipo de tratamento:** Direitos/autoridade externa + desenho documental.
-- **Dependências e risco residual:** PENDENTE. Processo de contestação não foi validado.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Processo de contestação não foi validado.
+- **Dependências e risco residual:** Depende de canal acessível, proteção contra retaliação e poder de revisão; processo formal pode ser insuficiente.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-16
 
@@ -288,8 +303,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Comparar simplicidade por custo e risco total, trabalho transferido e grupos não representados; usar mesma finalidade e cenário.
 - **Condição verificável de suficiência:** Externalidades são visíveis e não são compensadas apenas por conveniência interna.
 - **Tipo de tratamento:** Evidência + decisão autoral/autoridade competente.
-- **Dependências e risco residual:** PENDENTE. Critérios de aceitabilidade não foram aprovados.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Critérios de aceitabilidade não foram aprovados.
+- **Dependências e risco residual:** Depende de avaliação de externalidades e de critério legítimo para dano residual; menor custo interno não prova proporcionalidade.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-17
 
@@ -302,8 +318,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Definir artefatos e limites distintos para cada nível de prontidão; vedar extrapolação entre níveis.
 - **Condição verificável de suficiência:** Toda alegação aponta evidência correspondente; divergência entre documento e implementação impede extrapolação.
 - **Tipo de tratamento:** Evidência + implementação/teste futuros, se autorizados.
-- **Dependências e risco residual:** PENDENTE. Prontidão operacional não foi alegada nem demonstrada.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Prontidão operacional não foi alegada nem demonstrada.
+- **Dependências e risco residual:** Depende de artefatos e verificações próprios de cada estágio; prontidão documental não atesta operação.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-18
 
@@ -316,8 +333,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Declarar ordem não ponderada; registrar critérios impeditivos, preferências, trade-offs, dissensos e responsável pela interpretação.
 - **Condição verificável de suficiência:** É possível distinguir veto, preferência, incerteza e escolha normativa sem inferir pesos pelo texto ou por score disfarçado.
 - **Tipo de tratamento:** Decisão autoral + documentação de dissenso.
-- **Dependências e risco residual:** PENDENTE. Nenhuma hierarquia normativa foi definida.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Nenhuma hierarquia normativa foi definida.
+- **Dependências e risco residual:** Depende de decisão normativa explícita e registro de dissenso; a ordem dos requisitos não define pesos.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-19
 
@@ -330,8 +348,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Tipar dependências, permitir evidência progressiva e etapas exploratórias limitadas sem efeitos externos, quando legitimamente autorizadas.
 - **Condição verificável de suficiência:** Cada portão explicita pré-condições, evidência mínima, decisão que pode alterar, parada e possibilidade de avanço limitado.
 - **Tipo de tratamento:** Definição processual + decisão autoral/autoridade.
-- **Dependências e risco residual:** PENDENTE. Fluxo e portões não foram aprovados.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Fluxo e portões não foram aprovados.
+- **Dependências e risco residual:** Depende de autoridade para cada etapa e da tipagem das dependências; evidência progressiva não cria autorização.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-20
 
@@ -344,8 +363,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Versionar critérios e permitir revisão quando surgirem riscos ou mudanças materiais; preservar critério anterior.
 - **Condição verificável de suficiência:** Mudança material reabre o alcance afetado sem apagar histórico nem transferir prontidão entre versões.
 - **Tipo de tratamento:** Definição documental + verificação futura.
-- **Dependências e risco residual:** PENDENTE. Não há critérios de teste concretos.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Não há critérios de teste concretos.
+- **Dependências e risco residual:** Depende de mudança material e de critério versionado; a revisão não pode revalidar automaticamente versões novas.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-21
 
@@ -358,8 +378,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Comparar componentes e configurações concretas no mesmo nível de detalhe; reconhecer combinações sem presumir superioridade híbrida.
 - **Condição verificável de suficiência:** Finalidade, horizonte, riscos, custos e evidências são comparáveis sem exigir exclusividade artificial.
 - **Tipo de tratamento:** Definição metodológica + evidência comparativa.
-- **Dependências e risco residual:** PENDENTE. Comparabilidade não foi demonstrada.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Comparabilidade não foi demonstrada.
+- **Dependências e risco residual:** Depende de especificidade comparável das alternativas e de possibilidade de combinação; nenhuma opção é presumida vencedora.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-22
 
@@ -372,8 +393,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Demonstrar formação, carga, independência, acesso a evidência, poder de discordar e responsabilidade do revisor.
 - **Condição verificável de suficiência:** Revisor pode efetivamente alterar ou suspender decisão e possui recursos para não atuar como carimbo.
 - **Tipo de tratamento:** Evidência operacional futura + autoridade.
-- **Dependências e risco residual:** PENDENTE. Revisão humana substantiva não foi demonstrada.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Revisão humana substantiva não foi demonstrada.
+- **Dependências e risco residual:** Depende de capacidade, independência e autoridade dos revisores; presença humana não é salvaguarda suficiente por si só.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-23
 
@@ -386,8 +408,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Justificar necessidade histórica, minimizar dados, definir expiração, reconciliação e projeções obsoletas; separar confirmação de efeito.
 - **Condição verificável de suficiência:** Trilha registra o necessário sem retenção extensiva presumida; projeções não são tratadas como efeito observado.
 - **Tipo de tratamento:** Definição semântica + evidência + testes futuros.
-- **Dependências e risco residual:** PENDENTE. Alternativa não selecionada ou validada.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Alternativa não selecionada ou validada.
+- **Dependências e risco residual:** Depende de necessidade histórica, regras de retenção e observação externa; eventos não provam consequência e aumentam superfície de exposição.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-24
 
@@ -400,8 +423,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Separar semântica nuclear comum, vocabulário de tradução e extensões locais; permitir recusa justificada de campo inadequado.
 - **Condição verificável de suficiência:** Domínio local representa o caso sem adotar categorias universais sem sentido; núcleo comum tem semântica compartilhada demonstrável.
 - **Tipo de tratamento:** Definição semântica + validação por domínio futuro.
-- **Dependências e risco residual:** PENDENTE. Núcleo integrado não aprovado.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Núcleo integrado não aprovado.
+- **Dependências e risco residual:** Depende de semântica comum demonstrada entre domínios; campos universais podem ser inadequados ou perder significado.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-25
 
@@ -414,8 +438,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Limitar perfis suportados, declarar pré-requisitos, compatibilidade, negociação, fallback e comportamento diante de extensão desconhecida.
 - **Condição verificável de suficiência:** Consumidores não ignoram restrição crítica nem bloqueiam indiscriminadamente; complexidade adicional tem necessidade demonstrada.
 - **Tipo de tratamento:** Definição + implementação/testes futuros.
-- **Dependências e risco residual:** PENDENTE. Extensões não foram implementadas ou testadas.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Extensões não foram implementadas ou testadas.
+- **Dependências e risco residual:** Depende de negociação de perfis, compatibilidade e testes de consumidores; combinações não previstas permanecem risco.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-26
 
@@ -428,8 +453,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Definir gatilhos observáveis, responsável, horizonte e condição de reavaliação, sem impor integração automática.
 - **Condição verificável de suficiência:** Adiamento tem razão, escopo e gatilho de revisão explícitos; não é inércia silenciosa.
 - **Tipo de tratamento:** Decisão autoral + evidência de acompanhamento.
-- **Dependências e risco residual:** PENDENTE. Gatilhos não aprovados.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Gatilhos não aprovados.
+- **Dependências e risco residual:** Depende de gatilhos verificáveis e decisão autoral; adiamento não significa aprovação nem obrigação futura de integrar.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-27
 
@@ -442,8 +468,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Registrar critérios não compensáveis, preferências, trade-offs, dissenso e identidade do decisor; evitar score ou pesos implícitos.
 - **Condição verificável de suficiência:** Decisão reconstruível em razões e desacordos, sem inferir peso da ordem ou extensão textual.
 - **Tipo de tratamento:** Decisão autoral + registro de razões.
-- **Dependências e risco residual:** PENDENTE. Sem decisão multicritério aprovada.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Sem decisão multicritério aprovada.
+- **Dependências e risco residual:** Depende de razões, responsável e autoridade para escolhas multicritério; documentação não remove trade-offs normativos.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-28
 
@@ -456,8 +483,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Definir processo contextual, evidência mínima, contestação, dissenso e revisão proporcional; não converter adjetivo em veto automático.
 - **Condição verificável de suficiência:** Classificação identifica dano, contexto, evidência, incerteza, responsável e forma de revisão.
 - **Tipo de tratamento:** Decisão autoral/autoridade externa + evidência.
-- **Dependências e risco residual:** PENDENTE. Sem escala aprovada ou risco medido.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Sem escala aprovada ou risco medido.
+- **Dependências e risco residual:** Depende de critério legítimo para classificar gravidade e evidência; discordância pode permanecer sem desempate legítimo.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-29
 
@@ -470,8 +498,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Preservar desagregação necessária, justificar agrupamentos e denominadores, indicar categorias ausentes e incerteza com respeito à minimização.
 - **Condição verificável de suficiência:** Mudanças no universo e exclusões ficam visíveis; resultados agregados não ocultam dano concentrado.
 - **Tipo de tratamento:** Definição semântica + evidência + direitos.
-- **Dependências e risco residual:** PENDENTE. Nenhum conjunto de dados foi avaliado.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Nenhum conjunto de dados foi avaliado.
+- **Dependências e risco residual:** Depende de denominadores, categorias, privacidade e dados desagregados; agregação pode esconder concentração de dano.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-30
 
@@ -484,8 +513,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Aplicar mesma finalidade, cenário, horizonte, direitos, custos e padrão de evidência a todas as alternativas.
 - **Condição verificável de suficiência:** A comparação é simétrica; lacunas de evidência são declaradas e não preenchidas por presunção.
 - **Tipo de tratamento:** Definição metodológica + evidência comparativa.
-- **Dependências e risco residual:** PENDENTE. Comparação continua exploratória.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Comparação continua exploratória.
+- **Dependências e risco residual:** Depende de cenário, horizonte e critérios comuns para alternativas; comparabilidade metodológica não elimina diferenças substantivas.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-31
 
@@ -498,8 +528,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Distinguir triagem interna, consulta aos afetados, parecer especializado e decisão legal competente.
 - **Condição verificável de suficiência:** A matriz não declara direitos satisfeitos apenas por análise interna quando consulta ou competência externa forem exigidas.
 - **Tipo de tratamento:** Autoridade externa + direitos + evidência.
-- **Dependências e risco residual:** PENDENTE. Avaliação externa não realizada.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Avaliação externa não realizada.
+- **Dependências e risco residual:** Depende de jurisdição, domínio e participação necessária; nenhuma conformidade legal foi avaliada nesta revisão.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-32
 
@@ -512,8 +543,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Criar mapa tipado de dependências positivas, negativas, condicionais e circulares; admitir incompatibilidade não resolvida.
 - **Condição verificável de suficiência:** Cada dependência declara direção, condição, efeito e evidência; ciclos são identificados sem resolução presumida.
 - **Tipo de tratamento:** Definição semântica + revisão de evidência.
-- **Dependências e risco residual:** PENDENTE. Mapa não validado em domínio real.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Mapa não validado em domínio real.
+- **Dependências e risco residual:** Depende de dependências tipadas e contexto mutável; podem existir ciclos ou relações ainda não imaginadas.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-33
 
@@ -526,8 +558,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Separar contraprova do proponente, revisão adversarial independente e evidência empírica; identificar seleção e autoria dos casos.
 - **Condição verificável de suficiência:** Não se afirma suficiência apenas com cenários próprios; dissenso e revisão independente são atribuídos corretamente.
 - **Tipo de tratamento:** Evidência externa/revisão independente proporcional.
-- **Dependências e risco residual:** PENDENTE. Contraprovas continuam conceituais e internas.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Contraprovas continuam conceituais e internas.
+- **Dependências e risco residual:** Depende de revisão adversarial com independência proporcional; contraprovas conceituais não substituem evidência empírica.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-34
 
@@ -540,8 +573,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Separar decisões normativas indispensáveis de perguntas exploratórias; permitir pesquisa não normativa sob limites expressos.
 - **Condição verificável de suficiência:** Investigação pode gerar conhecimento sem escolher arquitetura, desde que finalidade, autoridade, escopo e proibições estejam delimitados.
 - **Tipo de tratamento:** Decisão autoral + autorização pertinente.
-- **Dependências e risco residual:** PENDENTE. Nenhuma exploração operacional autorizada.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Nenhuma exploração operacional autorizada.
+- **Dependências e risco residual:** Depende da fronteira entre exploração e ação material, além de autorização; pesquisa limitada não é permissão operacional automática.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-35
 
@@ -554,8 +588,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Classificar checks mecânicos, revisão lógica interna, reprodução por terceiro e auditoria independente; declarar objeto, método e limite.
 - **Condição verificável de suficiência:** Contagem, presença textual e recuperação de arquivo não são apresentadas como prova de eficácia, segurança ou suficiência.
 - **Tipo de tratamento:** Correção documental + evidência/revisão externa.
-- **Dependências e risco residual:** PENDENTE. Apenas verificações documentais internas podem ser declaradas.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Apenas verificações documentais internas podem ser declaradas.
+- **Dependências e risco residual:** Depende de reprodução por terceiros e escopo dos checks; inspeção documental interna não equivale a auditoria independente.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-36
 
@@ -568,8 +603,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Permitir categorias novas, registrar desconhecidos e contestar universo, finalidade e taxonomia; preservar histórico das mudanças.
 - **Condição verificável de suficiência:** Categoria emergente pode ser registrada sem encaixe forçado; revisão do enquadramento explica a alteração.
 - **Tipo de tratamento:** Definição semântica + direitos + revisão contínua.
-- **Dependências e risco residual:** PENDENTE. Abertura de categoria ainda não foi exercitada em domínio real.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Abertura de categoria ainda não foi exercitada em domínio real.
+- **Dependências e risco residual:** Depende de canal para atores afetados e categorias emergentes; qualquer taxonomia continua incompleta e contestável.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-37
 
@@ -582,8 +618,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Incluir perguntas abertas, fontes externas pertinentes e registro de quem selecionou casos; permitir invalidar a taxonomia.
 - **Condição verificável de suficiência:** Revisão registra limites da amostragem e não declara completude por cobrir somente itens conhecidos.
 - **Tipo de tratamento:** Evidência externa + revisão independente proporcional.
-- **Dependências e risco residual:** PENDENTE. Revisão permanece interna e documental.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Revisão permanece interna e documental.
+- **Dependências e risco residual:** Depende de fontes e revisores não subordinados ao mesmo enquadramento; a revisão interna não elimina viés de confirmação.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-38
 
@@ -596,8 +633,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Definir validade temporal, eventos de reexame e versionamento; não reaproveitar conformidade passada após mudança material.
 - **Condição verificável de suficiência:** Decisão indica data, versão, escopo e gatilhos; mudança relevante aciona exame delimitado.
 - **Tipo de tratamento:** Definição + evidência atualizada + autoridade.
-- **Dependências e risco residual:** PENDENTE. Nenhum ciclo de revisão foi aprovado.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Nenhum ciclo de revisão foi aprovado.
+- **Dependências e risco residual:** Depende de atualização contextual e autoridade competente; validade passada não prova adequação presente.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-39
 
@@ -610,8 +648,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Vincular cada portão à decisão que pode mudar; retirar exigências sem consequência decisória demonstrável.
 - **Condição verificável de suficiência:** Cada evidência tem pergunta, responsável, custo, condição de suficiência e condição de parada.
 - **Tipo de tratamento:** Correção processual + decisão autoral.
-- **Dependências e risco residual:** PENDENTE. Nenhum portão é gate operacional aprovado.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Nenhum portão é gate operacional aprovado.
+- **Dependências e risco residual:** Depende de mostrar consequência decisória para cada portão; simplificação não pode eliminar salvaguardas necessárias.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ### A172-40
 
@@ -624,8 +663,9 @@ Nenhum achado recebe D9 neste caderno. A situação comum “PENDENTE” não si
 - **Encaminhamento candidato:** Reconhecer saídas contextuais: avanço limitado, exploração autorizada, evidência insuficiente, incompatibilidade, suspensão, rejeição/adiamento e indeterminação.
 - **Condição verificável de suficiência:** Resultado registra finalidade, escopo, autoridade, razões, evidência, dissenso, risco residual e gatilho de revisão; não cria algoritmo universal.
 - **Tipo de tratamento:** Decisão autoral + autoridade competente + evidência proporcional.
-- **Dependências e risco residual:** PENDENTE. Estados são candidatos, não política aprovada.
-- **Situação:** undefined
+- **Limite residual atual:** PENDENTE. Estados são candidatos, não política aprovada.
+- **Dependências e risco residual:** Depende de finalidade, autoridade, evidência, capacidade e aceitabilidade do risco; nenhuma regra automática decide avanço ou rejeição.
+- **Situação:** PENDENTE — encaminhamento candidato documentado; nenhum fechamento formal.
 
 ## 5. Rastreabilidade das 16 correções candidatas C172
 
