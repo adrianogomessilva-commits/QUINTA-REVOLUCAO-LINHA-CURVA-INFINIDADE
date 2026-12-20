@@ -689,3 +689,8 @@ Foi acrescentado o [Caderno Técnico Experimental 103](04_REVISOES_E_VALIDACOES/
 ## Distinção em relação à Quinta Revolução Industrial
 
 Este repositório continua dedicado à pesquisa conceitual e experimental **Linha/Curva da Infinidade**, desenvolvida no contexto da GENIALIDADE e da identidade Quinta Revolução. Ele não é o repositório da iniciativa **Quinta Revolução Industrial**. Os dois projetos podem manter referência institucional comum, mas seus objetivos, métodos, fórmulas, históricos e critérios de validação permanecem separados. Nenhuma fórmula deste repositório valida automaticamente o programa industrial.
+
+
+## Referência — Quinta Revolução Industrial GENIALIDADE
+
+Este projeto mantém sua finalidade e seu histórico próprios. Sua possível contribuição ao programa industrial deve seguir o escopo e os limites descritos no mapa de integração. Referência do programa: https://github.com/adrianogomessilva-commits/QUINTA-REVOLUCAO-INDUSTRIAL. A existência desta referência não significa integração técnica, transferência de código ou validação de funcionalidades.
