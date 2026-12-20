@@ -685,3 +685,7 @@ Foi acrescentado o [Caderno Técnico Experimental 102](04_REVISOES_E_VALIDACOES/
 Foi acrescentado o [Caderno Técnico Experimental 103](04_REVISOES_E_VALIDACOES/CADERNO_TECNICO_EXPERIMENTAL_103_REVISAO_ADVERSARIAL_CADERNO_102.md), revisão adversarial documental do Caderno 102. Foram registrados dez achados (oito P0 e dois P1) sobre critérios verificáveis de framing e revogação, semântica P/C/L, replay e reinício, modelo de ameaças, recuperação histórica do Caderno 084, transações de contadores, privacidade dos logs, gramática JSON, cadeia de custódia e máquina de estados de encerramento.
 
 **Estado:** revisão documental; dez casos adversariais propostos, não executados. Sem implementação, testes, fuzzing, benchmark, validação computacional ou auditoria independente. O Caderno 102 requer errata controlada. Fórmulas 001–122 e condições matemáticas LP/Farkas preservadas. Próxima etapa: Caderno 104 — errata controlada dos achados A103-01 a A103-10.
+
+## Distinção em relação à Quinta Revolução Industrial
+
+Este repositório continua dedicado à pesquisa conceitual e experimental **Linha/Curva da Infinidade**, desenvolvida no contexto da GENIALIDADE e da identidade Quinta Revolução. Ele não é o repositório da iniciativa **Quinta Revolução Industrial**. Os dois projetos podem manter referência institucional comum, mas seus objetivos, métodos, fórmulas, históricos e critérios de validação permanecem separados. Nenhuma fórmula deste repositório valida automaticamente o programa industrial.
